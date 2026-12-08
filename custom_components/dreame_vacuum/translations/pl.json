@@ -131,10 +131,10 @@
   "selector": {
     "map_objects": {
       "options": {
-        "color": "Kolory pokoi",
-        "icon": "Ikony pokoi",
-        "name": "Nazwy pokoi",
-        "name_background": "Tło nazwy pokoju",
+        "color": "Kolory pomieszczeń",
+        "icon": "Ikony pomieszczeń",
+        "name": "Nazwy pomieszczeń",
+        "name_background": "Tło nazwy pomieszczenia",
         "order": "Kolejność pokoi",
         "suction_level": "Siła ssania pokoju",
         "water_volume": "Ilość wody w pokoju",
@@ -219,56 +219,56 @@
         "state": {
           "cleaning": "sprzątanie",
           "docked": "zadokowany",
-          "error": "Błąd",
+          "error": "błąd",
           "idle": "brak aktywności",
           "paused": "wstrzymano",
-          "returning": "wraca do stacji dokującej"
+          "returning": "powrót do stacji dokującej"
         },
         "state_attributes": {
           "fan_speed": {
-            "name": "Siła ssania",
+            "name": "Moc ssania",
             "state": {
-              "standard": "Standardowy",
-              "strong": "Silny",
-              "turbo": "Maksymalna moc",
-              "silent": "Cichy",
-              "unknown": "Nieznany"
+              "standard": "standardowa",
+              "strong": "duża",
+              "turbo": "maksymalna",
+              "silent": "mała",
+              "unknown": "nieznana"
             }
           },
           "status": {
             "state": {
-              "unknown": "Nieznany",
-              "idle": "Bezczynny",
-              "paused": "Wstrzymany",
-              "cleaning": "Sprzątanie",
-              "returning": "Powrót do dokowania",
-              "spot_cleaning": "Czyszczenie punktowe",
-              "follow_wall_cleaning": "Czyszczenie wokól scian",
-              "charging": "Ładowanie",
+              "unknown": "nieznany",
+              "idle": "bezczynny",
+              "paused": "wstrzymany",
+              "cleaning": "sprzątanie",
+              "returning": "powrót do stacji dokującej",
+              "spot_cleaning": "sprzątanie punktowe",
+              "follow_wall_cleaning": "sprzątanie wokół scian",
+              "charging": "ładowanie",
               "ota": "OTA",
               "fct": "FCT",
-              "wifi_set": "Łączenie z WiFi",
-              "power_off": "Wyłącz",
-              "factory": "Factory",
-              "error": "Błąd",
-              "remote_control": "Zdalne sterowanie",
-              "sleeping": "Uśpiony",
-              "self_repair": "Autotest",
-              "factory_test": "Test fabryczny",
-              "standby": "Gotowość",
-              "room_cleaning": "Sprzątanie pokoju",
-              "zone_cleaning": "Czyszczenie strefy",
-              "fast_mapping": "Szybkie mapowanie",
-              "cruising_path": "Rejs po ścieżce",
-              "cruising_point": "Rejs do celu",
-              "summon_clean": "Powiedz, aby rozpocząć czyszczenie",
-              "shortcut": "Skrót",
-              "person_follow": "Obserwuj osobę",
-              "water_check": "Sprawdzanie wody",
-              "pet_guarding": "Strażnik zwierząt",
-              "auto_arrangement": "Automatyczne porządkowanie",
-              "smart_arrangement": "Inteligentne porządkowanie",
-              "zoned_arrangement": "Porządkowanie strefowe"
+              "wifi_set": "łączenie z Wi-Fi",
+              "power_off": "wyłączony",
+              "factory": "factory",
+              "error": "błąd",
+              "remote_control": "zdalne sterowanie",
+              "sleeping": "uśpiony",
+              "self_repair": "autotest",
+              "factory_test": "test fabryczny",
+              "standby": "gotowość",
+              "room_cleaning": "sprzątanie pomieszczenia",
+              "zone_cleaning": "sprzątanie strefy",
+              "fast_mapping": "szybkie mapowanie",
+              "cruising_path": "rejs po ścieżce",
+              "cruising_point": "rejs do celu",
+              "summon_clean": "powiedz, aby rozpocząć czyszczenie",
+              "shortcut": "skrót",
+              "person_follow": "obserwuj osobę",
+              "water_check": "sprawdzanie wody",
+              "pet_guarding": "strażnik zwierząt",
+              "auto_arrangement": "automatyczne porządkowanie",
+              "smart_arrangement": "inteligentne porządkowanie",
+              "zoned_arrangement": "porządkowanie strefowe"
             }
           }
         }
@@ -286,12 +286,12 @@
       "auto_empty_mode": {
         "name": "Tryb automatycznego opróżniania",
         "state": {
-          "off": "Wyłączony",
-          "standard": "Standard",
-          "high_frequency": "Wysoka częstotliwość",
-          "low_frequency": "Niska częstotliwość",
-          "custom_frequency": "Częstotliwość niestandardowa",
-          "intelligent": "Inteligentny"
+          "off": "wyłączony",
+          "standard": "standardowy",
+          "high_frequency": "wysoka częstotliwość",
+          "low_frequency": "niska częstotliwość",
+          "custom_frequency": "częstotliwość niestandardowa",
+          "intelligent": "inteligentny"
         }
       },
       "auto_lds_coverage": {
@@ -360,25 +360,25 @@
       "cleangenius": {
         "name": "CleanGenius",
         "state": {
-          "off": "Wyłączony",
-          "routine_cleaning": "Rutynowe czyszczenie",
-          "deep_cleaning": "Dogłębne czyszczenie"
+          "off": "wyłączono",
+          "routine_cleaning": "rutynowe sprzątanie",
+          "deep_cleaning": "dokładne sprzątanie"
         }
       },
       "cleangenius_mode": {
         "name": "Tryb CleanGenius",
         "state": {
-          "vacuum_and_mop": "Próżnia i Mop",
-          "mop_after_vacuum": "Mop po Próżni"
+          "vacuum_and_mop": "odkurzanie i mopowanie",
+          "mop_after_vacuum": "mopowanie po odkurzanie"
         }
       },
       "cleaning_mode": {
-        "name": "Tryb czyszczenia",
+        "name": "Tryb sprzątania",
         "state": {
-          "sweeping": "Zamiatanie",
-          "mopping": "Mopowanie",
-          "sweeping_and_mopping": "Zamiatanie i Mopowanie",
-          "mopping_after_sweeping": "Mycie po Zamiataniu"
+          "sweeping": "odkurzanie",
+          "mopping": "mopowanie",
+          "sweeping_and_mopping": "odkurzanie i mopowanie",
+          "mopping_after_sweeping": "mopowanie po odkurzanie"
         }
       },
       "cleaning_route": {
@@ -676,10 +676,10 @@
       "self_clean_frequency": {
         "name": "Częstotliwość samooczyszczania",
         "state": {
-          "by_area": "Według obszaru",
-          "by_time": "Z czasem",
-          "by_room": "Według pokoju",
-          "intelligent": "Inteligentne"
+          "by_area": "według obszaru",
+          "by_time": "według czasem",
+          "by_room": "według pokoju",
+          "intelligent": "inteligentne"
         }
       },
       "stain_recognition": {
@@ -699,13 +699,13 @@
         }
       },
       "suction_level": {
-        "name": "Poziom ssania",
+        "name": "Moc ssania",
         "state": {
-          "quiet": "Cichy",
-          "standard": "Standardowy",
-          "strong": "Silny",
-          "turbo": "Maksymalna moc",
-          "full_power": "Pełna moc"
+          "quiet": "mała",
+          "standard": "standardowa",
+          "strong": "duża",
+          "turbo": "maksymalna",
+          "full_power": "pełna"
         }
       },
       "task_repeats": {
@@ -768,19 +768,19 @@
         }
       },
       "water_volume": {
-        "name": "Objętość wody",
+        "name": "Zużycie wody",
         "state": {
-          "low": "Niski",
-          "medium": "Średni",
-          "high": "Wysoki"
+          "low": "niskie",
+          "medium": "średnie",
+          "high": "wysokie"
         }
       },
       "wetness_level": {
-        "name": "Wilgotność",
+        "name": "Wilgoć podłogi",
         "state": {
-          "slightly_dry": "Lekko suchy",
-          "moist": "Wilgotny",
-          "wet": "Mokry"
+          "slightly_dry": "lekko sucha",
+          "moist": "wilgotna",
+          "wet": "mokra"
         }
       },
       "wider_corner_coverage": {
@@ -800,11 +800,11 @@
           "idle": "Bezczynny",
           "active": "Aktywny",
           "not_performed": "Nie wykonano",
-          "returning": "Powrót do automatycznego opróżniania"
+          "returning": "powrót do automatycznego opróżniania"
         }
       },
       "battery_level": {
-        "name": "Poziom baterii"
+        "name": "Bateria"
       },
       "bssid": {
         "name": "BSSID"
@@ -812,11 +812,11 @@
       "charging_status": {
         "name": "Status ładowania",
         "state": {
-          "unknown": "Nieznany",
-          "charging": "Ładowanie",
-          "not_charging": "Brak ładowania",
-          "return_to_charge": "Powrót do ładowania",
-          "charging_completed": "Ładowanie zakończone"
+          "unknown": "nieznany",
+          "charging": "ładowanie",
+          "not_charging": "brak ładowania",
+          "return_to_charge": "powrót do ładowania",
+          "charging_completed": "ładowanie zakończone"
         }
       },
       "clean_water_tank_status": {
@@ -869,16 +869,16 @@
         "name": "Historia patrolowania"
       },
       "current_room": {
-        "name": "Bieżący pomieszczenie",
+        "name": "Bieżące pomieszczenie",
         "state_attributes": {
           "room_id": {
-            "name": "Identyfikator pokoju"
+            "name": "Identyfikator pomieszczenia"
           },
           "room_icon": {
-            "name": "Ikona pokoju"
+            "name": "Ikona pomieszczenia"
           },
           "room_name": {
-            "name": "Nazwa pokoju"
+            "name": "Nazwa pomieszczenia"
           }
         }
       },
@@ -942,61 +942,61 @@
         }
       },
       "dust_bag_status": {
-        "name": "Status workka na kurz",
+        "name": "Worek na kurz",
         "state": {
-          "unknown": "Nieznany",
-          "installed": "Zainstalowane",
-          "not_installed": "Nie zainstalowane",
-          "check": "Sprawdzać"
+          "unknown": "nieznany",
+          "installed": "zainstalowany",
+          "not_installed": "nie zainstalowany",
+          "check": "wymaga sprawdzenia"
         }
       },
       "dust_collection": {
         "name": "Zbieranie kurzu",
         "state": {
-          "unknown": "Nieznany",
-          "not_available": "Niedostępny",
-          "available": "Dostępny",
-          "over_use": "Nadmierne użycie"
+          "unknown": "nieznany",
+          "not_available": "niedostępny",
+          "available": "dostępny",
+          "over_use": "nadmierne zużycie"
         }
       },
       "error": {
         "name": "Błąd",
         "state": {
-          "unknown": "Nieznany kod błędu",
-          "no_error": "Brak błędu",
-          "drop": "Koła są zablokowane",
-          "cliff": "Błąd czujnika zawieszenia",
-          "bumper": "Czujnik kolizji jest zablokowany",
-          "gesture": "Robot jest przechylony",
-          "bumper_repeat": "Czujnik kolizji jest zablokowany",
-          "drop_repeat": "Koła są zablokowane",
-          "optical_flow": "Błąd optycznego czujnika przepływu",
-          "no_box": "Pojemnik na kurz nie zamontowany",
-          "no_tank_box": "Zbiornik na wodę nie jest zamontowany",
-          "water_box_empty": "Zbiornik na wodę jest pusty",
-          "box_full": "Filtr jest mokry lub zablokowany",
-          "brush": "Główna szczotka jest zablokowana",
-          "side_brush": "Boczna szczotka jest zablokowana",
-          "fan": "Filtr jest mokry lub zablokowany",
-          "left_wheel_motor": "Robot utknął lub jego lewe koło jest zablokowane",
-          "right_wheel_motor": "Robot utknął lub jego prawe koło jest zablokowane",
-          "turn_suffocate": "Robot utknął lub nie może się obrócić",
-          "forward_suffocate": "Robot utknął lub nie może jechać do przodu",
-          "charger_get": "Nie można znaleźć bazy",
-          "battery_low": "Słaba bateria",
-          "charge_fault": "Błąd ładowania",
-          "battery_percentage": "Błąd poziomu baterii",
-          "heart": "Błąd wewnętrzny",
-          "camera_occlusion": "Błąd czujnika pozycjonowania wizualnego",
-          "move": "Błąd czujnika ruchu",
-          "flow_shielding": "Błąd czujnika optycznego",
-          "infrared_shielding": "Błąd ekranowania na podczerwień",
-          "charge_no_electric": "Stacja ładująca nie jest włączona",
-          "battery_fault": "Błąd baterii",
-          "fan_speed_error": "Błąd czujnika prędkości wentylatora",
-          "left_wheell_speed": "Lewe koło może być zablokowane",
-          "right_wheell_speed": "Prawe koło może być zablokowane",
-          "bmi055_acce": "Błąd akcelerometru",
+          "unknown": "nieznany kod błędu",
+          "no_error": "brak",
+          "drop": "koła są zablokowane",
+          "cliff": "błąd czujnika zawieszenia",
+          "bumper": "czujnik kolizji jest zablokowany",
+          "gesture": "robot jest przechylony",
+          "bumper_repeat": "czujnik kolizji jest zablokowany",
+          "drop_repeat": "koła są zablokowane",
+          "optical_flow": "błąd optycznego czujnika przepływu",
+          "no_box": "pojemnik na kurz nie jest zamontowany",
+          "no_tank_box": "zbiornik na wodę nie jest zamontowany",
+          "water_box_empty": "zbiornik na wodę jest pusty",
+          "box_full": "filtr jest mokry lub zablokowany",
+          "brush": "główna szczotka jest zablokowana",
+          "side_brush": "boczna szczotka jest zablokowana",
+          "fan": "filtr jest mokry lub zablokowany",
+          "left_wheel_motor": "robot utknął lub jego lewe koło jest zablokowane",
+          "right_wheel_motor": "robot utknął lub jego prawe koło jest zablokowane",
+          "turn_suffocate": "robot utknął lub nie może się obrócić",
+          "forward_suffocate": "robot utknął lub nie może jechać do przodu",
+          "charger_get": "nie można znaleźć bazy",
+          "battery_low": "słaba bateria",
+          "charge_fault": "błąd ładowania",
+          "battery_percentage": "błąd poziomu baterii",
+          "heart": "błąd wewnętrzny",
+          "camera_occlusion": "błąd czujnika pozycjonowania wizualnego",
+          "move": "błąd czujnika ruchu",
+          "flow_shielding": "błąd czujnika optycznego",
+          "infrared_shielding": "błąd ekranowania na podczerwień",
+          "charge_no_electric": "stacja ładująca nie jest włączona",
+          "battery_fault": "błąd baterii",
+          "fan_speed_error": "błąd czujnika prędkości wentylatora",
+          "left_wheell_speed": "lewe koło może być zablokowane",
+          "right_wheell_speed": "prawe koło może być zablokowane",
+          "bmi055_acce": "błąd akcelerometru",
           "bmi055_gyro": "Błąd żyroskopu",
           "xv7001": "Błąd żyroskopu",
           "left_magnet": "Błąd czujnika lewego magnesu",
@@ -1270,11 +1270,11 @@
       "mop_pad": {
         "name": "Mop",
         "state": {
-          "unknown": "Nieznany",
-          "installed": "Zainstalowano",
-          "not_installed": "Nie zainstalowano",
-          "mop_installed": "Zainstalowano mop",
-          "in_station": "W stacji"
+          "unknown": "nieznany",
+          "installed": "zainstalowany",
+          "not_installed": "nie zainstalowany",
+          "mop_installed": "zainstalowany",
+          "in_station": "w stacji bazowej"
         }
       },
       "mop_pad_left": {
@@ -1532,38 +1532,38 @@
       "status": {
         "name": "Status",
         "state": {
-          "unknown": "Nieznany",
-          "idle": "Bezczynny",
-          "paused": "Wstrzymany",
-          "cleaning": "Sprzątanie",
-          "returning": "Powrót do dokowania",
-          "spot_cleaning": "Czyszczenie punktowe",
-          "follow_wall_cleaning": "Czyszczenie wokól scian",
-          "charging": "Ładowanie",
+          "unknown": "nieznany",
+          "idle": "bezczynność",
+          "paused": "wstrzymany",
+          "cleaning": "sprzątanie",
+          "returning": "powrót do stacji dokującej",
+          "spot_cleaning": "sprzątanie punktowe",
+          "follow_wall_cleaning": "sprzątanie wokół scian",
+          "charging": "ładowanie",
           "ota": "OTA",
           "fct": "FCT",
-          "wifi_set": "Łączenie z WiFi",
-          "power_off": "Wyłącz",
-          "factory": "Factory",
-          "error": "Błąd",
-          "remote_control": "Zdalne sterowanie",
-          "sleeping": "Uśpiony",
-          "self_repair": "Autotest",
-          "factory_test": "Test fabryczny",
-          "standby": "Gotowość",
-          "room_cleaning": "Sprzątanie pokoju",
-          "zone_cleaning": "Czyszczenie strefy",
-          "fast_mapping": "Szybkie mapowanie",
-          "cruising_path": "Rejs po ścieżce",
-          "cruising_point": "Rejs do celu",
-          "summon_clean": "Powiedz, aby rozpocząć czyszczenie",
-          "shortcut": "Skrót",
-          "person_follow": "Obserwuj osobę",
-          "water_check": "Sprawdzanie wody",
-          "pet_guarding": "Strażnik zwierząt",
-          "auto_arrangement": "Automatyczne porządkowanie",
-          "smart_arrangement": "Inteligentne porządkowanie",
-          "zoned_arrangement": "Porządkowanie strefowe"
+          "wifi_set": "łączenie z Wi-Fi",
+          "power_off": "wyłączono",
+          "factory": "ustawienia fabryczne",
+          "error": "błąd",
+          "remote_control": "zdalne sterowanie",
+          "sleeping": "uśpiony",
+          "self_repair": "autotest",
+          "factory_test": "test fabryczny",
+          "standby": "gotowość",
+          "room_cleaning": "sprzątanie pomieszczenia",
+          "zone_cleaning": "sprzątanie strefy",
+          "fast_mapping": "szybkie mapowanie",
+          "cruising_path": "rejs po ścieżce",
+          "cruising_point": "rejs do celu",
+          "summon_clean": "powiedz, aby rozpocząć czyszczenie",
+          "shortcut": "skrót",
+          "person_follow": "obserwuj osobę",
+          "water_check": "sprawdzanie wody",
+          "pet_guarding": "strażnik zwierząt",
+          "auto_arrangement": "automatyczne porządkowanie",
+          "smart_arrangement": "inteligentne porządkowanie",
+          "zoned_arrangement": "porządkowanie strefowe"
         }
       },
       "stream_status": {
@@ -1622,47 +1622,47 @@
       "task_status": {
         "name": "Status zadania",
         "state": {
-          "unknown": "Nieznany",
-          "completed": "Zakończone",
-          "cleaning": "Sprzątanie",
-          "zone_cleaning": "Czyszczenie strefy",
-          "room_cleaning": "Sprzątanie pokoju",
-          "spot_cleaning": "Czyszczenie punktowe",
-          "fast_mapping": "Szybkie mapowanie",
-          "cleaning_paused": "Czyszczenie wstrzymane",
-          "room_cleaning_paused": "Sprzątanie pokoju wstrzymane",
-          "zone_cleaning_paused": "Czyszczenie strefy wstrzymane",
-          "spot_cleaning_paused": "Czyszczenie punktowe wstrzymane",
-          "map_cleaning_paused": "Czyszczenie mapy wstrzymane",
-          "docking_paused": "Dokowanie wstrzymane",
-          "mopping_paused": "Mopping wstrzymany",
-          "zone_mopping_paused": "Mopowanie strefy wstrzymane",
-          "room_mopping_paused": "Mopowanie pokoju wstrzymane",
-          "zone_docking_paused": "Dokowanie strefy wstrzymane",
-          "room_docking_paused": "Dokowanie pokoju wstrzymane",
-          "cruising_path": "Rejs po ścieżce",
-          "cruising_path_paused": "Jazda po ścieżce wstrzymana",
-          "cruising_point": "Rejs do celu",
-          "cruising_point_paused": "Rejs do punktu wstrzymany",
-          "summon_clean_paused": "Powiedz wstrzymanie sprzątania",
-          "returning_to_install_mop": "Powracanie w celu montażu podkładki mopa",
-          "returning_to_remove_mop": "Powracanie w celu demontażu podkładki mopa",
-          "station_cleaning": "Czyszczenie stacji",
-          "pet_finding": "Znalezienie zwierząt domowych",
-          "auto_cleaning_washing_paused": "Przerwające mycie automatycznego czyszczenia",
-          "area_cleaning_washing_paused": "Przerwające mycie w porze.",
-          "custom_cleaning_washing_paused": "Zatrzymane mycie czyszczenia niestandardowego",
-          "picking_up_item": "Podnoszenie przedmiotu",
-          "picking_up_item_paused": "Podnoszenie przedmiotu wstrzymane",
-          "picking_up_item_success": "Podnoszenie przedmiotu zakończone sukcesem",
-          "remote_pickup_initializing": "Inicjalizacja zdalnego podnoszenia",
-          "remote_pickup_identifing": "Identyfikacja zdalnego podnoszenia",
-          "manual_remote_pickup": "Ręczne zdalne podnoszenie",
-          "automatic_remote_pickup": "Automatyczne zdalne podnoszenie",
-          "remote_pickup_in_progress": "Zdalne podnoszenie w toku",
-          "remote_pickup_paused": "Zdalne podnoszenie wstrzymane",
-          "placing_item": "Odkładanie przedmiotu",
-          "placing_item_paused": "Odkładanie przedmiotu wstrzymane"
+          "unknown": "nieznany",
+          "completed": "zakończone",
+          "cleaning": "sprzątanie",
+          "zone_cleaning": "sprzątanie strefy",
+          "room_cleaning": "sprzątanie pomieszczenia",
+          "spot_cleaning": "sprzątanie punktowe",
+          "fast_mapping": "szybkie mapowanie",
+          "cleaning_paused": "sprzątanie wstrzymane",
+          "room_cleaning_paused": "sprzątanie pomieszczenia wstrzymane",
+          "zone_cleaning_paused": "sprzątanie strefy wstrzymane",
+          "spot_cleaning_paused": "sprzątanie punktowe wstrzymane",
+          "map_cleaning_paused": "sprzątanie mapy wstrzymane",
+          "docking_paused": "powrót do stacji bazowej wstrzymany",
+          "mopping_paused": "mopowanie wstrzymane",
+          "zone_mopping_paused": "mopowanie strefy wstrzymane",
+          "room_mopping_paused": "mopowanie pokoju wstrzymane",
+          "zone_docking_paused": "mopowanie strefy wstrzymane",
+          "room_docking_paused": "mopowanie pokoju wstrzymane",
+          "cruising_path": "rejs po ścieżce",
+          "cruising_path_paused": "jazda po ścieżce wstrzymana",
+          "cruising_point": "rejs do celu",
+          "cruising_point_paused": "rejs do punktu wstrzymany",
+          "summon_clean_paused": "powiedz wstrzymanie sprzątania",
+          "returning_to_install_mop": "powrót w celu montażu podkładki mopa",
+          "returning_to_remove_mop": "powrót w celu demontażu podkładki mopa",
+          "station_cleaning": "czyszczenie stacji",
+          "pet_finding": "znalezienie zwierząt domowych",
+          "auto_cleaning_washing_paused": "przerwające mycie automatycznego czyszczenia",
+          "area_cleaning_washing_paused": "przerwające mycie w porze.",
+          "custom_cleaning_washing_paused": "zatrzymane mycie czyszczenia niestandardowego",
+          "picking_up_item": "podnoszenie przedmiotu",
+          "picking_up_item_paused": "podnoszenie przedmiotu wstrzymane",
+          "picking_up_item_success": "podnoszenie przedmiotu zakończone sukcesem",
+          "remote_pickup_initializing": "inicjalizacja zdalnego podnoszenia",
+          "remote_pickup_identifing": "identyfikacja zdalnego podnoszenia",
+          "manual_remote_pickup": "ręczne zdalne podnoszenie",
+          "automatic_remote_pickup": "automatyczne zdalne podnoszenie",
+          "remote_pickup_in_progress": "zdalne podnoszenie w toku",
+          "remote_pickup_paused": "zdalne podnoszenie wstrzymane",
+          "placing_item": "odkładanie przedmiotu",
+          "placing_item_paused": "odkładanie przedmiotu wstrzymane"
         }
       },
       "task_type": {
@@ -2192,7 +2192,7 @@
         "name": "Głośność"
       },
       "wetness_level": {
-        "name": "Wilgotność"
+        "name": "Wilgoć podłogi"
       }
     },
     "time": {
@@ -2716,7 +2716,7 @@
           "description": "Liczba przebiegów czyszczenia dla każdego wybranego pomieszczenia (chyba, że zostanie to zastąpione przez niestandardowy parametr czyszczenia)."
         },
         "suction_level": {
-          "name": "Poziom ssania",
+          "name": "Moc ssania",
           "description": "Prędkość wentylatora dla każdego wybranego pomieszczenia (chyba że zostanie ona nadpisana przez dostosowany parametr czyszczenia)."
         },
         "water_volume": {
@@ -2742,7 +2742,7 @@
           "description": "Liczba przebiegów czyszczenia dla każdej wybranej strefy."
         },
         "suction_level": {
-          "name": "Poziom ssania",
+          "name": "Moc ssania",
           "description": "Prędkość wentylatora dla każdej wybranej strefy."
         },
         "water_volume": {
@@ -2768,7 +2768,7 @@
           "description": "Liczba przebiegów czyszczenia dla każdej wybranej strefy."
         },
         "suction_level": {
-          "name": "Poziom ssania",
+          "name": "Moc ssania",
           "description": "Prędkość wentylatora dla każdej wybranej strefy."
         },
         "water_volume": {
@@ -2978,8 +2978,8 @@
           "description": "Identyfikatory pokoi."
         },
         "suction_level": {
-          "name": "Poziom ssania",
-          "description": "Poziom ssania dla każdego pomieszczenia."
+          "name": "Moc ssania",
+          "description": "Moc ssania dla każdego pomieszczenia."
         },
         "water_volume": {
           "name": "Objętość wody",
@@ -2990,7 +2990,7 @@
           "description": "Poziom wilgotności dla każdego pomieszczenia (na obsługiwanych urządzeniach)."
         },
         "cleaning_mode": {
-          "name": "Tryb czyszczenia",
+          "name": "Tryb sprzątania",
           "description": "Sprzątanie każdego pomieszczenia (obsługiwane tylko w odkurzaczach z funkcją podnoszenia nakładki mopa)."
         },
         "repeats": {
