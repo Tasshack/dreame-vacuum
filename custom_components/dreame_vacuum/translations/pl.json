@@ -804,7 +804,7 @@
         }
       },
       "battery_level": {
-        "name": "Poziom naładowania akumulatora"
+        "name": "Bateria"
       },
       "bssid": {
         "name": "BSSID"
@@ -1374,7 +1374,7 @@
         }
       },
       "remaining_battery": {
-        "name": "Poziom naładowania akumulatora"
+        "name": "Bateria"
       },
       "roller_mop_filter_dirty_left": {
         "name": "Czyszczenie filtra mopa rolkowego"
