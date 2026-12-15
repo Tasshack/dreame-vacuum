@@ -618,6 +618,15 @@
           "restricted": "Draudžiama zona"
         }
       },
+      "obstacle_crossing": {
+        "name": "Kliūčių kirtimo nustatymai",
+        "state": {
+          "off": "Išjungta",
+          "hurdle": "Kliūčių įveikimo stilius",
+          "synchronized": "Sinchronizuotas kliūčių kirtimas",
+          "intelligent": "Išmanusis kliūčių kirtimas"
+        }
+      },
       "order": {
         "name": "Tvarka",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "Pagal laiką",
           "by_room": "Pagal kambarį",
           "intelligent": "Išmanusis"
+        }
+      },
+      "stain_recognition": {
+        "name": "Dėmių atpažinimas",
+        "state": {
+          "off": "Išjungta",
+          "clean": "Valyti",
+          "avoid": "Vengti"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Perduodamas balso nurodymas",
+        "state": {
+          "quiet": "Tylus",
+          "weak": "Silpnas",
+          "strong": "Stiprus"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Aktyvia šviesa sustiprintas aptikimas"
+      },
       "active_suspension_crossing": {
         "name": "Aktyvios pakabos kliūčių kirtimas"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Valymo seka"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Vikšrinė kojelė kliūčių kirtimui"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Uždaryti ritininės dalies dangtį ant kilimo"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Gilus šluostės plovimas"
+      },
+      "disable_voice_wake_up": {
+        "name": "Pažadinimo žodis nereikalingas"
       },
       "dnd": {
         "name": "Netrukdymo režimas (DnD)"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Pakelti važiuoklę ant kilimo"
       },
+      "lower_hatch_control": {
+        "name": "Apatinio liuko valdymas (Visiškai atidaryta)"
+      },
       "map_saving": {
         "name": "Žemėlapio išsaugojimas"
       },
       "max_suction_power": {
         "name": "Maksimali siurbimo galia"
+      },
+      "minimal_voice_prompts": {
+        "name": "Minimalūs balso raginimai"
       },
       "mop_extend": {
         "name": "Šluostės išstūmimas"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Augintinio nuotrauka"
+      },
+      "power_saving": {
+        "name": "Energiją taupantis valymas"
       },
       "pressurized_cleaning": {
         "name": "Valymas su slėgiu"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Velenėlio dangtelio būsena"
+      },
+      "mechanical_foot_status": {
+        "name": "Ištraukiama kojelė kliūtims kirsti"
       },
       "problem": {
         "name": "Problema",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Vandens kiekis",
           "description": "Vandens lygis kiekvienam pasirinktam kambariui (nebent tai pakeičia pasirinktinio valymo parametras)."
+        },
+        "water_stain_cleaning": {
+          "name": "Vandens dėmių valymas",
+          "description": "Valymo metu roboto vandens rezervuaras neišleis vandens. Bus atliekamas tik sausas valymas."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Vandens kiekis",
           "description": "Vandens lygis kiekvienai pasirinktai zonai."
+        },
+        "water_stain_cleaning": {
+          "name": "Vandens dėmių valymas",
+          "description": "Valymo metu roboto vandens rezervuaras neišleis vandens. Bus atliekamas tik sausas valymas."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Vandens kiekis",
           "description": "Vandens lygis kiekvienai pasirinktai zonai."
+        },
+        "water_stain_cleaning": {
+          "name": "Vandens dėmių valymas",
+          "description": "Valymo metu roboto vandens rezervuaras neišleis vandens. Bus atliekamas tik sausas valymas."
         }
       }
     },

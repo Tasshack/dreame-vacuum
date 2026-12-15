@@ -618,6 +618,15 @@
           "restricted": "Zona terlarang"
         }
       },
+      "obstacle_crossing": {
+        "name": "Pengaturan Pelintasan Penghalang",
+        "state": {
+          "off": "Mati",
+          "hurdle": "Melintas Penghalang Bergaya Rintangan",
+          "synchronized": "Melintas Penghalang secara Sinkron",
+          "intelligent": "Melintasi Penghalang Cerdas"
+        }
+      },
       "order": {
         "name": "Pesanan",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "Berdasarkan waktu",
           "by_room": "Berdasarkan ruangan",
           "intelligent": "Cerdas"
+        }
+      },
+      "stain_recognition": {
+        "name": "Identifikasi Noda",
+        "state": {
+          "off": "Mati",
+          "clean": "Bersihkan",
+          "avoid": "Hindari"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Perintah Suara Streaming",
+        "state": {
+          "quiet": "Senyap",
+          "weak": "Lemah",
+          "strong": "Kuat"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Deteksi Sinar Aktif Ditingkatkan"
+      },
       "active_suspension_crossing": {
         "name": "Melewati Suspensi Aktif"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Urutan pembersihan"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Kaki Tarik-Tekuk Untuk Melintasi Penghalang"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Tutup Penutup Rol di Karpet"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Pencucian Pel Mendalam"
+      },
+      "disable_voice_wake_up": {
+        "name": "Tidak Perlu Kata Bangun"
       },
       "dnd": {
         "name": "DnD"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Angkat Sasis di Karpet"
       },
+      "lower_hatch_control": {
+        "name": "Kontrol Pintu Bawah (Terbuka penuh)"
+      },
       "map_saving": {
         "name": "Penyimpanan Peta"
       },
       "max_suction_power": {
         "name": "Daya hisap maksimal"
+      },
+      "minimal_voice_prompts": {
+        "name": "Perintah Suara Minimal"
       },
       "mop_extend": {
         "name": "Perpanjang pel"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Foto hewan peliharaan"
+      },
+      "power_saving": {
+        "name": "Pembersihan Hemat Daya"
       },
       "pressurized_cleaning": {
         "name": "Pembersihan Bertekanan"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Status penutup rol"
+      },
+      "mechanical_foot_status": {
+        "name": "Kaki tarik-tekuk untuk melewati penghalang"
       },
       "problem": {
         "name": "Masalah",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Volume Air",
           "description": "Volume air untuk setiap ruangan (kecuali jika pengaturan kustom diaktifkan)."
+        },
+        "water_stain_cleaning": {
+          "name": "Pembersihan noda air",
+          "description": "Tangki air robot tidak akan mengeluarkan air selama pembersihan. Hanya pengepelan kering yang akan dilakukan."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Volume Air",
           "description": "Volume air untuk setiap zona yang dipilih."
+        },
+        "water_stain_cleaning": {
+          "name": "Pembersihan noda air",
+          "description": "Tangki air robot tidak akan mengeluarkan air selama pembersihan. Hanya pengepelan kering yang akan dilakukan."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Volume Air",
           "description": "Volume air untuk setiap titik yang dipilih."
+        },
+        "water_stain_cleaning": {
+          "name": "Pembersihan noda air",
+          "description": "Tangki air robot tidak akan mengeluarkan air selama pembersihan. Hanya pengepelan kering yang akan dilakukan."
         }
       }
     },

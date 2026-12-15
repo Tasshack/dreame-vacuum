@@ -618,6 +618,15 @@
           "restricted": "제한 구역"
         }
       },
+      "obstacle_crossing": {
+        "name": "장애물 통과 설정",
+        "state": {
+          "off": "꺼짐",
+          "hurdle": "순차 문턱 넘기",
+          "synchronized": "동시 문턱 넘기",
+          "intelligent": "지능형 장애물 통과"
+        }
+      },
       "order": {
         "name": "순서",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "시간 기준",
           "by_room": "구역(방) 기준",
           "intelligent": "지능형"
+        }
+      },
+      "stain_recognition": {
+        "name": "얼룩 인식",
+        "state": {
+          "off": "꺼짐",
+          "clean": "청소",
+          "avoid": "회피"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "스트리밍 음성 안내",
+        "state": {
+          "quiet": "무음",
+          "weak": "약함",
+          "strong": "강함"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "능동광 강화 감지"
+      },
       "active_suspension_crossing": {
         "name": "액티브 서스펜션 장애물 넘기"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "청소 순서"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "장애물 통과용 자동 확장형 로봇다리"
+      },
       "close_roller_cover_on_carpet": {
         "name": "카펫 위에서 롤러 커버 닫기"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "정밀 걸레 세척"
+      },
+      "disable_voice_wake_up": {
+        "name": "호출어 불필요"
       },
       "dnd": {
         "name": "방해 금지 모드"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "카펫 위 섀시 들어올리기"
       },
+      "lower_hatch_control": {
+        "name": "하단 출입구 제어 (완전히 열림)"
+      },
       "map_saving": {
         "name": "지도 저장"
       },
       "max_suction_power": {
         "name": "최대 흡입력"
+      },
+      "minimal_voice_prompts": {
+        "name": "음성 안내 최소화"
       },
       "mop_extend": {
         "name": "물걸레 확장"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "반려동물 사진"
+      },
+      "power_saving": {
+        "name": "절전 청소"
       },
       "pressurized_cleaning": {
         "name": "가압 청소"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "롤러 커버 상태"
+      },
+      "mechanical_foot_status": {
+        "name": "장애물을 넘을 수 있는 확장형 로봇다리"
       },
       "problem": {
         "name": "문제",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "물 조절 레벨",
           "description": "선택한 각 구역의 출수량(물 레벨)을 설정합니다 (방별 설정이 따로 있다면 그 설정이 우선됩니다)."
+        },
+        "water_stain_cleaning": {
+          "name": "물 얼룩 청소",
+          "description": "로봇 청소기의 정수 탱크는 청소 중 배수하지 않습니다. 건조 걸레질만 실행됩니다."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "물 조절 레벨",
           "description": "선택한 영역의 출수량(물 레벨)을 설정합니다."
+        },
+        "water_stain_cleaning": {
+          "name": "물 얼룩 청소",
+          "description": "로봇 청소기의 정수 탱크는 청소 중 배수하지 않습니다. 건조 걸레질만 실행됩니다."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "물 조절 레벨",
           "description": "선택한 지점의 출수량(물 레벨)을 설정합니다."
+        },
+        "water_stain_cleaning": {
+          "name": "물 얼룩 청소",
+          "description": "로봇 청소기의 정수 탱크는 청소 중 배수하지 않습니다. 건조 걸레질만 실행됩니다."
         }
       }
     },

@@ -618,6 +618,15 @@
           "restricted": "Zakázaná zóna"
         }
       },
+      "obstacle_crossing": {
+        "name": "Nastavenia prekonávania prekážok",
+        "state": {
+          "off": "Vypnuté",
+          "hurdle": "Prechod cez prekážky v štýle behu cez prekážky",
+          "synchronized": "Synchronizovaný prechod cez prekážky",
+          "intelligent": "Inteligentné prekonávanie prekážok"
+        }
+      },
       "order": {
         "name": "Poradie",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "Podľa času",
           "by_room": "Podľa miestnosti",
           "intelligent": "Inteligentne"
+        }
+      },
+      "stain_recognition": {
+        "name": "Identifikácia škvŕn",
+        "state": {
+          "off": "Vypnuté",
+          "clean": "Čistiť",
+          "avoid": "Vyhnúť sa"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Hlasová výzva streamovania",
+        "state": {
+          "quiet": "Tiché",
+          "weak": "Slabý",
+          "strong": "Silný"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Vylepšená detekcia s aktívnym osvetlením"
+      },
       "active_suspension_crossing": {
         "name": "Aktívne odpružené prekonávanie prekážok"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Poradie upratovania"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Vysúvacia nožička na prekonávanie prekážok"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Zatvoriť kryt valca na koberci"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Hlboké umývanie mopu"
+      },
+      "disable_voice_wake_up": {
+        "name": "Nie je potrebné žiadne slovo prebudenia"
       },
       "dnd": {
         "name": "DnD"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Zdvihnúť podvozok na koberci"
       },
+      "lower_hatch_control": {
+        "name": "Ovládanie spodného poklopu (Úplne otvorený)"
+      },
       "map_saving": {
         "name": "Ukladanie mapy"
       },
       "max_suction_power": {
         "name": "Maximálny sací výkon"
+      },
+      "minimal_voice_prompts": {
+        "name": "Minimálne hlasové výzvy"
       },
       "mop_extend": {
         "name": "Vysunutie mopu"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Fotka domáceho miláčika"
+      },
+      "power_saving": {
+        "name": "Čistenie s úsporou energie"
       },
       "pressurized_cleaning": {
         "name": "Tlakové čistenie"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Stav krytu valca"
+      },
+      "mechanical_foot_status": {
+        "name": "Vysúvacia nožička na prekonávanie prekážok"
       },
       "problem": {
         "name": "Problém",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Objem vody",
           "description": "Úroveň vody pre každú vybranú miestnosť."
+        },
+        "water_stain_cleaning": {
+          "name": "Čistenie vodných škvŕn",
+          "description": "Nádrž na vodu robota nebude počas čistenia vypúšťať vodu. Vykoná sa iba suché mopovanie."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Objem vody",
           "description": "Úroveň vody pre každú vybranú zónu."
+        },
+        "water_stain_cleaning": {
+          "name": "Čistenie vodných škvŕn",
+          "description": "Nádrž na vodu robota nebude počas čistenia vypúšťať vodu. Vykoná sa iba suché mopovanie."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Objem vody",
           "description": "Úroveň vody pre každú vybranú zónu."
+        },
+        "water_stain_cleaning": {
+          "name": "Čistenie vodných škvŕn",
+          "description": "Nádrž na vodu robota nebude počas čistenia vypúšťať vodu. Vykoná sa iba suché mopovanie."
         }
       }
     },

@@ -618,6 +618,15 @@
           "restricted": "منطقه ممنوعه"
         }
       },
+      "obstacle_crossing": {
+        "name": "تنظیمات عبور از موانع",
+        "state": {
+          "off": "خاموش",
+          "hurdle": "عبور از موانع به سبک دوی با مانع",
+          "synchronized": "عبور همگام از موانع با دو پا",
+          "intelligent": "عبور هوشمند از موانع"
+        }
+      },
       "order": {
         "name": "ترتیب",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "بر اساس زمان",
           "by_room": "بر اساس اتاق",
           "intelligent": "هوشمند"
+        }
+      },
+      "stain_recognition": {
+        "name": "تشخیص لکه",
+        "state": {
+          "off": "خاموش",
+          "clean": "تمیز کردن",
+          "avoid": "اجتناب"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "اعلان صوتی پیوسته",
+        "state": {
+          "quiet": "آرام",
+          "weak": "ضعیف",
+          "strong": "قوی"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "تشخیص تقویت‌شده با نور فعال"
+      },
       "active_suspension_crossing": {
         "name": "عبور با تعلیق فعال"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "ترتیب تمیزکاری"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "پای جمع‌شونده برای عبور از موانع"
+      },
       "close_roller_cover_on_carpet": {
         "name": "بستن درپوش غلتک روی فرش"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "شستشوی عمیق طی"
+      },
+      "disable_voice_wake_up": {
+        "name": "نیازی به کلمه بیدارسازی نیست"
       },
       "dnd": {
         "name": "عدم مزاحمت (DnD)"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "بالا بردن شاسی روی فرش"
       },
+      "lower_hatch_control": {
+        "name": "کنترل دریچه پایینی (کاملاً باز)"
+      },
       "map_saving": {
         "name": "ذخیره نقشه"
       },
       "max_suction_power": {
         "name": "حداکثر قدرت مکش"
+      },
+      "minimal_voice_prompts": {
+        "name": "حداقل اعلان‌های صوتی"
       },
       "mop_extend": {
         "name": "گسترش تی"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "عکس حیوان خانگی"
+      },
+      "power_saving": {
+        "name": "نظافت با صرفه‌جویی در انرژی"
       },
       "pressurized_cleaning": {
         "name": "تمیزکاری تحت فشار"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "وضعیت پوشش غلتک"
+      },
+      "mechanical_foot_status": {
+        "name": "پای جمع‌شونده برای عبور از موانع"
       },
       "problem": {
         "name": "مشکل",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "حجم آب",
           "description": "میزان آب برای هر اتاق."
+        },
+        "water_stain_cleaning": {
+          "name": "تمیزکاری لک آب",
+          "description": "مخزن آب ربات در حین تمیزکاری آب رها نمی‌کند. فقط طی کشیدن خشک انجام می‌شود."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "حجم آب",
           "description": "میزان آب برای منطقه."
+        },
+        "water_stain_cleaning": {
+          "name": "تمیزکاری لک آب",
+          "description": "مخزن آب ربات در حین تمیزکاری آب رها نمی‌کند. فقط طی کشیدن خشک انجام می‌شود."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "حجم آب",
           "description": "میزان آب."
+        },
+        "water_stain_cleaning": {
+          "name": "تمیزکاری لک آب",
+          "description": "مخزن آب ربات در حین تمیزکاری آب رها نمی‌کند. فقط طی کشیدن خشک انجام می‌شود."
         }
       }
     },

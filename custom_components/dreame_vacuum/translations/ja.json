@@ -618,6 +618,15 @@
           "restricted": "進入禁止エリア"
         }
       },
+      "obstacle_crossing": {
+        "name": "障害物横断設定",
+        "state": {
+          "off": "オフ",
+          "hurdle": "ハードル走式障害物通過",
+          "synchronized": "障害物同時通過",
+          "intelligent": "スマートな障害物横断"
+        }
+      },
       "order": {
         "name": "順序",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "時間別",
           "by_room": "部屋別",
           "intelligent": "インテリジェント"
+        }
+      },
+      "stain_recognition": {
+        "name": "汚れ検出",
+        "state": {
+          "off": "オフ",
+          "clean": "清掃",
+          "avoid": "回避"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "ストリーミング音声プロンプト",
+        "state": {
+          "quiet": "静音",
+          "weak": "お知らせ",
+          "strong": "大事なお知らせ"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "アクティブライト強化検知"
+      },
       "active_suspension_crossing": {
         "name": "アクティブサスペンション乗り越え"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "清掃順序"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "障害物横断用の格納式脚"
+      },
       "close_roller_cover_on_carpet": {
         "name": "カーペットでローラーカバーを閉じる"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "しっかりモップ水洗い"
+      },
+      "disable_voice_wake_up": {
+        "name": "ウェイクワードが不要"
       },
       "dnd": {
         "name": "おやすみモード"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "カーペットでシャーシを持ち上げる"
       },
+      "lower_hatch_control": {
+        "name": "下部ハッチコントロール (完全開放)"
+      },
       "map_saving": {
         "name": "マップ保存"
       },
       "max_suction_power": {
         "name": "最大吸引力"
+      },
+      "minimal_voice_prompts": {
+        "name": "最小限の音声プロンプト"
       },
       "mop_extend": {
         "name": "モップ拡張"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "ペット撮影"
+      },
+      "power_saving": {
+        "name": "省エネ清掃"
       },
       "pressurized_cleaning": {
         "name": "加圧清掃"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "ローラーカバーの状態"
+      },
+      "mechanical_foot_status": {
+        "name": "障害物を乗り越えるための格納式脚"
       },
       "problem": {
         "name": "問題",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "水量",
           "description": "選択した各部屋の水量レベル（カスタマイズ清掃パラメータで上書きされない限り）。"
+        },
+        "water_stain_cleaning": {
+          "name": "水垢清掃",
+          "description": "掃除中、掃除本体のウォータータンクから水が出なくなります。ドライモッピングのみ実施されます。"
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "水量",
           "description": "選択した各ゾーンの水量レベル。"
+        },
+        "water_stain_cleaning": {
+          "name": "水垢清掃",
+          "description": "掃除中、掃除本体のウォータータンクから水が出なくなります。ドライモッピングのみ実施されます。"
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "水量",
           "description": "選択した各ゾーンの水量レベル。"
+        },
+        "water_stain_cleaning": {
+          "name": "水垢清掃",
+          "description": "掃除中、掃除本体のウォータータンクから水が出なくなります。ドライモッピングのみ実施されます。"
         }
       }
     },

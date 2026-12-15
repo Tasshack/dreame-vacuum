@@ -31,7 +31,6 @@ EXCLUDED_KEYS = [
     "SERIAL_NUMBER",
     "WIFI_MAP",
     "MATTER_QR_CODE",
-    "CLEANING_PROGRESS_INFO",
     "STREAM_STATUS",
     "ap",
     "auth_key",
@@ -210,7 +209,7 @@ def _properties(device: Any) -> dict[str, Any] | None:
     properties: dict[str, Any] = {}
     for did, value in data.items():
         did_value = did.value if isinstance(did, Enum) else did
-        if did_value not in requested:
+        if did_value not in requested or did_value == DreameVacuumProperty.CLEANING_PROGRESS_INFO.value:
             continue
         if isinstance(value, str) and any(key in value for key in ('"object_name"', '"mapobj"', *packed)):
             continue
@@ -222,6 +221,13 @@ def _properties(device: Any) -> dict[str, Any] | None:
         parsed = _get(device, source)
         if isinstance(parsed, dict):
             properties.update(parsed)
+    cleaning_progress_info = _get(_get(device, "status"), "cleaning_progress_info")
+    if cleaning_progress_info is not None:
+        properties[DreameVacuumProperty.CLEANING_PROGRESS_INFO.name] = (
+            cleaning_progress_info.as_dict()
+            if callable(getattr(cleaning_progress_info, "as_dict", None))
+            else cleaning_progress_info
+        )
     return dict(sorted(properties.items()))
 
 

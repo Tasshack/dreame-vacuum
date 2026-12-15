@@ -618,6 +618,15 @@
           "restricted": "Rajoitettu alue"
         }
       },
+      "obstacle_crossing": {
+        "name": "Esteen ylityksen asetukset",
+        "state": {
+          "off": "Pois päältä",
+          "hurdle": "Estejuoksumainen esteen ylitys",
+          "synchronized": "Synkronoitu esteen ylitys",
+          "intelligent": "Älykäs esteiden ylitys"
+        }
+      },
       "order": {
         "name": "Järjestys",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "Ajan mukaan",
           "by_room": "Huoneen mukaan",
           "intelligent": "Älykäs"
+        }
+      },
+      "stain_recognition": {
+        "name": "Tahran tunnistus",
+        "state": {
+          "off": "Pois päältä",
+          "clean": "Puhdista",
+          "avoid": "Vältä"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Striimauksen puhekehote",
+        "state": {
+          "quiet": "Hiljainen",
+          "weak": "Heikko",
+          "strong": "Voimakas"
         }
       },
       "suction_level": {
@@ -1082,7 +1107,7 @@
               "turn_suffocate": "Robotti on jumissa tai se ei voi kääntyä\nRobotti voi olla tukossa tai jumissa.",
               "forward_suffocate": "Robotti on jumissa tai se ei voi liikkua eteenpäin\nRobotti voi olla tukossa tai jumissa.",
               "charger_get": "Telakkaa ei löydy\nTarkista, onko virtajohto kytketty oikein.",
-              "battery_low": "Akku vähissä\nAkun varaustaso on liian alhainen. Ole hyvä ja veloita.",
+              "battery_low": "Akku vähissä\nAkun varaustaso on liian alhainen. Ole hyvä ja lataa.",
               "charge_fault": "Latausvirhe\nPyyhi robotin latauskoskettimet ja automaattisesti tyhjennetty alusta kuivalla liinalla.",
               "battery_percentage": "Akun varaustason virhe",
               "heart": "Sisäinen virhe\nYritä käynnistää robotti uudelleen.",
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Aktiivisella valolla tehostettu tunnistus"
+      },
       "active_suspension_crossing": {
         "name": "Aktiivinen jousitettu ylitys"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Puhdistusjärjestys"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Esteitä ylittävä jalka esteiden ylitystä varten"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Sulje telaharjan suojus matolla"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Perusteellinen mopin pesu"
+      },
+      "disable_voice_wake_up": {
+        "name": "Ei tarvita herätyssanaa"
       },
       "dnd": {
         "name": "Älä häiritse -tila (DnD)"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Nosta runko matolla"
       },
+      "lower_hatch_control": {
+        "name": "Alemman luukun ohjaus (Täysin auki)"
+      },
       "map_saving": {
         "name": "Kartan tallennus"
       },
       "max_suction_power": {
         "name": "Suurin imuteho"
+      },
+      "minimal_voice_prompts": {
+        "name": "Minimalistiset äänikehotteet"
       },
       "mop_extend": {
         "name": "Mopin pidennys"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Lemmikkikuva"
+      },
+      "power_saving": {
+        "name": "Virtaa säästävä puhdistus"
       },
       "pressurized_cleaning": {
         "name": "Paineistettu siivous"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Rullan kannen tila"
+      },
+      "mechanical_foot_status": {
+        "name": "Sisäänvedettävä jalka esteiden ylittämiseksi"
       },
       "problem": {
         "name": "Ongelma",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Veden määrä",
           "description": "Veden määrä kullekin valitulle huoneelle (ellei sitä ole ohitettu mukautetun siivouksen parametrilla)."
+        },
+        "water_stain_cleaning": {
+          "name": "Vesitahran puhdistus",
+          "description": "Robotin vesisäiliöstä ei lasketa vettä siivouksen aikana. Ainoastaan kuivamoppaus suoritetaan."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Veden määrä",
           "description": "Veden määrä kullekin valitulle alueelle."
+        },
+        "water_stain_cleaning": {
+          "name": "Vesitahran puhdistus",
+          "description": "Robotin vesisäiliöstä ei lasketa vettä siivouksen aikana. Ainoastaan kuivamoppaus suoritetaan."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Veden määrä",
           "description": "Veden määrä kullekin valitulle alueelle."
+        },
+        "water_stain_cleaning": {
+          "name": "Vesitahran puhdistus",
+          "description": "Robotin vesisäiliöstä ei lasketa vettä siivouksen aikana. Ainoastaan kuivamoppaus suoritetaan."
         }
       }
     },

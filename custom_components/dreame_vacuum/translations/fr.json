@@ -618,6 +618,15 @@
           "restricted": "Zone restreinte"
         }
       },
+      "obstacle_crossing": {
+        "name": "Paramètres de franchissement d’obstacles",
+        "state": {
+          "off": "Désactivé",
+          "hurdle": "Franchissement d'obstacles de type haies",
+          "synchronized": "Franchissement des obstacles synchronisé",
+          "intelligent": "Franchissement intelligent d’obstacles"
+        }
+      },
       "order": {
         "name": "Ordre",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "Par heure",
           "by_room": "Par chambre",
           "intelligent": "Intelligent"
+        }
+      },
+      "stain_recognition": {
+        "name": "Identification des taches",
+        "state": {
+          "off": "Désactivé",
+          "clean": "Nettoyer",
+          "avoid": "Éviter"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Invite vocale en continu",
+        "state": {
+          "quiet": "Silencieux",
+          "weak": "Faible",
+          "strong": "Élevé"
         }
       },
       "suction_level": {
@@ -1082,7 +1107,7 @@
               "turn_suffocate": "Le robot est coincé ou ne peut pas tourner\nLe robot est peut-être bloqué ou coincé.",
               "forward_suffocate": "Le robot est coincé ou ne peut pas avancer\nLe robot est peut-être bloqué ou coincé.",
               "charger_get": "Impossible de localiser la station\nVeuillez vérifier si le cordon d'alimentation est correctement branché.",
-              "battery_low": "Batterie faible\nLe niveau de la batterie est trop faible. Veuillez facturer.",
+              "battery_low": "Batterie faible\nLe niveau de la batterie est trop faible. Veuillez recharger le robot.",
               "charge_fault": "Erreur de chargement\nVeuillez utiliser un chiffon sec pour essuyer les contacts de charge du robot et de la base à vidage automatique.",
               "battery_percentage": "Erreur lors de la lecture du niveau de batterie",
               "heart": "Erreur interne\nVeuillez essayer de redémarrer le robot.",
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Détection renforcée par lumière active"
+      },
       "active_suspension_crossing": {
         "name": "Franchissement par suspension active"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Ordre de nettoyage"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Pied rétractable pour le franchissement d’obstacles"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Fermer le couvercle du rouleau sur le tapis"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Lavage approfondi de la serpillière"
+      },
+      "disable_voice_wake_up": {
+        "name": "Sans mot d’activation"
       },
       "dnd": {
         "name": "DnD"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Soulever le châssis sur le tapis"
       },
+      "lower_hatch_control": {
+        "name": "Contrôle de la trappe inférieure (Ouverture totale)"
+      },
       "map_saving": {
         "name": "Enregistrement de la carte"
       },
       "max_suction_power": {
         "name": "Puissance d'aspiration maximale"
+      },
+      "minimal_voice_prompts": {
+        "name": "Alertes vocales réduites"
       },
       "mop_extend": {
         "name": "Extension de la serpillière"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Photo d'animal"
+      },
+      "power_saving": {
+        "name": "Nettoyage à économie d'énergie"
       },
       "pressurized_cleaning": {
         "name": "Nettoyage sous pression"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "État du couvercle de rouleau"
+      },
+      "mechanical_foot_status": {
+        "name": "Pieds rétractables pour franchir les obstacles"
       },
       "problem": {
         "name": "Problème",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Volume d'eau",
           "description": "Niveau d'eau pour chaque pièce sélectionnée (sauf s'il est annulé par un paramètre de nettoyage personnalisé)."
+        },
+        "water_stain_cleaning": {
+          "name": "Nettoyage des taches d'eau",
+          "description": "Le réservoir d'eau du robot ne libèrera pas d'eau pendant le nettoyage. Seul le lavage à sec sera effectué."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Volume d'eau",
           "description": "Niveau d'eau pour chaque zone sélectionnée."
+        },
+        "water_stain_cleaning": {
+          "name": "Nettoyage des taches d'eau",
+          "description": "Le réservoir d'eau du robot ne libèrera pas d'eau pendant le nettoyage. Seul le lavage à sec sera effectué."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Volume d'eau",
           "description": "Niveau d'eau pour chaque zone sélectionnée."
+        },
+        "water_stain_cleaning": {
+          "name": "Nettoyage des taches d'eau",
+          "description": "Le réservoir d'eau du robot ne libèrera pas d'eau pendant le nettoyage. Seul le lavage à sec sera effectué."
         }
       }
     },

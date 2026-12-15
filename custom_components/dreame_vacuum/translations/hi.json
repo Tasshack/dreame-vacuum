@@ -618,6 +618,15 @@
           "restricted": "प्रतिबंधित क्षेत्र"
         }
       },
+      "obstacle_crossing": {
+        "name": "बाधा पार करने की सेटिंग",
+        "state": {
+          "off": "बंद",
+          "hurdle": "बाधा दौड़ शैली में बाधा पार करना",
+          "synchronized": "दोनों पैरों से सिंक्रोनाइज्ड बाधा पार करना",
+          "intelligent": "बुद्धिमान बाधा पार करना"
+        }
+      },
       "order": {
         "name": "क्रम",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "समय के अनुसार",
           "by_room": "कमरे के अनुसार",
           "intelligent": "बुद्धिमान"
+        }
+      },
+      "stain_recognition": {
+        "name": "दाग पहचान",
+        "state": {
+          "off": "बंद",
+          "clean": "सफ़ाई",
+          "avoid": "परिहार"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "स्ट्रीमिंग वॉयस प्रॉम्प्ट",
+        "state": {
+          "quiet": "शांत",
+          "weak": "कमज़ोर",
+          "strong": "मज़बूत"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "सक्रिय प्रकाश के साथ उन्नत पहचान"
+      },
       "active_suspension_crossing": {
         "name": "सक्रिय सस्पेंशन पार करना"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "सफाई क्रम"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "बाधा पार करने के लिए पीछे खिंचने वाला पैर"
+      },
       "close_roller_cover_on_carpet": {
         "name": "कालीन पर रोलर कवर बंद करें"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "गहरा मॉप धुलाई"
+      },
+      "disable_voice_wake_up": {
+        "name": "वेक वर्ड की आवश्यकता नहीं"
       },
       "dnd": {
         "name": "DnD"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "कालीन पर चेसिस उठाएं"
       },
+      "lower_hatch_control": {
+        "name": "निचला हैच नियंत्रण (पूरी तरह खुला)"
+      },
       "map_saving": {
         "name": "मैप सहेजना"
       },
       "max_suction_power": {
         "name": "अधिकतम सक्शन पावर"
+      },
+      "minimal_voice_prompts": {
+        "name": "न्यूनतम वॉयस प्रॉम्प्ट"
       },
       "mop_extend": {
         "name": "मॉप विस्तार"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "पालतू जानवर की तस्वीर"
+      },
+      "power_saving": {
+        "name": "ऊर्जा-बचत सफ़ाई"
       },
       "pressurized_cleaning": {
         "name": "दबावयुक्त सफाई"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "रोलर कवर स्थिति"
+      },
+      "mechanical_foot_status": {
+        "name": "बाधा पार करने के लिए पीछे खिंचने वाला पैर"
       },
       "problem": {
         "name": "समस्या",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "पानी की मात्रा",
           "description": "प्रत्येक चयनित कमरे के लिए जल स्तर (जब तक कि इसे अनुकूलित सफाई पैरामीटर द्वारा ओवरराइड न किया जाए)।"
+        },
+        "water_stain_cleaning": {
+          "name": "पानी के दाग की सफाई",
+          "description": "सफाई के दौरान रोबोट की पानी की टंकी पानी नहीं छोड़ेगी। केवल सूखा पोछा लगाया जाएगा।"
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "पानी की मात्रा",
           "description": "प्रत्येक चयनित ज़ोन के लिए जल स्तर।"
+        },
+        "water_stain_cleaning": {
+          "name": "पानी के दाग की सफाई",
+          "description": "सफाई के दौरान रोबोट की पानी की टंकी पानी नहीं छोड़ेगी। केवल सूखा पोछा लगाया जाएगा।"
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "पानी की मात्रा",
           "description": "प्रत्येक चयनित ज़ोन के लिए जल स्तर।"
+        },
+        "water_stain_cleaning": {
+          "name": "पानी के दाग की सफाई",
+          "description": "सफाई के दौरान रोबोट की पानी की टंकी पानी नहीं छोड़ेगी। केवल सूखा पोछा लगाया जाएगा।"
         }
       }
     },

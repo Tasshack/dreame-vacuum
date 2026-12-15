@@ -618,6 +618,15 @@
           "restricted": "Omezená zóna"
         }
       },
+      "obstacle_crossing": {
+        "name": "Nastavení překonávání překážek",
+        "state": {
+          "off": "Vypnuto",
+          "hurdle": "Překonávání ve stylu běhu přes překážky",
+          "synchronized": "Synchronizované překonávání překážek",
+          "intelligent": "Inteligentní překonávání překážek"
+        }
+      },
       "order": {
         "name": "Pořadí",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "Podle času",
           "by_room": "Podle místnosti",
           "intelligent": "Inteligentní"
+        }
+      },
+      "stain_recognition": {
+        "name": "Identifikace skvrn",
+        "state": {
+          "off": "Vypnuto",
+          "clean": "Uklízet",
+          "avoid": "Vyhnout se"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Streamování hlasové výzvy",
+        "state": {
+          "quiet": "Tichý",
+          "weak": "Slabé",
+          "strong": "Silné"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Aktivní detekce s využitím světla"
+      },
       "active_suspension_crossing": {
         "name": "Přejíždění s aktivním odpružením"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Pořadí úklidu"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Výsuvná noha pro překonávání překážek"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Zavřít kryt válce na koberci"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Hloubkové mytí mopu"
+      },
+      "disable_voice_wake_up": {
+        "name": "Slovo pro probuzení není nutné"
       },
       "dnd": {
         "name": "DnD"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Zvednout podvozek na koberci"
       },
+      "lower_hatch_control": {
+        "name": "Ovládání spodního poklopu (Plně otevřený)"
+      },
       "map_saving": {
         "name": "Ukládání mapy"
       },
       "max_suction_power": {
         "name": "Maximální sací výkon"
+      },
+      "minimal_voice_prompts": {
+        "name": "Minimální hlasová oznámení"
       },
       "mop_extend": {
         "name": "Vysunutí mopu"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Fotka mazlíčka"
+      },
+      "power_saving": {
+        "name": "Úsporný úklid"
       },
       "pressurized_cleaning": {
         "name": "Tlakové čištění"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Stav krytu válce"
+      },
+      "mechanical_foot_status": {
+        "name": "Výsuvná noha k překonávání překážek"
       },
       "problem": {
         "name": "Problém",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Objem vody",
           "description": "Úroveň vody pro každou vybranou místnost (pokud není přepsána upraveným parametrem uklízení)."
+        },
+        "water_stain_cleaning": {
+          "name": "Uklízení vodních skvrn",
+          "description": "Během úklidu se z nádržky na vodu v robotovi nebude vypouštět voda. Provede se pouze suché vytření."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Objem vody",
           "description": "Úroveň vody pro každou vybranou zónu."
+        },
+        "water_stain_cleaning": {
+          "name": "Uklízení vodních skvrn",
+          "description": "Během úklidu se z nádržky na vodu v robotovi nebude vypouštět voda. Provede se pouze suché vytření."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Objem vody",
           "description": "Úroveň vody pro každou vybranou zónu."
+        },
+        "water_stain_cleaning": {
+          "name": "Uklízení vodních skvrn",
+          "description": "Během úklidu se z nádržky na vodu v robotovi nebude vypouštět voda. Provede se pouze suché vytření."
         }
       }
     },

@@ -54,6 +54,9 @@ from .dreame import (
     DreameVacuumWashingMode,
     DreameVacuumWaterTemperature,
     DreameVacuumAutoLDSCoverage,
+    DreameVacuumObstacleCrossing,
+    DreameVacuumStreamingVoicePrompt,
+    DreameVacuumStainRecognition,
     DreameVacuumSecondCleaning,
     DreameVacuumCleaningRoute,
     DreameVacuumCustomMoppingRoute,
@@ -443,6 +446,36 @@ SELECTS: tuple[DreameVacuumSelectEntityDescription, ...] = (
         exists_fn=lambda description, device: device.capability.auto_lds_lifting,
     ),
     DreameVacuumSelectEntityDescription(
+        property_key=DreameVacuumProperty.OBSTACLE_CROSSING,
+        icon="mdi:boom-gate-arrow-up",
+        entity_category=EntityCategory.CONFIG,
+        value_int_fn=lambda value, entity: DreameVacuumObstacleCrossing[value.upper()].value,
+        exists_fn=lambda description, device: device.capability.obstacle_crossing
+        and device.capability.intelligent_obstacle_crossing,
+        available_fn=lambda device: not (
+            device.capability.clearance_leg_obstacle_crossing
+            and device.get_property(DreameVacuumProperty.CLEARANCE_LEG_OBSTACLE_CROSSING) == 0
+        ),
+    ),
+    DreameVacuumSelectEntityDescription(
+        property_key=DreameVacuumAutoSwitchProperty.STREAMING_VOICE_PROMPT,
+        icon="mdi:account-tie-voice",
+        entity_category=EntityCategory.CONFIG,
+        value_int_fn=lambda value, entity: DreameVacuumStreamingVoicePrompt[value.upper()].value,
+        exists_fn=lambda description, device: device.capability.camera_streaming
+        and device.capability.quiet_streaming_voice_prompt
+        and DreameVacuumEntityDescription().exists_fn(description, device),
+    ),
+    DreameVacuumSelectEntityDescription(
+        property_key=DreameVacuumProperty.STAIN_RECOGNITION,
+        icon="mdi:liquid-spot",
+        entity_category=EntityCategory.CONFIG,
+        value_int_fn=lambda value, entity: DreameVacuumStainRecognition[value.upper()].value,
+        exists_fn=lambda description, device: device.capability.fluid_detection
+        and device.capability.stain_recognition
+        and DreameVacuumEntityDescription().exists_fn(description, device),
+    ),
+    DreameVacuumSelectEntityDescription(
         key="auto_empty_mode",
         icon_fn=lambda value, device: (
             AUTO_EMPTY_MODE_V2_TO_ICON.get(device.status.auto_empty_mode, "mdi:autorenew")
@@ -669,7 +702,7 @@ SEGMENT_SELECTS: tuple[DreameVacuumSelectEntityDescription, ...] = (
             and not device.status.cruising
             and (
                 segment.cleaning_mode is DreameVacuumCleaningMode.MOPPING.value
-                and not device.capability.cleaning_route_v2
+                or device.capability.cleaning_route_v2
             )
             and not device.status.cleangenius_cleaning
         ),

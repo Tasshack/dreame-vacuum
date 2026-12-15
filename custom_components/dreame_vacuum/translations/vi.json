@@ -618,6 +618,15 @@
           "restricted": "Vùng hạn chế"
         }
       },
+      "obstacle_crossing": {
+        "name": "Cài đặt vượt chướng ngại vật",
+        "state": {
+          "off": "Tắt",
+          "hurdle": "Vượt Chướng Ngại Kiểu Rào Cản",
+          "synchronized": "Vượt Chướng Ngại Đồng Bộ",
+          "intelligent": "Vượt chướng ngại vật thông minh"
+        }
+      },
       "order": {
         "name": "Thứ tự",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "Theo thời gian",
           "by_room": "Theo phòng",
           "intelligent": "Thông minh"
+        }
+      },
+      "stain_recognition": {
+        "name": "Nhận Dạng Vết Bẩn",
+        "state": {
+          "off": "Tắt",
+          "clean": "Làm sạch",
+          "avoid": "Tránh"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Lời nhắc giọng nói khi truyền phát",
+        "state": {
+          "quiet": "Chế độ im lặng",
+          "weak": "Yếu",
+          "strong": "Mạnh mẽ"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Phát hiện tăng cường bằng ánh sáng chủ động"
+      },
       "active_suspension_crossing": {
         "name": "Vượt bằng hệ thống treo chủ động"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Thứ tự dọn dẹp"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Chân có thể thu gọn để vượt chướng ngại vật"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Đóng nắp chổi lăn trên thảm"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Giặt giẻ lau sâu"
+      },
+      "disable_voice_wake_up": {
+        "name": "Không cần từ đánh thức"
       },
       "dnd": {
         "name": "Chế độ không làm phiền (DnD)"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Nâng khung gầm trên thảm"
       },
+      "lower_hatch_control": {
+        "name": "Điều khiển cửa dưới (Mở hoàn toàn)"
+      },
       "map_saving": {
         "name": "Lưu bản đồ"
       },
       "max_suction_power": {
         "name": "Lực hút tối đa"
+      },
+      "minimal_voice_prompts": {
+        "name": "Giảm tối đa lời nhắc bằng giọng nói"
       },
       "mop_extend": {
         "name": "Mở rộng giẻ lau"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Ảnh thú cưng"
+      },
+      "power_saving": {
+        "name": "Làm sạch tiết kiệm điện"
       },
       "pressurized_cleaning": {
         "name": "Làm sạch có áp lực"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Trạng thái nắp che con lăn"
+      },
+      "mechanical_foot_status": {
+        "name": "Chân có thể thu gọn để vượt qua vật cản"
       },
       "problem": {
         "name": "Sự cố",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Lượng nước",
           "description": "Mức nước cho mỗi phòng đã chọn (trừ khi nó bị ghi đè bởi thông số làm sạch tùy chỉnh)."
+        },
+        "water_stain_cleaning": {
+          "name": "Làm sạch vết nước",
+          "description": "Ngăn chứa nước của rô-bốt sẽ không xả nước trong quá trình lau dọn. Chức năng Chỉ lau khô sẽ được thực hiện."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Lượng nước",
           "description": "Mức nước cho mỗi vùng đã chọn."
+        },
+        "water_stain_cleaning": {
+          "name": "Làm sạch vết nước",
+          "description": "Ngăn chứa nước của rô-bốt sẽ không xả nước trong quá trình lau dọn. Chức năng Chỉ lau khô sẽ được thực hiện."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Lượng nước",
           "description": "Mức nước cho mỗi vùng đã chọn."
+        },
+        "water_stain_cleaning": {
+          "name": "Làm sạch vết nước",
+          "description": "Ngăn chứa nước của rô-bốt sẽ không xả nước trong quá trình lau dọn. Chức năng Chỉ lau khô sẽ được thực hiện."
         }
       }
     },

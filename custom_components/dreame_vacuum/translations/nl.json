@@ -618,6 +618,15 @@
           "restricted": "Verboden zone"
         }
       },
+      "obstacle_crossing": {
+        "name": "Instellingen voor passeren van obstakels",
+        "state": {
+          "off": "Uit",
+          "hurdle": "Over obstakels gaan in hindernisstijl",
+          "synchronized": "Gesynchroniseerd over obstakels gaan",
+          "intelligent": "Intelligent over obstakels gaan"
+        }
+      },
       "order": {
         "name": "Volgorde",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "Per Tijd",
           "by_room": "Per Kamer",
           "intelligent": "Slim"
+        }
+      },
+      "stain_recognition": {
+        "name": "Identificatie van vlekken",
+        "state": {
+          "off": "Uit",
+          "clean": "Reinigen",
+          "avoid": "Vermijden"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Streaming spraakbericht",
+        "state": {
+          "quiet": "Stil",
+          "weak": "Zwak",
+          "strong": "Sterk"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Detectie met actieve-lichtversterking"
+      },
       "active_suspension_crossing": {
         "name": "Actieve ophanging oversteek"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Schoonmaakvolgorde"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Intrekbare poot om over obstakels te gaan"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Rolborstelkap sluiten op tapijt"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Grondige dweilwas"
+      },
+      "disable_voice_wake_up": {
+        "name": "Geen activeringswoord vereist"
       },
       "dnd": {
         "name": "DnD"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Chassis optillen op tapijt"
       },
+      "lower_hatch_control": {
+        "name": "Bediening onderste luik (Volledig open)"
+      },
       "map_saving": {
         "name": "Kaart opslaan"
       },
       "max_suction_power": {
         "name": "Maximale zuigkracht"
+      },
+      "minimal_voice_prompts": {
+        "name": "Minimale spraakmeldingen"
       },
       "mop_extend": {
         "name": "Dweil uitschuiven"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Huisdierfoto"
+      },
+      "power_saving": {
+        "name": "Reiniging met energiebesparing"
       },
       "pressurized_cleaning": {
         "name": "Onder druk reinigen"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Status rolkap"
+      },
+      "mechanical_foot_status": {
+        "name": "Intrekbare poot om over obstakels heen te gaan"
       },
       "problem": {
         "name": "Probleem",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Waterhoeveelheid",
           "description": "Waterniveau voor elke geselecteerde kamer (tenzij dit wordt overschreven door aangepaste schoonmaakparameters)."
+        },
+        "water_stain_cleaning": {
+          "name": "Water vlek schoonmaak",
+          "description": "De watertank van de robot geeft geen water af tijdens het reinigen. Er wordt alleen droog dweilen uitgevoerd."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Waterhoeveelheid",
           "description": "Waterniveau voor elke geselecteerde zone."
+        },
+        "water_stain_cleaning": {
+          "name": "Water vlek schoonmaak",
+          "description": "De watertank van de robot geeft geen water af tijdens het reinigen. Er wordt alleen droog dweilen uitgevoerd."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Waterhoeveelheid",
           "description": "Waterniveau voor elke geselecteerde zone."
+        },
+        "water_stain_cleaning": {
+          "name": "Water vlek schoonmaak",
+          "description": "De watertank van de robot geeft geen water af tijdens het reinigen. Er wordt alleen droog dweilen uitgevoerd."
         }
       }
     },

@@ -618,6 +618,15 @@
           "restricted": "Zona restrita"
         }
       },
+      "obstacle_crossing": {
+        "name": "Definições de transposição de obstáculos",
+        "state": {
+          "off": "Desligado",
+          "hurdle": "Travessia de obstáculos de tipo barreira",
+          "synchronized": "Cruzamento Sincronizado de Obstáculos",
+          "intelligent": "Transposição inteligente de obstáculos"
+        }
+      },
       "order": {
         "name": "Ordem",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "Por tempo",
           "by_room": "Por quarto",
           "intelligent": "Inteligente"
+        }
+      },
+      "stain_recognition": {
+        "name": "Identificação de Mancha",
+        "state": {
+          "off": "Desligado",
+          "clean": "Limpar",
+          "avoid": "Evitar"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Aviso de voz em streaming",
+        "state": {
+          "quiet": "Silencioso",
+          "weak": "Fraco",
+          "strong": "Forte"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Deteção melhorada por luz ativa"
+      },
       "active_suspension_crossing": {
         "name": "Cruzamento com suspensão ativa"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Sequência de limpeza"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Perna retrátil para transposição de obstáculos"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Fechar tampa do rolo no tapete"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Lavagem profunda da mopa"
+      },
+      "disable_voice_wake_up": {
+        "name": "Sem necessidade de palavra de ativação"
       },
       "dnd": {
         "name": "Não incomodar"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Levantar chassis no tapete"
       },
+      "lower_hatch_control": {
+        "name": "Controlo da portinhola inferior (Totalmente aberta)"
+      },
       "map_saving": {
         "name": "Guardar mapa"
       },
       "max_suction_power": {
         "name": "Potência máxima de sucção"
+      },
+      "minimal_voice_prompts": {
+        "name": "Alertas de voz mínimos"
       },
       "mop_extend": {
         "name": "Extensão da mopa"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Foto de animal"
+      },
+      "power_saving": {
+        "name": "Limpeza de baixo consumo de energia"
       },
       "pressurized_cleaning": {
         "name": "Limpeza pressurizada"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Estado da tampa do rolo"
+      },
+      "mechanical_foot_status": {
+        "name": "Perna retrátil para transpor obstáculos"
       },
       "problem": {
         "name": "Problema",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Volume de água",
           "description": "Nível de água para cada quarto selecionado (a menos que seja substituído pelo parâmetro de limpeza personalizada)."
+        },
+        "water_stain_cleaning": {
+          "name": "Limpeza de manchas de água",
+          "description": "O depósito de água do robô não libertará água durante a limpeza. Apenas será efetuada a limpeza a seco."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Volume de água",
           "description": "Nível de água para cada zona selecionada."
+        },
+        "water_stain_cleaning": {
+          "name": "Limpeza de manchas de água",
+          "description": "O depósito de água do robô não libertará água durante a limpeza. Apenas será efetuada a limpeza a seco."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Volume de água",
           "description": "Nível de água para cada zona selecionada."
+        },
+        "water_stain_cleaning": {
+          "name": "Limpeza de manchas de água",
+          "description": "O depósito de água do robô não libertará água durante a limpeza. Apenas será efetuada a limpeza a seco."
         }
       }
     },

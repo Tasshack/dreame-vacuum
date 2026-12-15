@@ -618,6 +618,15 @@
           "restricted": "禁区"
         }
       },
+      "obstacle_crossing": {
+        "name": "越障设置",
+        "state": {
+          "off": "关闭",
+          "hurdle": "跨栏式越障",
+          "synchronized": "双足同步越障",
+          "intelligent": "智能越障"
+        }
+      },
       "order": {
         "name": "排序",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "根据时间",
           "by_room": "根据房间",
           "intelligent": "智能"
+        }
+      },
+      "stain_recognition": {
+        "name": "污渍识别",
+        "state": {
+          "off": "关闭",
+          "clean": "清洁",
+          "avoid": "规避"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "语音流播",
+        "state": {
+          "quiet": "轻打扰",
+          "weak": "轻提示",
+          "strong": "强提示"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "主动光增强识别"
+      },
       "active_suspension_crossing": {
         "name": "主动悬挂越障"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "清扫顺序"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "机械足越障"
+      },
       "close_roller_cover_on_carpet": {
         "name": "地毯上关闭滚刷盖"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "精细洗抹布"
+      },
+      "disable_voice_wake_up": {
+        "name": "免唤醒"
       },
       "dnd": {
         "name": "勿扰"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "地毯抬升底盘"
       },
+      "lower_hatch_control": {
+        "name": "下舱门调控 (全开)"
+      },
       "map_saving": {
         "name": "地图保存"
       },
       "max_suction_power": {
         "name": "超强吸力"
+      },
+      "minimal_voice_prompts": {
+        "name": "极简播报"
       },
       "mop_extend": {
         "name": "拖布外扩"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "宠物抓拍"
+      },
+      "power_saving": {
+        "name": "省电清洁"
       },
       "pressurized_cleaning": {
         "name": "加压清洁"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "主刷罩状态"
+      },
+      "mechanical_foot_status": {
+        "name": "机械足越障"
       },
       "problem": {
         "name": "问题",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "水量",
           "description": "每个选定房间的用水量(除非被自定义清洁参数覆盖)。"
+        },
+        "water_stain_cleaning": {
+          "name": "水渍清洁",
+          "description": "清洁过程中主机水箱不出水，仅执行干拖。"
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "水量",
           "description": "每个选定区域的用水量"
+        },
+        "water_stain_cleaning": {
+          "name": "水渍清洁",
+          "description": "清洁过程中主机水箱不出水，仅执行干拖。"
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "水量",
           "description": "每个选定区域的用水量。"
+        },
+        "water_stain_cleaning": {
+          "name": "水渍清洁",
+          "description": "清洁过程中主机水箱不出水，仅执行干拖。"
         }
       }
     },

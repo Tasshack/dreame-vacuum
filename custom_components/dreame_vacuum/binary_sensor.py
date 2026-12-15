@@ -51,6 +51,15 @@ BINARY_SENSORS: tuple[BinarySensorEntityDescription, ...] = (
         exists_fn=lambda description, device: bool(device.capability.roller_cover),
     ),
     DreameVacuumBinarySensorEntityDescription(
+        property_key=DreameVacuumProperty.MECHANICAL_FOOT_STATUS,
+        icon_fn=lambda value, device: (
+            "mdi:arrow-up-bold-circle-outline" if value else "mdi:arrow-down-bold-circle-outline"
+        ),
+        device_class=BinarySensorDeviceClass.OPENING,
+        value_fn=lambda value, entity: value == 1,
+        exists_fn=lambda description, device: bool(device.capability.obstacle_crossing),
+    ),
+    DreameVacuumBinarySensorEntityDescription(
         key="lds_status",
         name="LDS Status",
         property_key=DreameVacuumProperty.LDS_STATE,
@@ -58,6 +67,7 @@ BINARY_SENSORS: tuple[BinarySensorEntityDescription, ...] = (
         device_class=BinarySensorDeviceClass.OPENING,
         value_fn=lambda value, entity: bool(value),
         exists_fn=lambda description, device: bool(device.capability.auto_lds_lifting),
+        available_fn=lambda device: True,
     ),
     DreameVacuumBinarySensorEntityDescription(
         key="problem",

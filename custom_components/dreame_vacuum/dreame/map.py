@@ -88,6 +88,7 @@ from .types import (
     Paths,
     Angle,
     RestartableTimer,
+    CleaningProgressInfo,
 )
 from .const import (
     MAP_PARAMETER_NAME,
@@ -625,6 +626,17 @@ class DreameMapVacuumMapManager:
         return partial_map
 
     def _add_cloud_map_data(self, partial_map_data, object_name, object_name_timestamp):
+        if self._current_map_id is not None and self._current_map_id != self._latest_map_id:
+            _LOGGER.info(
+                "Map ID Changed: %s -> %s",
+                self._current_map_id,
+                self._latest_map_id,
+            )
+
+            self._current_frame_id = None
+            self._current_map_id = None
+            self._updated_frame_id = None
+
         if partial_map_data:
             for partial_map in partial_map_data:
                 if partial_map.frame_type == MapFrameType.I.value:
@@ -643,9 +655,7 @@ class DreameMapVacuumMapManager:
             self._delete_invalid_partial_maps()
             tmpLen = self._partial_map_queue_size()
             if tmpLen > 8:
-                if self._protocol.dreame_cloud:
-                    self._request_map()
-                else:
+                if not self._protocol.dreame_cloud:
                     self.request_new_map()
             elif tmpLen > 4:
                 self._request_missing_p_map()
@@ -669,9 +679,7 @@ class DreameMapVacuumMapManager:
                     else:
                         self._delete_invalid_partial_maps()
                         if self._partial_map_queue_size() > 8:
-                            if self._protocol.dreame_cloud:
-                                self._request_map()
-                            else:
+                            if not self._protocol.dreame_cloud:
                                 self.request_new_map()
 
     def _add_map_data_file(self, object_name: str, timestamp) -> None:
@@ -754,7 +762,7 @@ class DreameMapVacuumMapManager:
 
                 if self._map_request_time is None:
                     self._request_i_map()
-                    return True
+                return True
 
             if partial_map.frame_id != self._current_frame_id + 1:
                 if partial_map.frame_id <= self._current_frame_id:
@@ -767,11 +775,9 @@ class DreameMapVacuumMapManager:
                 tmpLen = self._partial_map_queue_size()
                 if tmpLen > 0:
                     if self._protocol.dreame_cloud:
-                        if tmpLen > 8:
-                            self._request_map()
-                        elif tmpLen > 4:
+                        if 4 < tmpLen <= 8:
                             self._request_missing_p_map()
-                        else:
+                        elif tmpLen <= 4:
                             next_frame_id = 1
                             if self._current_frame_id:
                                 next_frame_id = self._current_frame_id + 1
@@ -927,6 +933,15 @@ class DreameMapVacuumMapManager:
                     ):
                         map_data.robot_position = self._map_data.robot_position
 
+                if (
+                    self._map_data
+                    and self._map_data.robot_position
+                    and map_data.robot_position
+                    and map_data.robot_position.x == self._map_data.robot_position.x
+                    and map_data.robot_position.y == self._map_data.robot_position.y
+                ):
+                    map_data.line_to_robot = self._map_data.line_to_robot
+
                 changed = (
                     self._current_frame_id is None
                     or self._map_data is None
@@ -1038,6 +1053,7 @@ class DreameMapVacuumMapManager:
                                 seg.visibility = v.visibility
                                 seg.carpet_cleaning = v.carpet_cleaning
                                 seg.carpet_preferences = v.carpet_preferences
+                                seg.order = v.order
                                 if not v.unmapped:
                                     seg.x = v.x
                                     seg.y = v.y
@@ -1057,8 +1073,14 @@ class DreameMapVacuumMapManager:
                         if (
                             self._map_data.cleanset != map_data.cleanset
                             or self._map_data.cleaning_sequence != map_data.cleaning_sequence
+                            or (
+                                map_data.cleaning_sequence
+                                and saved_map_data.cleaning_sequence != map_data.cleaning_sequence
+                            )
                         ):
                             saved_map_changed = True
+                            if map_data.cleaning_sequence:
+                                saved_map_data.cleaning_sequence = map_data.cleaning_sequence.copy()
                             DreameVacuumMapDecoder.set_segment_cleanset(
                                 saved_map_data, map_data.cleanset, self._capability
                             )
@@ -1158,8 +1180,8 @@ class DreameMapVacuumMapManager:
                             if len(values) == 3:
                                 object_name = f"{object_name},{values[2]}"
 
-        if has_map:
-            self._map_request_time = None
+        # if has_map:
+        #     self._map_request_time = None
 
         if object_name or raw_map_data:
             partial_map_data = None
@@ -1459,7 +1481,7 @@ class DreameMapVacuumMapManager:
             elif self._map_request_time is not None or self._need_map_request:
                 self._updated_frame_id = None
                 self._map_request_count = self._map_request_count + 1
-                if self._map_request_count >= 6:
+                if self._map_request_count >= (16 if self._protocol.dreame_cloud else 6):
                     self._map_request_time = None
                     self._need_map_request = False
                 elif (
@@ -1500,7 +1522,7 @@ class DreameMapVacuumMapManager:
                 if self._map_data is None or (
                     self._device_running
                     and (
-                        (self._map_data.last_updated and time.time() - (self._map_data.last_updated) > 60)
+                        (self._map_data.last_updated and time.time() - (self._map_data.last_updated) > 15)
                         or self._map_data.empty_map
                     )
                 ):
@@ -1509,7 +1531,7 @@ class DreameMapVacuumMapManager:
                             "Need map request: %.2f",
                             time.time() - (self._map_data.last_updated),
                         )
-                        self._request_map()
+                        self._request_i_map()
                     else:
                         self._request_current_map()
             elif self._connected:
@@ -1545,7 +1567,10 @@ class DreameMapVacuumMapManager:
         if self._device_docked != docked:
             if docked:
                 if self.map_version != 0:
-                    self._request_map()
+                    if self._protocol.dreame_cloud:
+                        self._request_i_map()
+                    else:
+                        self._request_map()
                 elif self._map_data and self._map_data.saved_map_status == 1:
                     saved_map_data = self.selected_map
                     self._map_data.segments = copy.deepcopy(saved_map_data.segments)
@@ -1587,11 +1612,11 @@ class DreameMapVacuumMapManager:
             return
 
         self._new_map_request_time = time.time()
-        if self._map_data is None:
+        if self._map_data is None or self._protocol.dreame_cloud:
             return self._request_i_map()
         else:
             result = self._request_map()
-            if result and result[MAP_PARAMETER_CODE] == 0 and not self._protocol.dreame_cloud:
+            if result and result[MAP_PARAMETER_CODE] == 0:
                 self._request_map_from_cloud()
 
     def request_next_map(self, request_new=False, delay=2) -> None:
@@ -1679,6 +1704,14 @@ class DreameMapVacuumMapManager:
                                 if name:
                                     saved_map_data.custom_name = name
                                     saved_map_data.map_name = name
+                                if (
+                                    self._map_data
+                                    and self._map_data.saved_map_status == 2
+                                    and self._map_data.saved_map_id == saved_map_data.map_id
+                                ):
+                                    saved_map_data.low_lying_areas = copy.deepcopy(
+                                        self._map_data.low_lying_areas or saved_map_data.low_lying_areas
+                                    )
                                 map_list[saved_map_data.map_id] = saved_map_data
 
                     for map_id, saved_map_data in sorted(map_list.items()):
@@ -1688,6 +1721,13 @@ class DreameMapVacuumMapManager:
                         if saved_map_data.saved_furnitures is not None:
                             saved_map_data.furnitures = saved_map_data.saved_furnitures
 
+                        current_saved_map = bool(
+                            saved_map_data.version == 3
+                            and self._map_data
+                            and self._map_data.saved_map_status == 2
+                            and self._map_data.saved_map_id == map_id
+                        )
+
                         if saved_map_data.version > 0 and saved_map_data.version < 3:
                             if self._selected_map_id == map_id and self._map_data:
                                 saved_map_data.cleanset = self._map_data.cleanset
@@ -1695,6 +1735,8 @@ class DreameMapVacuumMapManager:
                             elif map_id in self._saved_map_data:
                                 saved_map_data.cleanset = self._saved_map_data[map_id].cleanset
                                 saved_map_data.carpet_cleanset = self._saved_map_data[map_id].carpet_cleanset
+                        elif current_saved_map and self._map_data.cleaning_sequence:
+                            saved_map_data.cleaning_sequence = self._map_data.cleaning_sequence.copy()
 
                         DreameVacuumMapDecoder.set_carpet_cleanset(
                             saved_map_data, saved_map_data.carpet_cleanset, self._capability
@@ -1704,6 +1746,11 @@ class DreameMapVacuumMapManager:
                             saved_map_data.cleanset,
                             self._capability,
                         )
+
+                        if current_saved_map and saved_map_data.segments and self._map_data.segments:
+                            for segment_id, segment in saved_map_data.segments.items():
+                                if segment_id in self._map_data.segments:
+                                    segment.order = self._map_data.segments[segment_id].order
 
                         if map_id in self._saved_map_data:
                             if self._saved_map_data[map_id] != saved_map_data or self._saved_map_data[map_id].dirty:
@@ -1821,13 +1868,13 @@ class DreameMapVacuumMapManager:
                                 self._saved_map_data[map_id].recovery_map_list = recovery_map_list
                                 _LOGGER.info("Saved recovery map list changed: %s", map_id)
                                 changed = True
+                            else:
+                                _LOGGER.info("Saved recovery map list not changed: %s", map_id)
 
                     if changed:
                         self._refresh_recovery_map_list()
                         if self._connected:
                             self._map_data_changed(True)
-                    else:
-                        _LOGGER.info("Saved recovery map list not changed: %s", map_id)
 
     @property
     def _request_i_map_available(self) -> bool:
@@ -4322,14 +4369,6 @@ class DreameVacuumMapDecoder:
 
         saved_map_data = None
         try:
-            if "origin" in data_json and data_json["origin"] and len(data_json["origin"]) > 1:
-                left = data_json["origin"][0]
-                top = data_json["origin"][1]
-
-            map_data.dimensions = MapImageDimensions(top, left, height, width, grid_size)
-
-            map_data.rotation = rotation
-
             overrides = None
             changes = None
             if map_data.version == 3 and partial_map.frame_type == MapFrameType.P.value:
@@ -4340,6 +4379,28 @@ class DreameVacuumMapDecoder:
 
                 if "diff" in data_json:
                     changes = data_json["diff"]
+
+            positions = data_json
+            if map_data.version == 3 and partial_map.frame_type == MapFrameType.P.value:
+                positions = overrides
+
+            if positions:
+                robot = positions.get("robot")
+                if isinstance(robot, list) and len(robot) > 1:
+                    map_data.robot_position = Point(robot[0], robot[1], map_data.robot_position.a)
+
+                charger = positions.get("charger")
+                if isinstance(charger, list) and len(charger) > 1:
+                    map_data.charger_position = Point(charger[0], charger[1], map_data.charger_position.a)
+
+            origin = positions.get("origin") if positions else None
+            if origin and len(origin) > 1:
+                left = origin[0]
+                top = origin[1]
+
+            map_data.dimensions = MapImageDimensions(top, left, height, width, grid_size)
+
+            map_data.rotation = rotation
 
             if map_data.frame_type != MapFrameType.W.value:
                 if "mra" in data_json:
@@ -4364,7 +4425,7 @@ class DreameVacuumMapDecoder:
 
                 map_data.customized_cleaning = data_json.get("customeClean")
                 map_data.docked = bool("oc" in data_json and data_json["oc"])
-                map_data.line_to_robot = bool("l2r" in data_json and data_json["l2r"])
+                map_data.line_to_robot = bool(data_json.get("l2r") == 1 or (overrides and overrides.get("l2r") == 1))
                 map_data.frame_map = bool(data_json.get("fsm") and data_json["fsm"] == 1)
                 map_data.restored_map = bool(data_json.get("rpur") and data_json["rpur"] == 1)
                 map_data.saved_map_status = -1
@@ -4398,6 +4459,11 @@ class DreameVacuumMapDecoder:
                 map_data.multiple_cleaning_time = data_json.get("multime")
                 map_data.dos = data_json.get("dos")
                 map_data.mopping_mode = data_json.get("mooClean")
+                if map_data.clean_log and "cleaningProcess" in data_json and data_json["cleaningProcess"] is not None:
+                    try:
+                        map_data.cleaning_progress_info = CleaningProgressInfo(data_json["cleaningProcess"])
+                    except Exception as ex:
+                        _LOGGER.warning("Failed to parse cleaningProcess from map data: %s", ex)
                 map_data.temporary_map = bool(
                     data_json.get("suw")
                     and (data_json["suw"] == 6 or data_json["suw"] == 5)
@@ -5152,23 +5218,28 @@ class DreameVacuumMapDecoder:
                     size = len(obstacle)
                     if size >= 4:
                         obstacle_type = int(obstacle[2])
-                        small_object = (
-                            size > 17
-                            and str(obstacle[17]) == "1"
-                            and ((128 <= obstacle_type <= 138) or obstacle_type == 142)
+                        small_flag = (
+                            obstacle[17]
+                            if map_data.version == 3 and size > 17
+                            else (obstacle[size - 2] if size >= 14 else None)
+                        )
+                        small_object = str(small_flag) == "1" and (
+                            (128 <= obstacle_type <= 138) or obstacle_type == 142
                         )
                         if obstacle_type not in ObstacleType._value2member_map_:
                             if obstacle_type == 160 or obstacle_type == 166 or obstacle_type == 207 or small_object:
                                 continue
                             obstacle_type = ObstacleType.OBSTACLE.value
 
-                        possibility = 0 if small_object else int(float(obstacle[3]) * 100)
+                        possibility = int(float(obstacle[3]) * 100)
                         if map_data.version == 3 and possibility > 0 and possibility < 50:
                             continue
+                        if obstacle_type == 142:
+                            possibility = 0
 
                         ignore_status = (
                             int(obstacle[18])
-                            if size > 18
+                            if map_data.version == 3 and size > 18
                             else (
                                 int(obstacle[-1])
                                 if len(str(obstacle[-1])) == 1 and (0 <= int(obstacle[-1]) <= 4)
@@ -5440,9 +5511,8 @@ class DreameVacuumMapDecoder:
                         )
                     )
 
-            low_lying_area_key = "sneak_areas_end" if "sneak_areas_end" in data_json else "sneak_areas"
             low_lying_areas = (
-                changes["sneak_areas"] if changes and "sneak_areas" in changes else data_json.get(low_lying_area_key)
+                changes["sneak_areas"] if changes and "sneak_areas" in changes else data_json.get("sneak_areas")
             )
 
             if low_lying_areas and not map_data.low_lying_areas:
@@ -5478,6 +5548,10 @@ class DreameVacuumMapDecoder:
                             area.get("area"),
                         )
                     )
+
+            if saved_map_data is not None and map_data.saved_map_status == 2:
+                map_data.low_lying_areas = map_data.low_lying_areas or saved_map_data.low_lying_areas
+                saved_map_data.low_lying_areas = copy.deepcopy(map_data.low_lying_areas)
 
             if "pointinfo" in data_json:
                 points_raw = data_json["pointinfo"]
@@ -5779,10 +5853,16 @@ class DreameVacuumMapDecoder:
 
         try:
             current_map_data.frame_id = map_data.frame_id
+            if (
+                current_map_data.robot_position is None
+                or map_data.robot_position is None
+                or map_data.robot_position.x != current_map_data.robot_position.x
+                or map_data.robot_position.y != current_map_data.robot_position.y
+            ):
+                current_map_data.line_to_robot = map_data.line_to_robot
             current_map_data.robot_position = map_data.robot_position
             current_map_data.timestamp_ms = map_data.timestamp_ms
             current_map_data.docked = map_data.docked
-            current_map_data.line_to_robot = map_data.line_to_robot
             current_map_data.temporary_map = map_data.temporary_map
             current_map_data.small_path = map_data.small_path
             current_map_data.mop_type = map_data.mop_type or current_map_data.mop_type
@@ -7102,6 +7182,7 @@ class DreameVacuumMapDataJsonRenderer:
             self._map_data is None
             or self._map_data.path is None
             or len(self._map_data.path) != len(map_data.path)
+            or self._map_data.path[-1] != map_data.path[-1]
             or not self._layers.get(MapRendererLayer.PATH)
         ):
             points = []
@@ -8544,6 +8625,64 @@ class DreameVacuumMapRenderer:
                 cleaned_segments=map_data.cleaned_segments,
                 cleaned_area=map_data.cleaned_area,
                 cleaning_time=map_data.cleaning_time,
+                cleaning_progress_info=(
+                    [
+                        1 if map_data.cleaning_progress_info.completed else 0,
+                        1 if map_data.cleaning_progress_info.loading else 0,
+                        (
+                            [
+                                map_data.cleaning_progress_info.current_action.action.value,
+                                1 if map_data.cleaning_progress_info.current_action.completed else 0,
+                                1 if map_data.cleaning_progress_info.current_action.loading else 0,
+                                (
+                                    int(map_data.cleaning_progress_info.current_action.value)
+                                    if isinstance(map_data.cleaning_progress_info.current_action.value, int)
+                                    else map_data.cleaning_progress_info.current_action.value
+                                ),
+                                map_data.cleaning_progress_info.current_action.timestamp,
+                                [
+                                    [detail.type.value, detail.value, detail.timestamp]
+                                    for detail in map_data.cleaning_progress_info.current_action.details
+                                ],
+                            ]
+                            if map_data.cleaning_progress_info.current_action is not None
+                            else None
+                        ),
+                        [
+                            [
+                                step.timestamp,
+                                step.stage.value if step.stage is not None else None,
+                                1 if step.segment else 0,
+                                1 if step.completed else 0,
+                                step.segment_id,
+                                step.area_index,
+                                step.segment_type.value if step.segment_type is not None else None,
+                                step.cleaning_mode.value if step.cleaning_mode is not None else None,
+                                step.suction_level.value if step.suction_level is not None else None,
+                                step.water_volume.value if step.water_volume is not None else None,
+                                step.wetness_level,
+                                step.cleaning_route.value if step.cleaning_route is not None else None,
+                                step.cleaning_times,
+                                [
+                                    [
+                                        event.action.value,
+                                        1 if event.completed else 0,
+                                        1 if event.loading else 0,
+                                        int(event.value) if isinstance(event.value, int) else event.value,
+                                        event.timestamp,
+                                        [
+                                            [detail.type.value, detail.value, detail.timestamp]
+                                            for detail in event.details
+                                        ],
+                                    ]
+                                    for event in step.events
+                                ],
+                            ]
+                            for step in map_data.cleaning_progress_info.steps
+                        ],
+                    ]
+                    if map_data.cleaning_progress_info is not None else None
+                ),
                 work_status=map_data.work_status,
                 completed=map_data.completed,
                 remaining_battery=map_data.remaining_battery,

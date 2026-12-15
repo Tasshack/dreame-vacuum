@@ -618,6 +618,15 @@
           "restricted": "Begrænset zone"
         }
       },
+      "obstacle_crossing": {
+        "name": "Indstillinger for passering af forhindring",
+        "state": {
+          "off": "Fra",
+          "hurdle": "Skrå krydsning af forhindringer",
+          "synchronized": "Synkroniseret krydsning af forhindringer",
+          "intelligent": "Intelligent passage af forhindringer"
+        }
+      },
       "order": {
         "name": "Rækkefølge",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "Efter tid",
           "by_room": "Efter rum",
           "intelligent": "Intelligent"
+        }
+      },
+      "stain_recognition": {
+        "name": "Pletidentifikation",
+        "state": {
+          "off": "Fra",
+          "clean": "Rengør",
+          "avoid": "Undgå"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Streaming stemmemeddelelse",
+        "state": {
+          "quiet": "Støjsvag",
+          "weak": "Svag",
+          "strong": "Stærk"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Forbedret aktiv detektion med lys"
+      },
       "active_suspension_crossing": {
         "name": "Aktiv affjedringskrydsning"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Rengøringssekvens"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Indtrækkeligt ben til passage af forhindringer"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Luk rulledæksel på tæppe"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Dyb moppevask"
+      },
+      "disable_voice_wake_up": {
+        "name": "Der er ikke brug for et vækkeord"
       },
       "dnd": {
         "name": "Forstyr ikke"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Løft chassis på tæppe"
       },
+      "lower_hatch_control": {
+        "name": "Nedre lugekontrol (Helt åben)"
+      },
       "map_saving": {
         "name": "Kortlagring"
       },
       "max_suction_power": {
         "name": "Maksimal sugeeffekt"
+      },
+      "minimal_voice_prompts": {
+        "name": "Reducerede stemmeprompter"
       },
       "mop_extend": {
         "name": "Forlæng moppe"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Kæledyrsbillede"
+      },
+      "power_saving": {
+        "name": "Energibesparende rengøring"
       },
       "pressurized_cleaning": {
         "name": "Trykrengøring"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Status for rulledæksel"
+      },
+      "mechanical_foot_status": {
+        "name": "Indtrækkeligt ben til at krydse forhindringer"
       },
       "problem": {
         "name": "Problem",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Vandmængde",
           "description": "Vandmængde for hvert valgt rum (medmindre det overskrives af indstillingerne for brugerdefineret rengøring)."
+        },
+        "water_stain_cleaning": {
+          "name": "Vandpletsrengøring",
+          "description": "Robottens vandtank vil ikke frigive vand under rengøring. Der udføres kun tørmopning."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Vandmængde",
           "description": "Vandmængde for hver valgt zone."
+        },
+        "water_stain_cleaning": {
+          "name": "Vandpletsrengøring",
+          "description": "Robottens vandtank vil ikke frigive vand under rengøring. Der udføres kun tørmopning."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Vandmængde",
           "description": "Vandmængde for hver valgt zone."
+        },
+        "water_stain_cleaning": {
+          "name": "Vandpletsrengøring",
+          "description": "Robottens vandtank vil ikke frigive vand under rengøring. Der udføres kun tørmopning."
         }
       }
     },

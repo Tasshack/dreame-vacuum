@@ -618,6 +618,15 @@
           "restricted": "Omejeno območje"
         }
       },
+      "obstacle_crossing": {
+        "name": "Nastavitve prehajanja ovir",
+        "state": {
+          "off": "Izklopljeno",
+          "hurdle": "Prečkanje ovir s preskakovanjem",
+          "synchronized": "Istočasno prečkanje ovir",
+          "intelligent": "Pametno prečkanje ovir"
+        }
+      },
       "order": {
         "name": "Vrstni red",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "Po času",
           "by_room": "Po sobi",
           "intelligent": "Inteligentno"
+        }
+      },
+      "stain_recognition": {
+        "name": "Prepoznavanje madežev",
+        "state": {
+          "off": "Izklopljeno",
+          "clean": "Čiščenje",
+          "avoid": "Izogibanje"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Pretočni glasovni poziv",
+        "state": {
+          "quiet": "Tiho",
+          "weak": "Šibko",
+          "strong": "Močno"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Izboljšano zaznavanje z aktivno osvetlitvijo"
+      },
       "active_suspension_crossing": {
         "name": "Prehajanje z aktivnim vzmetenjem"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Vrstni red čiščenja"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Izvlečna noga za prečkanje ovir"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Zapri pokrov valja na preprogi"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Globinsko pranje krpe"
+      },
+      "disable_voice_wake_up": {
+        "name": "Beseda za prebujanje ni potrebna"
       },
       "dnd": {
         "name": "Ne moti"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Dvig podvozja na preprogi"
       },
+      "lower_hatch_control": {
+        "name": "Nadzor spodnje lopute (Popolnoma odprta)"
+      },
       "map_saving": {
         "name": "Shranjevanje zemljevida"
       },
       "max_suction_power": {
         "name": "Največja sesalna moč"
+      },
+      "minimal_voice_prompts": {
+        "name": "Minimalni glasovni pozivi"
       },
       "mop_extend": {
         "name": "Izteg krpe"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Fotografija hišnega ljubljenčka"
+      },
+      "power_saving": {
+        "name": "Čiščenje z varčevanjem z energijo"
       },
       "pressurized_cleaning": {
         "name": "Čiščenje pod pritiskom"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Stanje pokrova valja"
+      },
+      "mechanical_foot_status": {
+        "name": "Izvlečna noga za prečkanje ovir"
       },
       "problem": {
         "name": "Težava",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Količina vode",
           "description": "Raven vode za vsako izbrano sobo (razen če je preglaseno s prilagojenim parametrom čiščenja)."
+        },
+        "water_stain_cleaning": {
+          "name": "Čiščenje vodnih madežev",
+          "description": "Vodni rezervoar robota med čiščenjem ne izpušča vode. Izvajalo se bo samo suho pomivanje."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Količina vode",
           "description": "Raven vode za vsako izbrano območje."
+        },
+        "water_stain_cleaning": {
+          "name": "Čiščenje vodnih madežev",
+          "description": "Vodni rezervoar robota med čiščenjem ne izpušča vode. Izvajalo se bo samo suho pomivanje."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Količina vode",
           "description": "Raven vode za vsako izbrano območje."
+        },
+        "water_stain_cleaning": {
+          "name": "Čiščenje vodnih madežev",
+          "description": "Vodni rezervoar robota med čiščenjem ne izpušča vode. Izvajalo se bo samo suho pomivanje."
         }
       }
     },

@@ -618,6 +618,15 @@
           "restricted": "Zonă restricționată"
         }
       },
+      "obstacle_crossing": {
+        "name": "Setări pentru traversarea obstacolelor",
+        "state": {
+          "off": "Oprit",
+          "hurdle": "Traversare obstacole stil piedică",
+          "synchronized": "Traversare sincronizată obstacole",
+          "intelligent": "Traversarea inteligentă a obstacolelor"
+        }
+      },
       "order": {
         "name": "Ordine",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "După Timp",
           "by_room": "După Cameră",
           "intelligent": "Inteligent"
+        }
+      },
+      "stain_recognition": {
+        "name": "Identificarea petelor",
+        "state": {
+          "off": "Oprit",
+          "clean": "Curățare",
+          "avoid": "Evitare"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Mesaj vocal streaming",
+        "state": {
+          "quiet": "Silențios",
+          "weak": "Slab",
+          "strong": "Puternic"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Detectare activă îmbunătățită cu lumină"
+      },
       "active_suspension_crossing": {
         "name": "Trecere cu suspensie activă"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Secvență de curățare"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Picior de ridicare pentru traversarea obstacolelor"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Închidere capac rolă pe covor"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Spălare profundă mop"
+      },
+      "disable_voice_wake_up": {
+        "name": "Nu necesită cuvânt de activare"
       },
       "dnd": {
         "name": "DnD"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Ridicare șasiu pe covor"
       },
+      "lower_hatch_control": {
+        "name": "Control trapă inferioară (Deschis complet)"
+      },
       "map_saving": {
         "name": "Salvare hartă"
       },
       "max_suction_power": {
         "name": "Putere maximă de aspirare"
+      },
+      "minimal_voice_prompts": {
+        "name": "Alerte vocale reduse"
       },
       "mop_extend": {
         "name": "Extindere mop"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Fotografie animal de companie"
+      },
+      "power_saving": {
+        "name": "Curățare cu economie de energie"
       },
       "pressurized_cleaning": {
         "name": "Curățare presurizată"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Stare capac rolă"
+      },
+      "mechanical_foot_status": {
+        "name": "Picioruș retractabil pentru traversarea obstacolelor"
       },
       "problem": {
         "name": "Problemă",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Volum de Apă",
           "description": "Nivelul apei pentru fiecare cameră selectată (cu excepția cazului în care este suprascris de parametrul de curățare personalizat)."
+        },
+        "water_stain_cleaning": {
+          "name": "Curățare pete de apă",
+          "description": "Rezervorul de apă al robotului nu va elibera apă în timpul curățării. Se va efectua numai ștergerea uscată."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Volum de Apă",
           "description": "Nivelul apei pentru fiecare zonă selectată."
+        },
+        "water_stain_cleaning": {
+          "name": "Curățare pete de apă",
+          "description": "Rezervorul de apă al robotului nu va elibera apă în timpul curățării. Se va efectua numai ștergerea uscată."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Volum de Apă",
           "description": "Nivelul apei pentru fiecare zonă selectată."
+        },
+        "water_stain_cleaning": {
+          "name": "Curățare pete de apă",
+          "description": "Rezervorul de apă al robotului nu va elibera apă în timpul curățării. Se va efectua numai ștergerea uscată."
         }
       }
     },

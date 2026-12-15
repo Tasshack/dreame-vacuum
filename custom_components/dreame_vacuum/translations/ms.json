@@ -618,6 +618,15 @@
           "restricted": "Zon terhad"
         }
       },
+      "obstacle_crossing": {
+        "name": "Tetapan Lintasan Halangan",
+        "state": {
+          "off": "Tutup",
+          "hurdle": "Lintasan Halangan Gaya Lompat Pagar",
+          "synchronized": "Lintasan Halangan Segerak",
+          "intelligent": "Lintasan Halangan Pintar"
+        }
+      },
       "order": {
         "name": "Susunan",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "Mengikut masa",
           "by_room": "Mengikut bilik",
           "intelligent": "Pintar"
+        }
+      },
+      "stain_recognition": {
+        "name": "Pengenalpastian kotoran",
+        "state": {
+          "off": "Tutup",
+          "clean": "Bersihkan",
+          "avoid": "Elak"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Gesaan Suara Penstriman",
+        "state": {
+          "quiet": "Senyap",
+          "weak": "Lemah",
+          "strong": "Kuat"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Pengesanan Dipertingkatkan Pencahayaan Aktif"
+      },
       "active_suspension_crossing": {
         "name": "Merentasi Ampaian Aktif"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Urutan pembersihan"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Kaki Boleh Tarik Balik Untuk Melintasi Halangan"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Tutup Penutup Penggelek pada Karpet"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Basuhan Mop Mendalam"
+      },
+      "disable_voice_wake_up": {
+        "name": "Kata Bangun Tidak Diperlukan"
       },
       "dnd": {
         "name": "DnD"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Angkat Casis pada Karpet"
       },
+      "lower_hatch_control": {
+        "name": "Kawalan Hac Bawah (Buka penuh)"
+      },
       "map_saving": {
         "name": "Penyimpanan Peta"
       },
       "max_suction_power": {
         "name": "Kuasa sedutan maksimum"
+      },
+      "minimal_voice_prompts": {
+        "name": "Gesaan Suara Minimal"
       },
       "mop_extend": {
         "name": "Lanjutan mop"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Gambar haiwan peliharaan"
+      },
+      "power_saving": {
+        "name": "Pembersihan Penjimatan Tenaga"
       },
       "pressurized_cleaning": {
         "name": "Pembersihan Bertekanan"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Status penutup penggelek"
+      },
+      "mechanical_foot_status": {
+        "name": "Kaki boleh tarik balik untuk melintas halangan"
       },
       "problem": {
         "name": "Masalah",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Isipadu Air",
           "description": "Tahap air untuk setiap bilik yang dipilih (kecuali jika digantikan oleh parameter pembersihan tersuai)."
+        },
+        "water_stain_cleaning": {
+          "name": "Pembersihan kesan air",
+          "description": "Tangki air robot tidak akan melepaskan air semasa membersih. Hanya pengemopan kering yang akan dilakukan."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Isipadu Air",
           "description": "Tahap air untuk setiap zon yang dipilih."
+        },
+        "water_stain_cleaning": {
+          "name": "Pembersihan kesan air",
+          "description": "Tangki air robot tidak akan melepaskan air semasa membersih. Hanya pengemopan kering yang akan dilakukan."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Isipadu Air",
           "description": "Tahap air untuk setiap zon yang dipilih."
+        },
+        "water_stain_cleaning": {
+          "name": "Pembersihan kesan air",
+          "description": "Tangki air robot tidak akan melepaskan air semasa membersih. Hanya pengemopan kering yang akan dilakukan."
         }
       }
     },

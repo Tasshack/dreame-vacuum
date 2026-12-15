@@ -618,6 +618,15 @@
           "restricted": "Restricted zone"
         }
       },
+      "obstacle_crossing": {
+        "name": "Obstacle Crossing Settings",
+        "state": {
+          "off": "Off",
+          "hurdle": "Hurdle-Style Obstacle Crossing",
+          "synchronized": "Synchronized Dual-Leg Obstacle Crossing",
+          "intelligent": "Intelligent Obstacle Crossing"
+        }
+      },
       "order": {
         "name": "Order",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "By time",
           "by_room": "By room",
           "intelligent": "Intelligent"
+        }
+      },
+      "stain_recognition": {
+        "name": "Stain Recognition",
+        "state": {
+          "off": "Off",
+          "clean": "Clean",
+          "avoid": "Avoid"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Streaming Voice Prompt",
+        "state": {
+          "quiet": "Quiet",
+          "weak": "Weak",
+          "strong": "Strong"
         }
       },
       "suction_level": {
@@ -1313,7 +1338,7 @@
           "large_particles": "Large Particles",
           "dried_stain": "Stains",
           "food_bowl": "Food Bowl",
-          "pet_bed": "Pet Bed",          
+          "pet_bed": "Pet Bed",
           "cleaned_stain": "Stains",
           "skipped_uncleanable_stain": "Stains",
           "cleaned_dried_stain": "Stains",
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Active-Light Enhanced Detection"
+      },
       "active_suspension_crossing": {
         "name": "Active Suspension Crossing"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Cleaning Sequence"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Clearance Leg For Obstacle Crossing"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Close Roller Cover on Carpet"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Deep Mop Washing"
+      },
+      "disable_voice_wake_up": {
+        "name": "No Wake Word Needed"
       },
       "dnd": {
         "name": "DnD"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Lift Chassis on Carpet"
       },
+      "lower_hatch_control": {
+        "name": "Lower Hatch Control (Fully Open)"
+      },
       "map_saving": {
         "name": "Map Saving"
       },
       "max_suction_power": {
         "name": "Max Suction Power"
+      },
+      "minimal_voice_prompts": {
+        "name": "Minimal Voice Prompts"
       },
       "mop_extend": {
         "name": "Mop Extend"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Pet Picture"
+      },
+      "power_saving": {
+        "name": "Power-Saving Cleaning"
       },
       "pressurized_cleaning": {
         "name": "Pressurized Cleaning"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Roller Cover Status"
+      },
+      "mechanical_foot_status": {
+        "name": "Retractable leg to cross obstacles"
       },
       "problem": {
         "name": "Problem",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Water Volume",
           "description": "Water level for every selected room (unless it is overridden by customized cleaning parameter)."
+        },
+        "water_stain_cleaning": {
+          "name": "Water Stain Cleaning",
+          "description": "The water tank of the robot will not release water during cleaning. Only dry mopping will be performed."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Water Volume",
           "description": "Water level for every selected zone."
+        },
+        "water_stain_cleaning": {
+          "name": "Water Stain Cleaning",
+          "description": "The water tank of the robot will not release water during cleaning. Only dry mopping will be performed."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Water Volume",
           "description": "Water level for every selected zone."
+        },
+        "water_stain_cleaning": {
+          "name": "Water Stain Cleaning",
+          "description": "The water tank of the robot will not release water during cleaning. Only dry mopping will be performed."
         }
       }
     },

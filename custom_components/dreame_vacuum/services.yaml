@@ -30,6 +30,11 @@ vacuum_clean_segment:
         number:
           min: 1
           max: 3
+    water_stain_cleaning:
+      example: "false"
+      required: false
+      selector:
+        boolean:
 
 vacuum_clean_zone:
   target:
@@ -63,6 +68,11 @@ vacuum_clean_zone:
         number:
           min: 1
           max: 3
+    water_stain_cleaning:
+      example: "false"
+      required: false
+      selector:
+        boolean:
 
 vacuum_clean_spot:
   target:
@@ -96,6 +106,11 @@ vacuum_clean_spot:
         number:
           min: 1
           max: 3
+    water_stain_cleaning:
+      example: "false"
+      required: false
+      selector:
+        boolean:
 
 vacuum_goto:
   target:

@@ -10,7 +10,6 @@ import queue
 import copy
 import os
 import socket
-import ssl
 import struct
 import warnings
 import errno
@@ -40,7 +39,7 @@ from .exceptions import DeviceException
 from .types import RestartableTimer
 
 DREAME_STRINGS: Final = (
-    "H4sIAAAAAAAC/41U23LiOBD9FSpVQ81uLcYy4eJN8UDCMDCzCRtuAbamKCEJW4ksOZaAwNevWjYJzFN4MH36pu6jbv135XFlPJoxnDDPMBJf/XWFakGjaf9HnYNY3H3ZJOOfafPL5NWqus5xNU5wZmKVsGrgIS8sfeX/xkqymxIfjkuo5V176KY0Jliwas3z/T9s5C3WnJSW/R9i8YTEPOjtSX/xNnzpPc6TUfDYTztT1FvOZDwcdqO2DfDdzwraYLPVVkiwNiybcmrlNZe0qxLMpQVpplKWmYMVbTcDsJdTrPVeZRRSVfP+Knhr4qpyX6NeGIRiQpjWqxPM2CZjOn7H7C3lVrHiuTHiCgTDJJZm5QopUm81yyr28LwEQFBhjt4bKCwUGwyRbMcJs4Lg2swCsMuNyg3Dyd0gB8qQQkpxhhNd+DscQXSiKBOuOmLb1R8l2dMqRCXAIJP0TiUJPlW04QJC4U9a14JCiDWHFGBsj1AZEBox03WFdvOq9W/4jFqLpkBDJ2ISCgSdyvgRm3PaKo42oqSFplKch9NUcOIcq8/aeaer4nS1l0JhOs1Erhhqjeil1g1xona4AiPs5V3fW3w2qcgLvOvPTKpLZjK13dlezvJNctVFSv9zw18FpivrjNOIVWEEqo5WDjz28rv49m3yrI/bP+eD+lH29QB65dGbSF73y19N9bSc9qCne+oHz4fR63G7QY+3448LSJi7DrJr49WHNhPkA6QamJdsD9fII3clPGF2PJMU1t4P/IZfczuHrFSv13LRquo1mE/1EhuTVm2DgQemriXC9oj80ldqxb+5gmbXT2GwmIUx6Xcas2f6z9p/UJMeuaYv8e1jrddfRG1YyhuC5Q7rPtaxg3u2jsQ72nHN7QQO6EkTZbByMC7t02qXNbF738ZClFOBzUZlSbvz0B0NB92yc7TLrbbSlIFxmHPIU3aq7OBkgWX0W/KLF+DTJ1xEQUba/7Gj86UgIifiYX7r33+fNai/R5PjqH//PWzgvSOiYDG8ILFQNi6U9dOTiNw3Vu4dOK2S3eXILaGx3eiNHV4miaJcRmdOlyrJSLGb8A6ml+ZNgDBtXrN6iBsIoTVDtEX8ALFGfd0KEQlwYNWNJl6vW6TO/GbI/JAFpIVbtVoIc5e8GnP163+JjsKlZAYAAA=="
+    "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"
 )
 
 DREAME_CLIENT_ROOT_CA: Final = b"""-----BEGIN CERTIFICATE-----
@@ -189,9 +188,11 @@ class DreameVacuumDreameHomeCloudProtocol:
                         certs = []
                         with warnings.catch_warnings():
                             warnings.simplefilter("ignore", CryptographyDeprecationWarning)
-                            for der in ssl.create_default_context(cafile=certifi.where()).get_ca_certs(True):
+                            for pem in re.findall(
+                                r"-----BEGIN CERTIFICATE-----.*?-----END CERTIFICATE-----", certifi.contents(), re.S
+                            ):
                                 try:
-                                    certs.append(x509.load_der_x509_certificate(der))
+                                    certs.append(x509.load_pem_x509_certificate(pem.encode()))
                                 except ValueError:
                                     pass
                         cls._store = Store(certs)
@@ -1066,7 +1067,7 @@ class DreameVacuumDreameHomeCloudProtocol:
             if (
                 self._country == "kr"
             ):  ## Devices that are connected to KR server still use SG topic (until Dreame adds KR server to the device firmware)
-                self._client.subscribe(f"/{self._strings[6]}/{self._did}/{self._uid}/{self._model}/sg/")
+                client.subscribe(f"/{self._strings[6]}/{self._did}/{self._uid}/{self._model}/sg/")
             client.subscribe(f"/{self._strings[6]}/{self._did}/{self._uid}/{self._model}/{self._country}/")
             if self._connected_callback:
                 self._client_queue.put((self._connected_callback, None))
@@ -1133,13 +1134,11 @@ class DreameVacuumDreameHomeCloudProtocol:
 
                         try:
                             host = self._host.split(":")
-                            if self._country == "kr":  ## KR server url does not resolve by the DNS without this
-                                host[0] = host[0].replace("10100", "10000")
                             key = f"{self._strings[47]}{self._s(self._did, self._strings[90] + self._vs)}"
                             if paho.mqtt.__version__[0] > "1":
                                 self._client = self.DreameClient(
-                                    paho.mqtt.client.CallbackAPIVersion.VERSION1,
-                                    key,
+                                        paho.mqtt.client.CallbackAPIVersion.VERSION1,
+                                        key,
                                     clean_session=True,
                                     userdata=self,
                                 )
@@ -1157,7 +1156,9 @@ class DreameVacuumDreameHomeCloudProtocol:
                             self._set_client_key()
                             self._client.connect_timeout = 10
                             self._client.disable_logger()
-                            self._client.connect(host[0], port=int(host[1]), keepalive=60)
+                            self._client.connect(
+                                f"{self._strings[91]}{self._country}{self._strings[0]}", port=int(host[1]), keepalive=60
+                            )
                             self._client.loop_start()
                         except Exception as ex:
                             _LOGGER.error("Connecting to the device client failed: %s", ex)

@@ -618,6 +618,15 @@
           "restricted": "Begränsad zon"
         }
       },
+      "obstacle_crossing": {
+        "name": "Inställningar för Åka över hinder",
+        "state": {
+          "off": "Av",
+          "hurdle": "Hinderkorsning i hinderbanestil",
+          "synchronized": "Synkroniserad hinderkorsning",
+          "intelligent": "Intelligent hinderkorsning"
+        }
+      },
       "order": {
         "name": "Ordning",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "Av tid",
           "by_room": "Av rum",
           "intelligent": "Intelligent"
+        }
+      },
+      "stain_recognition": {
+        "name": "Identifiering av fläckar",
+        "state": {
+          "off": "Av",
+          "clean": "Rengöring",
+          "avoid": "Undvik"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Streaming röstmeddelande",
+        "state": {
+          "quiet": "Tyst",
+          "weak": "Svag",
+          "strong": "Stark"
         }
       },
       "suction_level": {
@@ -1659,8 +1684,8 @@
           "partial_paused": "Delvis städning pausad",
           "summon": "Kallad städning",
           "summon_paused": "Kallad städning pausad",
-          "water_stain": "Fläckstädning",
-          "water_stain_paused": "Fläckstädning pausad",
+          "water_stain": "Rengöring av vattenfläckar",
+          "water_stain_paused": "Rengöring av vattenfläckar pausad",
           "boosted_edge_cleaning": "Förstärkt kantrengöring",
           "hair_compressing": "Hårkomprimering",
           "large_particle_cleaning": "Rengöring av stora partiklar",
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Aktiv ljusförstärkt identifiering"
+      },
       "active_suspension_crossing": {
         "name": "Passage med aktiv fjädring"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Städsekvens"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Infällbart ben för hinderkorsning"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Stäng rullskydd på matta"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Djup mopptvätt"
+      },
+      "disable_voice_wake_up": {
+        "name": "Inget väckningsord krävs"
       },
       "dnd": {
         "name": "Stör ej"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Lyft chassi på matta"
       },
+      "lower_hatch_control": {
+        "name": "Styrning av nedre lucka (Helt öppen)"
+      },
       "map_saving": {
         "name": "Spara karta"
       },
       "max_suction_power": {
         "name": "Maximal sugkraft"
+      },
+      "minimal_voice_prompts": {
+        "name": "Minimala röstmeddelanden"
       },
       "mop_extend": {
         "name": "Förläng mopp"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Husdjursbild"
+      },
+      "power_saving": {
+        "name": "Energibesparande rengöring"
       },
       "pressurized_cleaning": {
         "name": "Trycksatt städning"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Status för rullskydd"
+      },
+      "mechanical_foot_status": {
+        "name": "Utfällbara stödfötter för hinderpassering"
       },
       "problem": {
         "name": "Problem",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Vattenvolym",
           "description": "Vattenvolym för varje valt rum (så länge det inte är åsidosatt av specialparametrar)."
+        },
+        "water_stain_cleaning": {
+          "name": "Rengöring av vattenfläckar",
+          "description": "Robotens vattentank släpper inte ut vatten under rengöringen. Endast torr moppning kommer att utföras."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Vattenvolym",
           "description": "Vattenvolym för varje vald zon."
+        },
+        "water_stain_cleaning": {
+          "name": "Rengöring av vattenfläckar",
+          "description": "Robotens vattentank släpper inte ut vatten under rengöringen. Endast torr moppning kommer att utföras."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Vattenvolym",
           "description": "Vattenvolym för varje vald zon."
+        },
+        "water_stain_cleaning": {
+          "name": "Rengöring av vattenfläckar",
+          "description": "Robotens vattentank släpper inte ut vatten under rengöringen. Endast torr moppning kommer att utföras."
         }
       }
     },

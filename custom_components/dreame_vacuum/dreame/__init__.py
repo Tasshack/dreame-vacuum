@@ -1,4 +1,4 @@
-VERSION = "v2.0.3"
+VERSION = "v2.0.4"
 
 from .types import (
     DreameVacuumProperty,
@@ -38,6 +38,9 @@ from .types import (
     DreameVacuumWashingMode,
     DreameVacuumWaterTemperature,
     DreameVacuumAutoLDSCoverage,
+    DreameVacuumObstacleCrossing,
+    DreameVacuumStreamingVoicePrompt,
+    DreameVacuumStainRecognition,
     PROPERTY_AVAILABILITY,
     ACTION_AVAILABILITY,
     MAP_COLOR_SCHEME_LIST,

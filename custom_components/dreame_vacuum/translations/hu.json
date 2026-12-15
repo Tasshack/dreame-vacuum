@@ -286,7 +286,7 @@
       "auto_empty_mode": {
         "name": "Automatikus ürítési mód",
         "state": {
-          "off": "Kikapcsolva",
+          "off": "Ki",
           "standard": "Alapértelmezett",
           "high_frequency": "Magas gyakoriság",
           "low_frequency": "Alacsony gyakoriság",
@@ -305,7 +305,7 @@
       "auto_recleaning": {
         "name": "Automatikus újratisztítás",
         "state": {
-          "off": "Kikapcsolt",
+          "off": "Ki",
           "in_deep_mode": "Alapos módban",
           "in_all_modes": "Összes módban"
         }
@@ -313,7 +313,7 @@
       "auto_rewashing": {
         "name": "Automatikus újramosás",
         "state": {
-          "off": "Kikapcsolt",
+          "off": "Ki",
           "in_deep_mode": "Alapos módban",
           "in_all_modes": "Összes módban"
         }
@@ -360,7 +360,7 @@
       "cleangenius": {
         "name": "CleanGenius",
         "state": {
-          "off": "Kikapcsolt",
+          "off": "Ki",
           "routine_cleaning": "Rendszeres takarítás",
           "deep_cleaning": "Alapos takarítás"
         }
@@ -401,7 +401,7 @@
       "custom_mopping_route": {
         "name": "Egyéni felmosási útvonal",
         "state": {
-          "off": "Kikapcsolt",
+          "off": "Ki",
           "standard": "Alapértelmezett",
           "intensive": "Intenzív",
           "deep": "Alapos"
@@ -540,7 +540,7 @@
       "mop_pad_swing": {
         "name": "Felmosó pad lengetése",
         "state": {
-          "off": "Kikapcsolva",
+          "off": "Ki",
           "auto": "Automata",
           "daily": "Napi",
           "weekly": "Heti"
@@ -618,6 +618,15 @@
           "restricted": "Tiltott zóna"
         }
       },
+      "obstacle_crossing": {
+        "name": "Akadályon való áthaladás beállításai",
+        "state": {
+          "off": "Ki",
+          "hurdle": "Bukkanón való áthaladás",
+          "synchronized": "Szinkronizált áthaladás az akadályokon",
+          "intelligent": "Intelligens áthaladás az akadályokon"
+        }
+      },
       "order": {
         "name": "Sorrend",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "Idő szerint",
           "by_room": "Helyiség szerint",
           "intelligent": "Intelligens"
+        }
+      },
+      "stain_recognition": {
+        "name": "Foltok azonosítása",
+        "state": {
+          "off": "Ki",
+          "clean": "Takarítás",
+          "avoid": "Elkerülés"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Streaming hangüzenet",
+        "state": {
+          "quiet": "Csendes",
+          "weak": "Gyenge",
+          "strong": "Erős"
         }
       },
       "suction_level": {
@@ -761,7 +786,7 @@
       "wider_corner_coverage": {
         "name": "Szélesebb sarok-lefedettség",
         "state": {
-          "off": "Kikapcsolva",
+          "off": "Ki",
           "high_frequency": "Magas gyakoriság",
           "low_frequency": "Alacsony gyakoriság"
         }
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Aktív világítással fokozott észlelés"
+      },
       "active_suspension_crossing": {
         "name": "Áthaladás aktív felfüggesztéssel"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Takarítási sorrend"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "A robot lábai az akadályokon való áthaladáshoz"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Hengerfedél zárása szőnyegen"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Felmosó alapos mosása"
+      },
+      "disable_voice_wake_up": {
+        "name": "Nincs szükség ébresztőszóra"
       },
       "dnd": {
         "name": "Ne zavarjanak"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Váz emelése szőnyegen"
       },
+      "lower_hatch_control": {
+        "name": "Alsó zsilip vezérlése (Teljesen nyitott)"
+      },
       "map_saving": {
         "name": "Térkép mentése"
       },
       "max_suction_power": {
         "name": "Maximális szívóerő"
+      },
+      "minimal_voice_prompts": {
+        "name": "Minimális hangjelzések"
       },
       "mop_extend": {
         "name": "Felmosó kinyújtása"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Kisállat fénykép"
+      },
+      "power_saving": {
+        "name": "Energiatakarékos takarítás"
       },
       "pressurized_cleaning": {
         "name": "Nyomás alatti takarítás"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Hengerburkolat állapota"
+      },
+      "mechanical_foot_status": {
+        "name": "Visszahúzható láb az akadályok átlépéséhez"
       },
       "problem": {
         "name": "Probléma",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Vízmennyiség",
           "description": "Vízszint minden kiválasztott helyiségben (kivéve, ha egyéni tisztítási paraméter felülírja)."
+        },
+        "water_stain_cleaning": {
+          "name": "Vízfolt tisztítás",
+          "description": "A robot víztartálya nem üríti ki a vizet a takarítás során. Csak száraz felmosást végez."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Vízmennyiség",
           "description": "Vízszint minden kiválasztott zónához."
+        },
+        "water_stain_cleaning": {
+          "name": "Vízfolt tisztítás",
+          "description": "A robot víztartálya nem üríti ki a vizet a takarítás során. Csak száraz felmosást végez."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Vízmennyiség",
           "description": "Vízszint minden kiválasztott zónához."
+        },
+        "water_stain_cleaning": {
+          "name": "Vízfolt tisztítás",
+          "description": "A robot víztartálya nem üríti ki a vizet a takarítás során. Csak száraz felmosást végez."
         }
       }
     },

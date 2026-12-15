@@ -618,6 +618,15 @@
           "restricted": "منطقة محظورة"
         }
       },
+      "obstacle_crossing": {
+        "name": "إعدادات عبور العوائق",
+        "state": {
+          "off": "إيقاف",
+          "hurdle": "عبور العوائق على نمط الحواجز",
+          "synchronized": "تخطي العوائق على نحو متزامن",
+          "intelligent": "عبور العوائق الذكي"
+        }
+      },
       "order": {
         "name": "الترتيب",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "حسب الوقت",
           "by_room": "حسب الغرفة",
           "intelligent": "ذكي"
+        }
+      },
+      "stain_recognition": {
+        "name": "تحديد بقعة",
+        "state": {
+          "off": "إيقاف",
+          "clean": "نظف",
+          "avoid": "تجنب"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "توجيهات صوتية مستمرة",
+        "state": {
+          "quiet": "الهدوء",
+          "weak": "ضعيفة",
+          "strong": "قوية"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "التعرف النشط المعزز بالضوء"
+      },
       "active_suspension_crossing": {
         "name": "عبور العوائق بنظام التعليق النشط"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "ترتيب التنظيف"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "ساق الخلوص لعبور العوائق"
+      },
       "close_roller_cover_on_carpet": {
         "name": "إغلاق غطاء الأسطوانة على السجاد"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "غسيل عميق للممسحة"
+      },
+      "disable_voice_wake_up": {
+        "name": "لا حاجة إلى كلمة تنبيه"
       },
       "dnd": {
         "name": "عدم الإزعاج"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "رفع الهيكل على السجاد"
       },
+      "lower_hatch_control": {
+        "name": "التحكم في الفتاحة السُفلية (الفتح الكامل)"
+      },
       "map_saving": {
         "name": "حفظ الخريطة"
       },
       "max_suction_power": {
         "name": "أقصى قوة شفط"
+      },
+      "minimal_voice_prompts": {
+        "name": "الحد الأدنى من التنبيهات الصوتية"
       },
       "mop_extend": {
         "name": "تمديد الممسحة"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "صورة الحيوان الأليف"
+      },
+      "power_saving": {
+        "name": "التنظيف الموفر للطاقة"
       },
       "pressurized_cleaning": {
         "name": "تنظيف بالضغط"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "حالة غطاء الأسطوانة"
+      },
+      "mechanical_foot_status": {
+        "name": "الأرجل القابلة للطي لعبور العوائق"
       },
       "problem": {
         "name": "مشكلة",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "كمية الماء",
           "description": "مستوى الماء لكل غرفة محددة (ما لم يتم تجاوزها بواسطة إعدادات التنظيف المخصص)."
+        },
+        "water_stain_cleaning": {
+          "name": "تنظيف بقعة ماء",
+          "description": "لن يقوم خزان الماء الخاص بالروبوت بإطلاق الماء أثناء التنظيف. سيتم إجراء المسح الجاف فقط."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "كمية الماء",
           "description": "مستوى الماء لكل منطقة محددة."
+        },
+        "water_stain_cleaning": {
+          "name": "تنظيف بقعة ماء",
+          "description": "لن يقوم خزان الماء الخاص بالروبوت بإطلاق الماء أثناء التنظيف. سيتم إجراء المسح الجاف فقط."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "كمية الماء",
           "description": "مستوى الماء لكل نقطة محددة."
+        },
+        "water_stain_cleaning": {
+          "name": "تنظيف بقعة ماء",
+          "description": "لن يقوم خزان الماء الخاص بالروبوت بإطلاق الماء أثناء التنظيف. سيتم إجراء المسح الجاف فقط."
         }
       }
     },

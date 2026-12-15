@@ -286,7 +286,7 @@
       "auto_empty_mode": {
         "name": "Modalità svuotamento automatico",
         "state": {
-          "off": "Disattivato",
+          "off": "Spento",
           "standard": "Standard",
           "high_frequency": "Alta frequenza",
           "low_frequency": "Bassa frequenza",
@@ -305,7 +305,7 @@
       "auto_recleaning": {
         "name": "Ritorno a pulire automatico",
         "state": {
-          "off": "Disattivato",
+          "off": "Spento",
           "in_deep_mode": "In modalità profonda",
           "in_all_modes": "In tutte le modalità"
         }
@@ -313,7 +313,7 @@
       "auto_rewashing": {
         "name": "Ritorno a lavare automatico",
         "state": {
-          "off": "Disattivato",
+          "off": "Spento",
           "in_deep_mode": "In modalità profonda",
           "in_all_modes": "In tutte le modalità"
         }
@@ -360,7 +360,7 @@
       "cleangenius": {
         "name": "CleanGenius",
         "state": {
-          "off": "Disattivato",
+          "off": "Spento",
           "routine_cleaning": "Pulizia ordinaria",
           "deep_cleaning": "Pulizia profonda"
         }
@@ -401,7 +401,7 @@
       "custom_mopping_route": {
         "name": "Percorso lavaggio personalizzato",
         "state": {
-          "off": "Disattivato",
+          "off": "Spento",
           "standard": "Standard",
           "intensive": "Intensivo",
           "deep": "Profondo"
@@ -540,7 +540,7 @@
       "mop_pad_swing": {
         "name": "Oscillazione panno",
         "state": {
-          "off": "Disattivato",
+          "off": "Spento",
           "auto": "Automatico",
           "daily": "Quotidiano",
           "weekly": "Settimanale"
@@ -618,6 +618,15 @@
           "restricted": "Zona limitata"
         }
       },
+      "obstacle_crossing": {
+        "name": "Impostazioni attraversamento ostacoli",
+        "state": {
+          "off": "Spento",
+          "hurdle": "Superamento degli ostacoli stile salto",
+          "synchronized": "Superamento ostacoli sincronizzato",
+          "intelligent": "Superamento Ostacoli Intelligente"
+        }
+      },
       "order": {
         "name": "Ordine",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "Per tempo",
           "by_room": "Per stanza",
           "intelligent": "Intelligente"
+        }
+      },
+      "stain_recognition": {
+        "name": "Identificazione delle macchie",
+        "state": {
+          "off": "Spento",
+          "clean": "Pulire",
+          "avoid": "Evitamento"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Messaggio vocale streaming",
+        "state": {
+          "quiet": "Silenzioso",
+          "weak": "Debole",
+          "strong": "Forte"
         }
       },
       "suction_level": {
@@ -761,7 +786,7 @@
       "wider_corner_coverage": {
         "name": "Copertura angoli ampia",
         "state": {
-          "off": "Disattivato",
+          "off": "Spento",
           "high_frequency": "Alta frequenza",
           "low_frequency": "Bassa frequenza"
         }
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Rilevamento Avanzato con Luce Attiva"
+      },
       "active_suspension_crossing": {
         "name": "Superamento con sospensione attiva"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Sequenza di pulizia"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Gamba Retrattile per Superamento Ostacoli"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Chiudi coperchio rullo su tappeto"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Lavaggio profondo del panno"
+      },
+      "disable_voice_wake_up": {
+        "name": "Nessuna parola di attivazione necessaria"
       },
       "dnd": {
         "name": "DnD"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Solleva telaio su tappeto"
       },
+      "lower_hatch_control": {
+        "name": "Controllo dello sportello inferiore (Apertura completa)"
+      },
       "map_saving": {
         "name": "Salvataggio mappa"
       },
       "max_suction_power": {
         "name": "Massima potenza di aspirazione"
+      },
+      "minimal_voice_prompts": {
+        "name": "Avvisi vocali minimi"
       },
       "mop_extend": {
         "name": "Estensione mocio"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Foto animali"
+      },
+      "power_saving": {
+        "name": "Pulizia a risparmio energetico"
       },
       "pressurized_cleaning": {
         "name": "Pulizia pressurizzata"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Stato coperchio rullo"
+      },
+      "mechanical_foot_status": {
+        "name": "Gamba retrattile per superare ostacoli"
       },
       "problem": {
         "name": "Problema",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Volume d'acqua",
           "description": "Livello di umidità del panno per ogni stanza selezionata."
+        },
+        "water_stain_cleaning": {
+          "name": "Pulizia delle macchie d'acqua",
+          "description": "Il serbatoio dell'acqua del robot non rilascia acqua durante la pulizia. Verrà eseguita solo la pulizia a secco."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Volume d'acqua",
           "description": "Livello dell'acqua per la zona selezionata."
+        },
+        "water_stain_cleaning": {
+          "name": "Pulizia delle macchie d'acqua",
+          "description": "Il serbatoio dell'acqua del robot non rilascia acqua durante la pulizia. Verrà eseguita solo la pulizia a secco."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Volume d'acqua",
           "description": "Livello dell'acqua per i punti selezionati."
+        },
+        "water_stain_cleaning": {
+          "name": "Pulizia delle macchie d'acqua",
+          "description": "Il serbatoio dell'acqua del robot non rilascia acqua durante la pulizia. Verrà eseguita solo la pulizia a secco."
         }
       }
     },

@@ -297,7 +297,7 @@
       "auto_lds_coverage": {
         "name": "Automatyczne pokrycie LDS",
         "state": {
-          "off": "Wył.",
+          "off": "Wyłączony",
           "security": "Bezpieczeństwo",
           "extreme": "Ekstremalne"
         }
@@ -618,6 +618,15 @@
           "restricted": "Strefa zastrzeżona"
         }
       },
+      "obstacle_crossing": {
+        "name": "Ustawienia pokonywania przeszkód",
+        "state": {
+          "off": "Wyłączony",
+          "hurdle": "Pokonywanie przeszkód podobnych do płotków",
+          "synchronized": "Synchroniczne pokonywanie przeszkód",
+          "intelligent": "Inteligentne pokonywanie przeszkód"
+        }
+      },
       "order": {
         "name": "Kolejność",
         "state": {
@@ -627,7 +636,7 @@
       "scraper_frequency": {
         "name": "Częstotliwość skrobaka",
         "state": {
-          "off": "Wył.",
+          "off": "Wyłączony",
           "weekly": "Co tydzień",
           "daily": "Codziennie"
         }
@@ -671,6 +680,22 @@
           "by_time": "Z czasem",
           "by_room": "Według pokoju",
           "intelligent": "Inteligentne"
+        }
+      },
+      "stain_recognition": {
+        "name": "Identyfikacja plam",
+        "state": {
+          "off": "Wyłączony",
+          "clean": "Czyść",
+          "avoid": "Omijaj"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Strumieniowy komunikat głosowy",
+        "state": {
+          "quiet": "Ciche",
+          "weak": "Słabe",
+          "strong": "Silne"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Zaawansowane wykrywanie za pomocą aktywnego podświetlenia"
+      },
       "active_suspension_crossing": {
         "name": "Pokonywanie z aktywnym zawieszeniem"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Kolejność sprzątania"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Noga chowana do pokonywania przeszkód"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Zamknij osłonę wałka na dywanie"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Głębokie mycie mopa"
+      },
+      "disable_voice_wake_up": {
+        "name": "Nie trzeba słowa powodującego wybudzanie"
       },
       "dnd": {
         "name": "Tryb Nie przeszkadzać"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Podnieś podwozie na dywanie"
       },
+      "lower_hatch_control": {
+        "name": "Sterowanie dolną klapą (Pełne otwarcie)"
+      },
       "map_saving": {
         "name": "Zapisywanie mapy"
       },
       "max_suction_power": {
         "name": "Maksymalna siła ssania"
+      },
+      "minimal_voice_prompts": {
+        "name": "Minimum komunikatów głosowych"
       },
       "mop_extend": {
         "name": "Wysuwanie mopa"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Zdjęcie zwierzaka"
+      },
+      "power_saving": {
+        "name": "Sprzątanie z oszczędzaniem energii"
       },
       "pressurized_cleaning": {
         "name": "Czyszczenie pod ciśnieniem"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Stan pokrywy wałka"
+      },
+      "mechanical_foot_status": {
+        "name": "Noga chowana do pokonywania przeszkód"
       },
       "problem": {
         "name": "Problem",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Objętość wody",
           "description": "Poziom wody dla każdego wybranego pomieszczenia (chyba, że zostanie on nadpisany przez dostosowany parametr czyszczenia)."
+        },
+        "water_stain_cleaning": {
+          "name": "Czyszczenie plam po wodzie",
+          "description": "Zbiornik wody w robocie nie będzie uwalniać wody podczas czyszczenia. Wykonywane będzie tylko mopowanie na sucho."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Objętość wody",
           "description": "Poziom wody dla każdej wybranej strefy."
+        },
+        "water_stain_cleaning": {
+          "name": "Czyszczenie plam po wodzie",
+          "description": "Zbiornik wody w robocie nie będzie uwalniać wody podczas czyszczenia. Wykonywane będzie tylko mopowanie na sucho."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Objętość wody",
           "description": "Poziom wody dla każdej wybranej strefy."
+        },
+        "water_stain_cleaning": {
+          "name": "Czyszczenie plam po wodzie",
+          "description": "Zbiornik wody w robocie nie będzie uwalniać wody podczas czyszczenia. Wykonywane będzie tylko mopowanie na sucho."
         }
       }
     },

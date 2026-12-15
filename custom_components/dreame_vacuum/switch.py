@@ -288,6 +288,7 @@ SWITCHES: tuple[DreameVacuumSwitchEntityDescription, ...] = (
         property_key=DreameVacuumAIProperty.AI_FLUID_DETECTION,
         icon_fn=lambda value, device: "mdi:water-off-outline" if not value else "mdi:water-outline",
         exists_fn=lambda description, device: device.capability.fluid_detection
+        and not device.capability.stain_recognition
         and DreameVacuumEntityDescription().exists_fn(description, device),
         entity_category=EntityCategory.CONFIG,
     ),
@@ -339,6 +340,7 @@ SWITCHES: tuple[DreameVacuumSwitchEntityDescription, ...] = (
         icon="mdi:liquid-spot",
         format_fn=lambda value, device: 2 if value else 1,
         exists_fn=lambda description, device: device.capability.fluid_detection
+        and not device.capability.stain_recognition
         and DreameVacuumEntityDescription().exists_fn(description, device),
         entity_category=EntityCategory.CONFIG,
     ),
@@ -456,7 +458,9 @@ SWITCHES: tuple[DreameVacuumSwitchEntityDescription, ...] = (
     DreameVacuumSwitchEntityDescription(
         property_key=DreameVacuumAutoSwitchProperty.STREAMING_VOICE_PROMPT,
         icon_fn=lambda value, device: "mdi:account-tie-voice-off" if not value else "mdi:account-tie-voice",
+        value_fn=lambda value, entity: value is not None and value > 0,
         exists_fn=lambda description, device: device.capability.camera_streaming
+        and not device.capability.quiet_streaming_voice_prompt
         and DreameVacuumEntityDescription().exists_fn(description, device),
         entity_category=EntityCategory.CONFIG,
     ),
@@ -513,10 +517,56 @@ SWITCHES: tuple[DreameVacuumSwitchEntityDescription, ...] = (
         entity_category=EntityCategory.CONFIG,
     ),
     DreameVacuumSwitchEntityDescription(
+        property_key=DreameVacuumProperty.POWER_SAVING,
+        icon="mdi:battery-heart-outline",
+        exists_fn=lambda description, device: device.capability.power_saving,
+        entity_category=EntityCategory.CONFIG,
+    ),
+    DreameVacuumSwitchEntityDescription(
+        property_key=DreameVacuumProperty.MINIMAL_VOICE_PROMPTS,
+        icon="mdi:message-minus",
+        exists_fn=lambda description, device: device.capability.minimal_voice_prompts,
+        entity_category=EntityCategory.CONFIG,
+    ),
+    DreameVacuumSwitchEntityDescription(
+        property_key=DreameVacuumAIProperty.ACTIVE_LIGHT_ENHANCED_DETECTION,
+        icon="mdi:flashlight",
+        exists_fn=lambda description, device: device.capability.active_light_enhanced_detection
+        and DreameVacuumEntityDescription().exists_fn(description, device),
+        entity_category=EntityCategory.CONFIG,
+    ),
+    DreameVacuumSwitchEntityDescription(
+        property_key=DreameVacuumProperty.LOWER_HATCH_CONTROL,
+        icon_fn=lambda value, device: "mdi:window-open" if value else "mdi:window-open-variant",
+        value_fn=lambda value, entity: value == 1,
+        exists_fn=lambda description, device: device.capability.hatch_control
+        and DreameVacuumEntityDescription().exists_fn(description, device),
+        entity_category=EntityCategory.CONFIG,
+    ),
+    DreameVacuumSwitchEntityDescription(
+        property_key=DreameVacuumProperty.DISABLE_VOICE_WAKE_UP,
+        icon_fn=lambda value, device: "mdi:ear-hearing" if value else "mdi:ear-hearing-off",
+        exists_fn=lambda description, device: device.capability.customize_wake_word
+        and DreameVacuumEntityDescription().exists_fn(description, device),
+        entity_category=EntityCategory.CONFIG,
+    ),
+    DreameVacuumSwitchEntityDescription(
+        property_key=DreameVacuumProperty.CLEARANCE_LEG_OBSTACLE_CROSSING,
+        icon="mdi:debug-step-over",
+        exists_fn=lambda description, device: device.capability.clearance_leg_obstacle_crossing,
+        entity_category=EntityCategory.CONFIG,
+    ),
+    DreameVacuumSwitchEntityDescription(
         property_key=DreameVacuumProperty.OBSTACLE_CROSSING,
         name="Synchronized Obstacle Crossing",
         icon="mdi:boom-gate-arrow-up",
-        exists_fn=lambda description, device: device.capability.obstacle_crossing,
+        value_fn=lambda value, entity: value is not None and value > 0,
+        exists_fn=lambda description, device: device.capability.obstacle_crossing
+        and not device.capability.intelligent_obstacle_crossing,
+        available_fn=lambda device: not (
+            device.capability.clearance_leg_obstacle_crossing
+            and device.get_property(DreameVacuumProperty.CLEARANCE_LEG_OBSTACLE_CROSSING) == 0
+        ),
         entity_category=EntityCategory.CONFIG,
     ),
     DreameVacuumSwitchEntityDescription(

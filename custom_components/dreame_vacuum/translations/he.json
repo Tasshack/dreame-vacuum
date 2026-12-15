@@ -618,6 +618,15 @@
           "restricted": "אזור אסור"
         }
       },
+      "obstacle_crossing": {
+        "name": "הגדרות חציית מכשולים",
+        "state": {
+          "off": "כבוי",
+          "hurdle": "חציית מכשולים בסגנון משוכות",
+          "synchronized": "חציית מכשולים מסונכרנת",
+          "intelligent": "מעבר מכשולים חכם"
+        }
+      },
       "order": {
         "name": "סדר",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "לפי זמן",
           "by_room": "לפי חדר",
           "intelligent": "חכם"
+        }
+      },
+      "stain_recognition": {
+        "name": "זיהוי כתמים",
+        "state": {
+          "off": "כבוי",
+          "clean": "נקה",
+          "avoid": "להימנע"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "הנחיות קוליות מוזרמות",
+        "state": {
+          "quiet": "שקט",
+          "weak": "חלש",
+          "strong": "חזק"
         }
       },
       "suction_level": {
@@ -1082,7 +1107,7 @@
               "turn_suffocate": "הרובוט תקוע או אינו מסוגל להסתובב\nהרובוט עלול להיות חסום או תקוע.",
               "forward_suffocate": "הרובוט תקוע או לא מסוגל להתקדם\nהרובוט עלול להיות חסום או תקוע.",
               "charger_get": "התחנה לא נמצאה\nאנא בדוק אם כבל החשמל מחובר כהלכה.",
-              "battery_low": "סוללה חלשה\nרמת הסוללה נמוכה מדי. נא לחייב.",
+              "battery_low": "סוללה חלשה\nרמת הסוללה נמוכה מדי. נא לטעון.",
               "charge_fault": "שגיאת טעינה אוטומטית\nאנא השתמש במטלית יבשה כדי לנגב את מגעי הטעינה של הרובוט ובסיס הריקון האוטומטי.",
               "battery_percentage": "שגיאה בקריאת אחוזי הסוללה",
               "heart": "שגיאה פנימית\nאנא נסה להפעיל מחדש את הרובוט.",
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "זיהוי משופר באמצעות תאורה פעילה"
+      },
       "active_suspension_crossing": {
         "name": "חציית מכשולים בעזרת מתלים אקטיביים"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "סדר ניקוי"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "רגלית מכנית נשלפת למעבר מכשולים"
+      },
       "close_roller_cover_on_carpet": {
         "name": "סגירת מכסה גליל על שטיח"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "שטיפת מגב עמוקה"
+      },
+      "disable_voice_wake_up": {
+        "name": "לא צריך מילת התעוררות"
       },
       "dnd": {
         "name": "נא לא להפריע (DnD)"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "הרמת שלדה על שטיח"
       },
+      "lower_hatch_control": {
+        "name": "בקרת צוהר תחתון (פתיחה מלאה)"
+      },
       "map_saving": {
         "name": "שמירת מפה"
       },
       "max_suction_power": {
         "name": "עוצמת שאיבה מרבית"
+      },
+      "minimal_voice_prompts": {
+        "name": "הנחיות קוליות מינימליות"
       },
       "mop_extend": {
         "name": "הארכת מופ"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "תמונת חיית מחמד"
+      },
+      "power_saving": {
+        "name": "ניקוי חסכוני בחשמל"
       },
       "pressurized_cleaning": {
         "name": "ניקוי בלחץ"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "מצב מכסה רולר"
+      },
+      "mechanical_foot_status": {
+        "name": "רגלית מכנית נשלפת לחציית מכשולים"
       },
       "problem": {
         "name": "תקלה",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "כמות מים",
           "description": "רמת שחרור המים בעבור כל חדר שנבחר (אלא אם דורסים זאת דרך ניקוי מותאם אישית)."
+        },
+        "water_stain_cleaning": {
+          "name": "ניקוי כתמי מים",
+          "description": "מיכל המים של הרובוט לא ישחרר מים במהלך הניקוי. יתבצע ניקוי יבש בלבד."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "כמות מים",
           "description": "רמת המים בעבור כל אזור נבחר."
+        },
+        "water_stain_cleaning": {
+          "name": "ניקוי כתמי מים",
+          "description": "מיכל המים של הרובוט לא ישחרר מים במהלך הניקוי. יתבצע ניקוי יבש בלבד."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "כמות מים",
           "description": "רמת המים לכל אזור שנבחר."
+        },
+        "water_stain_cleaning": {
+          "name": "ניקוי כתמי מים",
+          "description": "מיכל המים של הרובוט לא ישחרר מים במהלך הניקוי. יתבצע ניקוי יבש בלבד."
         }
       }
     },

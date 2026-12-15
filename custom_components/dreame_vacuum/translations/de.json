@@ -618,6 +618,15 @@
           "restricted": "Sperrzone"
         }
       },
+      "obstacle_crossing": {
+        "name": "Einstellungen zur Überwindung von Hindernissen",
+        "state": {
+          "off": "Aus",
+          "hurdle": "Hürdenartige Hindernisüberquerung",
+          "synchronized": "Synchronisierte Hindernisüberquerung",
+          "intelligent": "Intelligente Hindernisüberquerung"
+        }
+      },
       "order": {
         "name": "Reihenfolge",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "Zum Zeitpunkt",
           "by_room": "Nach Raum",
           "intelligent": "Intelligent"
+        }
+      },
+      "stain_recognition": {
+        "name": "Flecken-Identifikation",
+        "state": {
+          "off": "Aus",
+          "clean": "Reinigen",
+          "avoid": "Meiden"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Streaming-Sprachansage",
+        "state": {
+          "quiet": "Leise",
+          "weak": "Schwach",
+          "strong": "Stark"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Verbesserte Erkennung mit aktivem Licht"
+      },
       "active_suspension_crossing": {
         "name": "Überwindung mit aktiver Federung"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Individuelle Reinigungsreihenfolge"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Einziehbares Bein zur Hindernisüberquerung"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Rollenabdeckung auf Teppich schließen"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Tiefenreinigung des Mopps"
+      },
+      "disable_voice_wake_up": {
+        "name": "Kein Aktivierungswort erforderlich"
       },
       "dnd": {
         "name": "DnD"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Chassis auf Teppich anheben"
       },
+      "lower_hatch_control": {
+        "name": "Steuerung der unteren Klappe (Völlig geöffnet)"
+      },
       "map_saving": {
         "name": "Kartenspeicherung"
       },
       "max_suction_power": {
         "name": "Maximale Saugkraft"
+      },
+      "minimal_voice_prompts": {
+        "name": "Minimale Sprachansagen"
       },
       "mop_extend": {
         "name": "Mopp-Ausfahren"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Haustierbilder"
+      },
+      "power_saving": {
+        "name": "Energiesparendes Reinigen"
       },
       "pressurized_cleaning": {
         "name": "Druckreinigung"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Rollenabdeckung"
+      },
+      "mechanical_foot_status": {
+        "name": "Einziehbares Bein zur Hindernisüberquerung"
       },
       "problem": {
         "name": "Problem",
@@ -2561,7 +2607,7 @@
         "created_carpet": "Manuell erst. Teppich",
         "cruising": "Fahrt",
         "cruising_details": "Fahrtdetails",
-        "cruising_history": "Farthistorie",
+        "cruising_history": "Fahrthistorie",
         "customized_cleaning": "Indiv. Reinigung",
         "description": "Oberfläche für Integration %name%",
         "detected_carpet": "Autom. erkannter Teppich",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Wassermenge",
           "description": "Wasserstand für jeden ausgewählten Raum (sofern nicht durch benutzerdefinierte Reinigungsparameter überschrieben)."
+        },
+        "water_stain_cleaning": {
+          "name": "Reinigung von Wasserflecken",
+          "description": "Der Wasserbehälter des Roboters gibt während der Reinigung kein Wasser ab. Es wird nur trocken gewischt."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Wassermenge",
           "description": "Wasserstand für jeden ausgewählten Bereich."
+        },
+        "water_stain_cleaning": {
+          "name": "Reinigung von Wasserflecken",
+          "description": "Der Wasserbehälter des Roboters gibt während der Reinigung kein Wasser ab. Es wird nur trocken gewischt."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Wassermenge",
           "description": "Wasserstand für jeden ausgewählten Bereich."
+        },
+        "water_stain_cleaning": {
+          "name": "Reinigung von Wasserflecken",
+          "description": "Der Wasserbehälter des Roboters gibt während der Reinigung kein Wasser ab. Es wird nur trocken gewischt."
         }
       }
     },

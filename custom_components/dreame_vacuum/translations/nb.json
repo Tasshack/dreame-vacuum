@@ -618,6 +618,15 @@
           "restricted": "Begrenset sone"
         }
       },
+      "obstacle_crossing": {
+        "name": "Innstillinger for hindergjennomføring",
+        "state": {
+          "off": "Av",
+          "hurdle": "Hinderforsering med løft",
+          "synchronized": "Synkronisert hinderforsering",
+          "intelligent": "Intelligent hinderforsering"
+        }
+      },
       "order": {
         "name": "Rekkefølge",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "Etter tid",
           "by_room": "Etter rom",
           "intelligent": "Intelligent"
+        }
+      },
+      "stain_recognition": {
+        "name": "Flekkgjenkjenning",
+        "state": {
+          "off": "Av",
+          "clean": "Rengjør",
+          "avoid": "Unngå"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Talemelding ved strømming",
+        "state": {
+          "quiet": "Stille",
+          "weak": "Svakt",
+          "strong": "Sterkt"
         }
       },
       "suction_level": {
@@ -1082,7 +1107,7 @@
               "turn_suffocate": "Robot sitter fast eller kan ikke snu\nRoboten kan være blokkert eller sittende fast.",
               "forward_suffocate": "Robot sitter fast eller kan ikke bevege seg fremover\nRoboten kan være blokkert eller sittende fast.",
               "charger_get": "Finner ikke basen\nKontroller om strømledningen er riktig plugget inn.",
-              "battery_low": "Lavt batteri\nBatterinivået er for lavt. Vennligst belast.",
+              "battery_low": "Lavt batteri\nBatterinivået er for lavt. Vennligst lad.",
               "charge_fault": "Ladefeil\nBruk en tørr klut til å tørke av ladekontaktene til roboten og den automatiske tømmebasen.",
               "battery_percentage": "Batterinivåfeil",
               "heart": "Intern feil\nPrøv å starte roboten på nytt.",
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Forsterket deteksjon med aktivt lys"
+      },
       "active_suspension_crossing": {
         "name": "Aktiv fjæringskryssing"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Rengjøringsrekkefølge"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Ryddebein for hinderforsering"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Lukk rulledeksel på teppe"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Dypmoppvask"
+      },
+      "disable_voice_wake_up": {
+        "name": "Ingen vekkeord nødvendig"
       },
       "dnd": {
         "name": "DnD"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Løft sasis på teppe"
       },
+      "lower_hatch_control": {
+        "name": "Nedre lukekontroll (Helt åpen)"
+      },
       "map_saving": {
         "name": "Kartlagring"
       },
       "max_suction_power": {
         "name": "Maksimal sugeeffekt"
+      },
+      "minimal_voice_prompts": {
+        "name": "Minimalt med talemeldinger"
       },
       "mop_extend": {
         "name": "Forleng mopp"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Kjæledyrbilde"
+      },
+      "power_saving": {
+        "name": "Strømsparende rengjøring"
       },
       "pressurized_cleaning": {
         "name": "Trykkrengjøring"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Status for rulledeksel"
+      },
+      "mechanical_foot_status": {
+        "name": "Uttrekkbart bein for å krysse hindringer"
       },
       "problem": {
         "name": "Problem",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Vannvolum",
           "description": "Vannvolum for hvert rom."
+        },
+        "water_stain_cleaning": {
+          "name": "Vannflekk-rengjøring",
+          "description": "Vanntanken til roboten slipper ikke ut vann under rengjøring. Kun tørrmopping utføres."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Vannvolum",
           "description": "Vannvolum for hver sone."
+        },
+        "water_stain_cleaning": {
+          "name": "Vannflekk-rengjøring",
+          "description": "Vanntanken til roboten slipper ikke ut vann under rengjøring. Kun tørrmopping utføres."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Vannvolum",
           "description": "Vannvolum for hvert punkt."
+        },
+        "water_stain_cleaning": {
+          "name": "Vannflekk-rengjøring",
+          "description": "Vanntanken til roboten slipper ikke ut vann under rengjøring. Kun tørrmopping utføres."
         }
       }
     },

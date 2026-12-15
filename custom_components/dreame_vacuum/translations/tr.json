@@ -618,6 +618,15 @@
           "restricted": "Yasaklı bölge"
         }
       },
+      "obstacle_crossing": {
+        "name": "Engel Geçişi Ayarları",
+        "state": {
+          "off": "Kapalı",
+          "hurdle": "Üzerinden Atlama Tipi Engel Geçişi",
+          "synchronized": "Senkronize Engel Geçişi",
+          "intelligent": "Akıllı Engel Atlama"
+        }
+      },
       "order": {
         "name": "Sıralama",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "Zamana göre",
           "by_room": "Odaya göre",
           "intelligent": "Akıllı"
+        }
+      },
+      "stain_recognition": {
+        "name": "Leke Tanımlama",
+        "state": {
+          "off": "Kapalı",
+          "clean": "Temizle",
+          "avoid": "Kaçın"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Yayın Sesli Komutu",
+        "state": {
+          "quiet": "Sessiz",
+          "weak": "Zayıf",
+          "strong": "Güçlü"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Aktif Işıkla Geliştirilmiş Tespit"
+      },
       "active_suspension_crossing": {
         "name": "Aktif Süspansiyon Geçişi"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Temizlik Sırası"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Engel Atlama için Geri Çekilebilir Bacak"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Halıda Rulo Kapağını Kapat"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Derin Mop Yıkama"
+      },
+      "disable_voice_wake_up": {
+        "name": "Uyandırma Kelimesi Gerekmez"
       },
       "dnd": {
         "name": "Rahatsız Etme (DnD)"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Halıda Şasiyi Kaldır"
       },
+      "lower_hatch_control": {
+        "name": "Alt Kapak Kontrolü (Tamamen açık)"
+      },
       "map_saving": {
         "name": "Harita Kaydetme"
       },
       "max_suction_power": {
         "name": "Maksimum Emiş Gücü"
+      },
+      "minimal_voice_prompts": {
+        "name": "Minimal Sesli Komutlar"
       },
       "mop_extend": {
         "name": "Mop Uzatma"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Evcil Hayvan Fotoğrafı"
+      },
+      "power_saving": {
+        "name": "Güç Tasarruflu Temizlik"
       },
       "pressurized_cleaning": {
         "name": "Basınçlı Temizlik"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Rulo Kapağı Durumu"
+      },
+      "mechanical_foot_status": {
+        "name": "Engelleri aşmak için geri çekilebilir bacak"
       },
       "problem": {
         "name": "Sorun",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Su Miktarı",
           "description": "Her seçili oda için su seviyesi (özelleştirilmiş temizlik parametresi ile geçersiz kılınmadığı sürece)."
+        },
+        "water_stain_cleaning": {
+          "name": "Su lekesi temizliği",
+          "description": "Robotun su haznesi temizlik sırasında su akışı yapmaz. Yalnızca kuru paspaslama yapılacaktır."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Su Miktarı",
           "description": "Her seçili bölge için su seviyesi."
+        },
+        "water_stain_cleaning": {
+          "name": "Su lekesi temizliği",
+          "description": "Robotun su haznesi temizlik sırasında su akışı yapmaz. Yalnızca kuru paspaslama yapılacaktır."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Su Miktarı",
           "description": "Her seçili nokta için su seviyesi."
+        },
+        "water_stain_cleaning": {
+          "name": "Su lekesi temizliği",
+          "description": "Robotun su haznesi temizlik sırasında su akışı yapmaz. Yalnızca kuru paspaslama yapılacaktır."
         }
       }
     },

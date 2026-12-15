@@ -618,6 +618,15 @@
           "restricted": "Zona restringida"
         }
       },
+      "obstacle_crossing": {
+        "name": "Configuració del creuament d'obstacles",
+        "state": {
+          "off": "Desactivat",
+          "hurdle": "Creuament d'obstacles estil tanques",
+          "synchronized": "Creuament d'obstacles sincronitzat amb dues potes",
+          "intelligent": "Creuament intel·ligent d'obstacles"
+        }
+      },
       "order": {
         "name": "Ordre",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "Per temps",
           "by_room": "Per habitació",
           "intelligent": "Intel·ligent"
+        }
+      },
+      "stain_recognition": {
+        "name": "Reconeixement de taques",
+        "state": {
+          "off": "Desactivat",
+          "clean": "Netejar",
+          "avoid": "Evitar"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Avís de veu en streaming",
+        "state": {
+          "quiet": "Silenciós",
+          "weak": "Feble",
+          "strong": "Fort"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Detecció millorada amb llum activa"
+      },
       "active_suspension_crossing": {
         "name": "Creuament amb suspensió activa"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Seqüència de neteja"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Pota retràctil per al creuament d'obstacles"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Tancar tapa del corró en catifa"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Rentat profund de mopa"
+      },
+      "disable_voice_wake_up": {
+        "name": "No cal paraula d'activació"
       },
       "dnd": {
         "name": "DnD"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Aixecar xassís en catifa"
       },
+      "lower_hatch_control": {
+        "name": "Control de l'escotilla inferior (Completament oberta)"
+      },
       "map_saving": {
         "name": "Guardat de mapa"
       },
       "max_suction_power": {
         "name": "Potència màxima de succió"
+      },
+      "minimal_voice_prompts": {
+        "name": "Avisos de veu mínims"
       },
       "mop_extend": {
         "name": "Extensió del pal de fregar"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Foto de mascota"
+      },
+      "power_saving": {
+        "name": "Neteja d'estalvi d'energia"
       },
       "pressurized_cleaning": {
         "name": "Neteja pressuritzada"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Estat de la coberta del corró"
+      },
+      "mechanical_foot_status": {
+        "name": "Pota retràctil per al creuament d'obstacles"
       },
       "problem": {
         "name": "Problema",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Volum d'Aigua",
           "description": "Nivell d'aigua per a cada habitació seleccionada (s'ha d'evitar per paràmetre de neteja personalitzat)."
+        },
+        "water_stain_cleaning": {
+          "name": "Neteja de taques d'aigua",
+          "description": "El dipòsit d'aigua del robot no alliberarà aigua durant la neteja. Només es farà fregat en sec."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Volum d'Aigua",
           "description": "Nivell d'aigua per a cada zona seleccionada."
+        },
+        "water_stain_cleaning": {
+          "name": "Neteja de taques d'aigua",
+          "description": "El dipòsit d'aigua del robot no alliberarà aigua durant la neteja. Només es farà fregat en sec."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Volum d'Aigua",
           "description": "Nivell d'aigua per a cada zona seleccionada."
+        },
+        "water_stain_cleaning": {
+          "name": "Neteja de taques d'aigua",
+          "description": "El dipòsit d'aigua del robot no alliberarà aigua durant la neteja. Només es farà fregat en sec."
         }
       }
     },

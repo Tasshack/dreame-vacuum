@@ -249,7 +249,7 @@ BUTTONS: tuple[ButtonEntityDescription, ...] = (
         key="manual_dust_bag_drying",
         icon_fn=lambda value, device: (
             "mdi:fire-off"
-            if device.status.dust_bag_drying or not device.status.dust_bag_drying_available or device.status.drying
+            if device.status.drying_dust_bag or not device.status.dust_bag_drying_available or device.status.drying
             else "mdi:fire"
         ),
         action_fn=lambda device: device.toggle_dust_bag_drying(),
