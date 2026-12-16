@@ -247,8 +247,8 @@
               "charging": "ładowanie",
               "ota": "OTA",
               "fct": "FCT",
-              "wifi_set": "łączenie z Wi-Fi",
-              "power_off": "wyłączono",
+              "wifi_set": "konfiguracja Wi-Fi",
+              "power_off": "wyłączony",
               "factory": "tryb fabryczny",
               "error": "błąd",
               "remote_control": "zdalne sterowanie",
@@ -286,7 +286,7 @@
       "auto_empty_mode": {
         "name": "Tryb automatycznego opróżniania",
         "state": {
-          "off": "wyłączono",
+          "off": "wyłączony",
           "standard": "standardowy",
           "high_frequency": "wysoka częstotliwość",
           "low_frequency": "niska częstotliwość",
@@ -297,7 +297,7 @@
       "auto_lds_coverage": {
         "name": "Automatyczne pokrycie LDS",
         "state": {
-          "off": "wyłączono",
+          "off": "wyłączone",
           "security": "bezpieczne",
           "extreme": "ekstremalne"
         }
@@ -305,7 +305,7 @@
       "auto_recleaning": {
         "name": "Automatyczne ponowne sprzątanie",
         "state": {
-          "off": "wyłączono",
+          "off": "wyłączone",
           "in_deep_mode": "w trybie dokładnym",
           "in_all_modes": "we wszystkich trybach"
         }
@@ -313,7 +313,7 @@
       "auto_rewashing": {
         "name": "Automatyczne ponowne mycie mopa",
         "state": {
-          "off": "wyłączono",
+          "off": "wyłączone",
           "in_deep_mode": "w trybie dokładnym",
           "in_all_modes": "we wszystkich trybach"
         }
@@ -401,7 +401,7 @@
       "custom_mopping_route": {
         "name": "Niestandardowa trasa mopowania",
         "state": {
-          "off": "wyłączono",
+          "off": "wyłączona",
           "standard": "standardowa",
           "intensive": "intensywna",
           "deep": "dokładna"
@@ -540,7 +540,7 @@
       "mop_pad_swing": {
         "name": "Wychylanie nakładek mopujących",
         "state": {
-          "off": "wyłączono",
+          "off": "wyłączone",
           "auto": "automatyczne",
           "daily": "codziennie",
           "weekly": "co tydzień"
@@ -621,7 +621,7 @@
       "obstacle_crossing": {
         "name": "Ustawienia pokonywania przeszkód",
         "state": {
-          "off": "wyłączono",
+          "off": "wyłączone",
           "hurdle": "pokonywanie przeszkód w stylu płotkarskim",
           "synchronized": "zsynchronizowane pokonywanie przeszkód obiema nóżkami",
           "intelligent": "inteligentne pokonywanie przeszkód"
@@ -636,7 +636,7 @@
       "scraper_frequency": {
         "name": "Częstotliwość skrobaka",
         "state": {
-          "off": "wyłączono",
+          "off": "wyłączona",
           "weekly": "co tydzień",
           "daily": "codziennie"
         }
@@ -685,7 +685,7 @@
       "stain_recognition": {
         "name": "Rozpoznawanie plam",
         "state": {
-          "off": "wyłączono",
+          "off": "wyłączone",
           "clean": "czyszczenie",
           "avoid": "omijanie"
         }
@@ -776,7 +776,7 @@
         }
       },
       "wetness_level": {
-        "name": "Wilgoć podłogi",
+        "name": "Poziom wilgoci podłogi",
         "state": {
           "slightly_dry": "lekko sucha",
           "moist": "wilgotna",
@@ -786,7 +786,7 @@
       "wider_corner_coverage": {
         "name": "Szersze pokrycie narożników",
         "state": {
-          "off": "wyłączono",
+          "off": "wyłączone",
           "high_frequency": "wysoka częstotliwość",
           "low_frequency": "niska częstotliwość"
         }
@@ -830,7 +830,7 @@
         }
       },
       "cleaned_area": {
-        "name": "Posprzątana powierzchnia"
+        "name": "Sprzątnięta powierzchnia"
       },
       "cleaning_count": {
         "name": "Liczba sprzątań"
@@ -883,7 +883,7 @@
         }
       },
       "deodorizer_left": {
-        "name": "Dezodorant"
+        "name": "Neutralizator zapachów"
       },
       "deodorizer_time_left": {
         "name": "Pozostały czas dezodorantu"
@@ -896,7 +896,7 @@
         "state": {
           "unknown": "nieznany",
           "installed": "zainstalowany",
-          "disabled": "wyłączono",
+          "disabled": "wyłączony",
           "low_detergent": "niski poziom detergentu"
         }
       },
@@ -955,7 +955,7 @@
         "state": {
           "unknown": "nieznany",
           "not_available": "niedostępny",
-          "available": "dostępny",
+          "available": "dostępne",
           "over_use": "nadmierne zużycie"
         }
       },
@@ -1233,8 +1233,8 @@
         "name": "Status gorącej wody",
         "state": {
           "unknown": "nieznany",
-          "disabled": "wyłączono",
-          "enabled": "włączono"
+          "disabled": "wyłączony",
+          "enabled": "włączony"
         }
       },
       "ip_address": {
@@ -1289,7 +1289,7 @@
       "nation_matched": {
         "name": "Blokada regionu",
         "state": {
-          "unknown": "wyłączono",
+          "unknown": "wyłączona",
           "matched": "odblokowana",
           "unmatched": "zablokowana",
           "na": "niedostępna"
@@ -1542,8 +1542,8 @@
           "charging": "ładowanie",
           "ota": "OTA",
           "fct": "FCT",
-          "wifi_set": "łączenie z Wi-Fi",
-          "power_off": "wyłączono",
+          "wifi_set": "konfiguracja Wi-Fi",
+          "power_off": "wyłączony",
           "factory": "tryb fabryczny",
           "error": "błąd",
           "remote_control": "zdalne sterowanie",
@@ -2171,7 +2171,7 @@
     },
     "number": {
       "auto_empty_area": {
-        "name": "Obszar automatycznego opróżniania"
+        "name": "Powierzchnia automatycznego opróżniania"
       },
       "camera_light_brightness": {
         "name": "Jasność oświetlenia kamery"
@@ -2277,7 +2277,7 @@
         "map_display": "Wyświetlanie mapy",
         "map_management": "Zarządzanie mapami",
         "new_dnd": "Nowe zadanie trybu nie przeszkadzać",
-        "new_schedule": "Utwórz harmonogram",
+        "new_schedule": "Nowe zaplanowane zadanie",
         "new_shortcut": "Nowy skrót",
         "next_job": "Następne zadanie",
         "no_go": "Strefa zakazana",
@@ -2308,7 +2308,7 @@
         "square_carpet": "Kwadratowy dywan",
         "start": "Uruchom",
         "start_auto_empty": "Rozpocznij opróżnianie",
-        "start_bag_drying": "Susz worek",
+        "start_bag_drying": "Rozpocznij suszenie worka",
         "start_drying": "Rozpocznij suszenie",
         "start_task": "Rozpocznij zadanie",
         "start_washing": "Rozpocznij mycie",
@@ -2502,12 +2502,12 @@
     "frontend_message": {
       "state": {
         "active_task": "Robot ma aktywne zadanie!",
-        "apply_changes_or_reload": "Mapa uległa zmianie!\nZastąpić zmiany czy wczytać nową mapę?",
+        "apply_changes_or_reload": "Mapa zmieniła się podczas edycji!\nZastąpić zmiany czy wczytać nową mapę?",
         "auto_mount_mop_will_enabled": "Automatyczny montaż mopa zostanie włączony!",
         "backup_map": "Utworzyć kopię zapasową mapy?",
         "backup_map_will_overwritten": "Obecna kopia zapasowa mapy zostanie nadpisana!",
         "bag_drying_will_stopped": "Suszenie worka zostanie przerwane!",
-        "carpet_recognition_will_enabled": "Aby ustawić personalizowane sprzątanie dywanów, musisz włączyć wykrywanie dywanów",
+        "carpet_recognition_will_enabled": "Aby ustawić personalizowane sprzątanie dywanów, musisz włączyć rozpoznawanie dywanów",
         "carpet_will_deleted": "Dywan zostanie usunięty!",
         "cleangenius_will_disabled": "CleanGenius zostanie wyłączony!",
         "cleaning_failure": "Przyczyny niepowodzenia sprzątania",
@@ -2532,7 +2532,7 @@
         "dust_collection_not_performed": "Nie wykonano automatycznego opróżniania\nRobot nie wykonuje automatycznego opróżniania w czasie trybu nie przeszkadzać.",
         "dvc_key_description": "Klucz jest ważny dla jednego urządzenia. Jeśli używasz tego klucza po raz pierwszy, zostanie on teraz aktywowany dla tego urządzenia.",
         "enable_auto_mount_mop": "Włączyć automatyczny montaż mopa?",
-        "enable_carpet_recognition": "Wykrywanie dywanów zostanie włączone!",
+        "enable_carpet_recognition": "Rozpoznawanie dywanów zostanie włączone!",
         "enable_customized_cleaning": "Włączyć sprzątanie personalizowane?",
         "enable_mop_change": "Włączyć automatyczną wymianę mopa?",
         "enable_task": "Włączyć zadanie?",
@@ -2685,8 +2685,8 @@
         "squeegee_left_low": "Ściągaczka prawie zużyta\nWymień wkrótce ściągaczkę.",
         "onboard_dirty_water_tank_left": "Zbiornik brudnej wody w robocie wymaga czyszczenia\nWyczyść zbiornik brudnej wody w robocie i zresetuj licznik.",
         "dirty_water_channel_dirty_left": "Kanał brudnej wody wymaga czyszczenia\nWyczyść kanał brudnej wody i zresetuj licznik.",
-        "deodorizer_left": "Dezodorant w zbiorniku brudnej wody się wyczerpał.\nDezodorant w zbiorniku brudnej wody się wyczerpał. Wymień go.",
-        "deodorizer_left_low": "Dezodorant w zbiorniku brudnej wody się kończy.\nDezodorant w zbiorniku brudnej wody się kończy. Wymień go.",
+        "deodorizer_left": "Neutralizator zapachów w zbiorniku brudnej wody się wyczerpał.\nNeutralizator zapachów w zbiorniku brudnej wody się wyczerpał. Wymień go.",
+        "deodorizer_left_low": "Neutralizator zapachów w zbiorniku brudnej wody się kończy.\nNeutralizator zapachów w zbiorniku brudnej wody się kończy. Wymień go.",
         "wheel_dirty_left": "Koło wielokierunkowe wymaga czyszczenia\nWyczyść koło wielokierunkowe i zresetuj licznik.",
         "scale_inhibitor_left": "Inhibitor kamienia wyczerpał się\nWymień inhibitor kamienia i zresetuj licznik.",
         "scale_inhibitor_left_low": "Inhibitor kamienia się kończy\nWymień wkrótce inhibitor kamienia.",
@@ -3122,7 +3122,7 @@
       "message": "Poziom naładowania baterii jest zbyt niski, najpierw naładuj odkurzacz"
     },
     "map_backup_in_progress": {
-      "message": "Kopia zapasowa mapy jest już w toku"
+      "message": "Tworzenie kopii zapasowej mapy jest już w toku"
     },
     "map_recovery_failed": {
       "message": "Przywracanie mapy nie powiodło się: {error}"
