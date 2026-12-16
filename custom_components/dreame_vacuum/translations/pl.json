@@ -319,7 +319,7 @@
         }
       },
       "battery_charge_level": {
-        "name": "Bateria"
+        "name": "Limit ładowania baterii"
       },
       "carpet_cleaning": {
         "name": "Sprzątanie dywanów",
