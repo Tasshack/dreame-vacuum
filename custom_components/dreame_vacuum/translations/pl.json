@@ -248,7 +248,7 @@
               "ota": "OTA",
               "fct": "FCT",
               "wifi_set": "łączenie z Wi-Fi",
-              "power_off": "wyłączony",
+              "power_off": "wyłączono",
               "factory": "tryb fabryczny",
               "error": "błąd",
               "remote_control": "zdalne sterowanie",
@@ -286,7 +286,7 @@
       "auto_empty_mode": {
         "name": "Tryb automatycznego opróżniania",
         "state": {
-          "off": "wyłączony",
+          "off": "wyłączono",
           "standard": "standardowy",
           "high_frequency": "wysoka częstotliwość",
           "low_frequency": "niska częstotliwość",
@@ -297,7 +297,7 @@
       "auto_lds_coverage": {
         "name": "Automatyczne pokrycie LDS",
         "state": {
-          "off": "wyłączone",
+          "off": "wyłączono",
           "security": "bezpieczne",
           "extreme": "ekstremalne"
         }
@@ -305,7 +305,7 @@
       "auto_recleaning": {
         "name": "Automatyczne ponowne sprzątanie",
         "state": {
-          "off": "wyłączone",
+          "off": "wyłączono",
           "in_deep_mode": "w trybie dokładnym",
           "in_all_modes": "we wszystkich trybach"
         }
@@ -313,7 +313,7 @@
       "auto_rewashing": {
         "name": "Automatyczne ponowne mycie mopa",
         "state": {
-          "off": "wyłączone",
+          "off": "wyłączono",
           "in_deep_mode": "w trybie dokładnym",
           "in_all_modes": "we wszystkich trybach"
         }
@@ -401,7 +401,7 @@
       "custom_mopping_route": {
         "name": "Niestandardowa trasa mopowania",
         "state": {
-          "off": "wyłączona",
+          "off": "wyłączono",
           "standard": "standardowa",
           "intensive": "intensywna",
           "deep": "dokładna"
@@ -540,7 +540,7 @@
       "mop_pad_swing": {
         "name": "Wychylanie nakładek mopujących",
         "state": {
-          "off": "wyłączone",
+          "off": "wyłączono",
           "auto": "automatyczne",
           "daily": "codziennie",
           "weekly": "co tydzień"
@@ -621,7 +621,7 @@
       "obstacle_crossing": {
         "name": "Ustawienia pokonywania przeszkód",
         "state": {
-          "off": "wyłączone",
+          "off": "wyłączono",
           "hurdle": "pokonywanie przeszkód w stylu płotkarskim",
           "synchronized": "zsynchronizowane pokonywanie przeszkód obiema nóżkami",
           "intelligent": "inteligentne pokonywanie przeszkód"
@@ -636,7 +636,7 @@
       "scraper_frequency": {
         "name": "Częstotliwość skrobaka",
         "state": {
-          "off": "wyłączona",
+          "off": "wyłączono",
           "weekly": "co tydzień",
           "daily": "codziennie"
         }
@@ -685,7 +685,7 @@
       "stain_recognition": {
         "name": "Rozpoznawanie plam",
         "state": {
-          "off": "wyłączone",
+          "off": "wyłączono",
           "clean": "czyszczenie",
           "avoid": "omijanie"
         }
@@ -786,7 +786,7 @@
       "wider_corner_coverage": {
         "name": "Szersze pokrycie narożników",
         "state": {
-          "off": "wyłączone",
+          "off": "wyłączono",
           "high_frequency": "wysoka częstotliwość",
           "low_frequency": "niska częstotliwość"
         }
@@ -896,7 +896,7 @@
         "state": {
           "unknown": "nieznany",
           "installed": "zainstalowany",
-          "disabled": "wyłączony",
+          "disabled": "wyłączono",
           "low_detergent": "niski poziom detergentu"
         }
       },
@@ -1233,8 +1233,8 @@
         "name": "Status gorącej wody",
         "state": {
           "unknown": "nieznany",
-          "disabled": "wyłączony",
-          "enabled": "włączony"
+          "disabled": "wyłączono",
+          "enabled": "włączono"
         }
       },
       "ip_address": {
@@ -1289,7 +1289,7 @@
       "nation_matched": {
         "name": "Blokada regionu",
         "state": {
-          "unknown": "wyłączona",
+          "unknown": "wyłączono",
           "matched": "odblokowana",
           "unmatched": "zablokowana",
           "na": "niedostępna"
@@ -1543,7 +1543,7 @@
           "ota": "OTA",
           "fct": "FCT",
           "wifi_set": "łączenie z Wi-Fi",
-          "power_off": "wyłączony",
+          "power_off": "wyłączono",
           "factory": "tryb fabryczny",
           "error": "błąd",
           "remote_control": "zdalne sterowanie",
