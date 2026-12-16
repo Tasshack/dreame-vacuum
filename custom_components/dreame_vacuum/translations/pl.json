@@ -1227,7 +1227,7 @@
         "name": "Czyszczenie wałka spulchniającego"
       },
       "fluffing_roller_dirty_time_left": {
-        "name": "Pozostały czas czyszczenia wałka spulchniającego"
+        "name": "Czas do czyszczenia wałka spulchniającego"
       },
       "hot_water_status": {
         "name": "Status gorącej wody",
@@ -1380,7 +1380,7 @@
         "name": "Czyszczenie filtra mopa rolkowego"
       },
       "roller_mop_filter_dirty_time_left": {
-        "name": "Pozostały czas czyszczenia filtra mopa rolkowego"
+        "name": "Czas do czyszczenia filtra mopa rolkowego"
       },
       "rssi": {
         "name": "RSSI"
@@ -1409,7 +1409,7 @@
         "name": "Czyszczenie czujników"
       },
       "sensor_dirty_time_left": {
-        "name": "Pozostały czas czyszczenia czujników"
+        "name": "Czas do czyszczenia czujników"
       },
       "serial_number": {
         "name": "Numer seryjny"
@@ -1726,13 +1726,13 @@
         "name": "Czyszczenie płyty myjącej"
       },
       "washboard_cleaning_time_left": {
-        "name": "Pozostały czas czyszczenia płyty myjącej"
+        "name": "Czas do czyszczenia płyty myjącej"
       },
       "water_outlet_filter_dirty_left": {
         "name": "Czyszczenie filtra wylotu wody"
       },
       "water_outlet_filter_dirty_time_left": {
-        "name": "Pozostały czas czyszczenia filtra wylotu wody"
+        "name": "Czas do czyszczenia filtra wylotu wody"
       },
       "water_tank": {
         "name": "Zbiornik wody",
@@ -1748,7 +1748,7 @@
         "name": "Czyszczenie kół"
       },
       "wheel_dirty_time_left": {
-        "name": "Pozostały czas czyszczenia kół"
+        "name": "Czas do czyszczenia kół"
       }
     },
     "switch": {
