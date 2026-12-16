@@ -1411,7 +1411,7 @@
         "name": "SSID"
       },
       "startup_method": {
-        "name": "Uruchomiono przez",
+        "name": "Sposób uruchomienia",
         "state": {
           "button": "przycisk",
           "app": "aplikacja",
