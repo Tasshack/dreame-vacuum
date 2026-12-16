@@ -618,6 +618,15 @@
           "restricted": "strefa zakazana"
         }
       },
+      "obstacle_crossing": {
+        "name": "Ustawienia pokonywania przeszkód",
+        "state": {
+          "off": "wyłączone",
+          "hurdle": "pokonywanie przeszkód w stylu płotkarskim",
+          "synchronized": "zsynchronizowane pokonywanie przeszkód obiema nóżkami",
+          "intelligent": "inteligentne pokonywanie przeszkód"
+        }
+      },
       "order": {
         "name": "Kolejność",
         "state": {
@@ -671,6 +680,22 @@
           "by_time": "według czasu",
           "by_room": "według pomieszczeń",
           "intelligent": "inteligentna"
+        }
+      },
+      "stain_recognition": {
+        "name": "Rozpoznawanie plam",
+        "state": {
+          "off": "wyłączone",
+          "clean": "czyszczenie",
+          "avoid": "omijanie"
+        }
+      },
+      "streaming_voice_prompt": {
+        "name": "Strumieniowy komunikat głosowy",
+        "state": {
+          "quiet": "cichy",
+          "weak": "słaby",
+          "strong": "mocny"
         }
       },
       "suction_level": {
@@ -1727,6 +1752,9 @@
       }
     },
     "switch": {
+      "active_light_enhanced_detection": {
+        "name": "Wykrywanie wspomagane aktywnym oświetleniem"
+      },
       "active_suspension_crossing": {
         "name": "Pokonywanie przeszkód z aktywnym zawieszeniem"
       },
@@ -1802,6 +1830,9 @@
       "cleaning_sequence": {
         "name": "Kolejność sprzątania"
       },
+      "clearance_leg_obstacle_crossing": {
+        "name": "Nóżka zwiększająca prześwit przy pokonywaniu przeszkód"
+      },
       "close_roller_cover_on_carpet": {
         "name": "Zamykanie osłony wałka na dywanie"
       },
@@ -1819,6 +1850,9 @@
       },
       "deep_mop_washing": {
         "name": "Dokładne mycie mopa"
+      },
+      "disable_voice_wake_up": {
+        "name": "Bez słowa wybudzającego"
       },
       "dnd": {
         "name": "Nie przeszkadzać"
@@ -1874,11 +1908,17 @@
       "lift_chassis_on_carpet": {
         "name": "Podnoszenie podwozia na dywanie"
       },
+      "lower_hatch_control": {
+        "name": "Sterowanie dolną klapą (pełne otwarcie)"
+      },
       "map_saving": {
         "name": "Zapisywanie mapy"
       },
       "max_suction_power": {
         "name": "Maksymalna moc ssania"
+      },
+      "minimal_voice_prompts": {
+        "name": "Ograniczone komunikaty głosowe"
       },
       "mop_extend": {
         "name": "Wysuwanie mopa"
@@ -1912,6 +1952,9 @@
       },
       "pet_picture": {
         "name": "Zdjęcia zwierząt"
+      },
+      "power_saving": {
+        "name": "Energooszczędne sprzątanie"
       },
       "pressurized_cleaning": {
         "name": "Czyszczenie ciśnieniowe"
@@ -2096,6 +2139,9 @@
       },
       "roller_cover_status": {
         "name": "Stan osłony wałka"
+      },
+      "mechanical_foot_status": {
+        "name": "Wysuwana nóżka do pokonywania przeszkód"
       },
       "problem": {
         "name": "Problem",
@@ -2676,6 +2722,10 @@
         "water_volume": {
           "name": "Zużycie wody",
           "description": "Zużycie wody dla każdego wybranego pomieszczenia (chyba że zostanie nadpisane przez parametry sprzątania personalizowanego)."
+        },
+        "water_stain_cleaning": {
+          "name": "Usuwanie plam po wodzie",
+          "description": "Zbiornik na wodę robota nie będzie dozował wody podczas sprzątania. Wykonywane będzie tylko mopowanie na sucho."
         }
       }
     },
@@ -2698,6 +2748,10 @@
         "water_volume": {
           "name": "Zużycie wody",
           "description": "Zużycie wody dla każdej wybranej strefy."
+        },
+        "water_stain_cleaning": {
+          "name": "Usuwanie plam po wodzie",
+          "description": "Zbiornik na wodę robota nie będzie dozował wody podczas sprzątania. Wykonywane będzie tylko mopowanie na sucho."
         }
       }
     },
@@ -2720,6 +2774,10 @@
         "water_volume": {
           "name": "Zużycie wody",
           "description": "Zużycie wody dla każdego wybranego punktu."
+        },
+        "water_stain_cleaning": {
+          "name": "Usuwanie plam po wodzie",
+          "description": "Zbiornik na wodę robota nie będzie dozował wody podczas sprzątania. Wykonywane będzie tylko mopowanie na sucho."
         }
       }
     },
