@@ -297,7 +297,7 @@
       "auto_lds_coverage": {
         "name": "Automatyczne pokrycie LDS",
         "state": {
-          "off": "wyłączono",
+          "off": "wyłączone",
           "security": "bezpieczne",
           "extreme": "ekstremalne"
         }
@@ -319,7 +319,7 @@
         }
       },
       "battery_charge_level": {
-        "name": "Poziom naładowania akumulatora"
+        "name": "Bateria"
       },
       "carpet_cleaning": {
         "name": "Sprzątanie dywanów",
@@ -618,15 +618,6 @@
           "restricted": "strefa zakazana"
         }
       },
-      "obstacle_crossing": {
-        "name": "Ustawienia pokonywania przeszkód",
-        "state": {
-          "off": "Wyłączony",
-          "hurdle": "Pokonywanie przeszkód podobnych do płotków",
-          "synchronized": "Synchroniczne pokonywanie przeszkód",
-          "intelligent": "Inteligentne pokonywanie przeszkód"
-        }
-      },
       "order": {
         "name": "Kolejność",
         "state": {
@@ -636,7 +627,7 @@
       "scraper_frequency": {
         "name": "Częstotliwość skrobaka",
         "state": {
-          "off": "wyłączono",
+          "off": "wyłączona",
           "weekly": "co tydzień",
           "daily": "codziennie"
         }
@@ -680,22 +671,6 @@
           "by_time": "według czasu",
           "by_room": "według pomieszczeń",
           "intelligent": "inteligentna"
-        }
-      },
-      "stain_recognition": {
-        "name": "Identyfikacja plam",
-        "state": {
-          "off": "Wyłączony",
-          "clean": "Czyść",
-          "avoid": "Omijaj"
-        }
-      },
-      "streaming_voice_prompt": {
-        "name": "Strumieniowy komunikat głosowy",
-        "state": {
-          "quiet": "Ciche",
-          "weak": "Słabe",
-          "strong": "Silne"
         }
       },
       "suction_level": {
@@ -983,16 +958,16 @@
           "turn_suffocate": "robot utknął lub nie może się obrócić",
           "forward_suffocate": "robot utknął lub nie może jechać do przodu",
           "charger_get": "nie można znaleźć stacji dokującej",
-          "battery_low": "niski poziom naładowania akumulatora",
+          "battery_low": "niski poziom naładowania baterii",
           "charge_fault": "błąd ładowania",
-          "battery_percentage": "błąd poziomu naładowania akumulatora",
+          "battery_percentage": "błąd poziomu naładowania baterii",
           "heart": "błąd wewnętrzny",
           "camera_occlusion": "błąd czujnika pozycjonowania wizualnego",
           "move": "błąd czujnika ruchu",
           "flow_shielding": "błąd czujnika optycznego",
           "infrared_shielding": "błąd przesłonięcia czujnika podczerwieni",
           "charge_no_electric": "stacja dokująca nie jest włączona",
-          "battery_fault": "błąd akumulatora",
+          "battery_fault": "błąd baterii",
           "fan_speed_error": "błąd czujnika prędkości wentylatora",
           "left_wheell_speed": "lewe koło może być zablokowane",
           "right_wheell_speed": "prawe koło może być zablokowane",
@@ -1042,7 +1017,7 @@
           "dust_bag_full": "worek na kurz jest pełny lub otwory wentylacyjne są zablokowane.",
           "self_test_failed": "nieprawidłowy wypływ wody ze zbiornika czystej wody w górnym i dolnym module wodnym.",
           "mop_install_failed": "nie udało się zamontować nakładki mopującej.",
-          "low_battery_turn_off": "niski poziom naładowania akumulatora. Robot wkrótce się wyłączy.",
+          "low_battery_turn_off": "niski poziom naładowania baterii. Robot wkrótce się wyłączy.",
           "dirty_tank_not_installed": "zbiornik brudnej wody robota nie jest zainstalowany.",
           "robot_in_hidden_room": "ukryty obszar. Przenieś robota w odpowiednie miejsce i spróbuj ponownie.",
           "washboard_not_working": "płyta myjąca przestała działać.",
@@ -1107,16 +1082,16 @@
               "turn_suffocate": "robot utknął lub nie może się obrócić\nRobot może być zablokowany lub mógł utknąć.",
               "forward_suffocate": "robot utknął lub nie może jechać do przodu\nRobot może być zablokowany lub mógł utknąć.",
               "charger_get": "nie można znaleźć stacji dokującej\nSprawdź, czy przewód zasilający jest prawidłowo podłączony.",
-              "battery_low": "niski poziom naładowania akumulatora\nPoziom naładowania akumulatora jest zbyt niski. Naładuj robota.",
+              "battery_low": "niski poziom naładowania baterii\nPoziom naładowania baterii jest zbyt niski. Naładuj robota.",
               "charge_fault": "błąd ładowania\nWytrzyj suchą ściereczką styki ładowania robota i stacji automatycznego opróżniania.",
-              "battery_percentage": "błąd poziomu naładowania akumulatora",
+              "battery_percentage": "błąd poziomu naładowania baterii",
               "heart": "błąd wewnętrzny\nSpróbuj ponownie uruchomić robota.",
               "camera_occlusion": "błąd czujnika pozycjonowania wizualnego\nWyczyść czujnik pozycjonowania wizualnego.",
               "move": "błąd czujnika ruchu\nSpróbuj ponownie uruchomić robota.",
               "flow_shielding": "błąd czujnika optycznego\nWytrzyj do czysta czujnik optyczny i uruchom robota ponownie.",
               "infrared_shielding": "błąd przesłonięcia czujnika podczerwieni\nSpróbuj ponownie uruchomić robota.",
               "charge_no_electric": "stacja dokująca nie jest włączona\nStacja dokująca nie jest włączona. Sprawdź, czy przewód zasilający jest prawidłowo podłączony.",
-              "battery_fault": "błąd akumulatora\nPoczekaj, aż temperatura akumulatora wróci do normy.",
+              "battery_fault": "błąd baterii\nPoczekaj, aż temperatura baterii wróci do normy.",
               "fan_speed_error": "błąd czujnika prędkości wentylatora\nSpróbuj ponownie uruchomić robota.",
               "left_wheell_speed": "lewe koło może być zablokowane\nSprawdź, czy w kołach głównych nic nie utknęło, i uruchom robota w innym miejscu.",
               "right_wheell_speed": "prawe koło może być zablokowane\nSprawdź, czy w kołach głównych nic nie utknęło, i uruchom robota w innym miejscu.",
@@ -1166,7 +1141,7 @@
               "dust_bag_full": "worek na kurz jest pełny lub otwory wentylacyjne są zablokowane.\nJeśli worek jest pełny, wymień go. Regularnie czyść otwory automatycznego opróżniania w pojemniku na kurz i w stacji bazowej.",
               "self_test_failed": "nieprawidłowy wypływ wody ze zbiornika czystej wody w górnym i dolnym module wodnym.\nAutotest nie powiódł się — brak wody w zbiorniku czystej wody w górnym i dolnym module wodnym.",
               "mop_install_failed": "nie udało się zamontować nakładki mopującej.\nNie udało się zamontować nakładek mopujących. Załóż je ręcznie.",
-              "low_battery_turn_off": "niski poziom naładowania akumulatora. Robot wkrótce się wyłączy.",
+              "low_battery_turn_off": "niski poziom naładowania baterii. Robot wkrótce się wyłączy.",
               "dirty_tank_not_installed": "zbiornik brudnej wody robota nie jest zainstalowany.\nUpewnij się, że zbiornik brudnej wody robota jest prawidłowo zainstalowany, a następnie rozpocznij zadanie.",
               "robot_in_hidden_room": "ukryty obszar. Przenieś robota w odpowiednie miejsce i spróbuj ponownie.\nTen obszar został ukryty. Aby znów z niego korzystać, otwórz odpowiednią mapę i kliknij szary obszar, aby ręcznie przywrócić ukryty obszar.",
               "washboard_not_working": "płyta myjąca przestała działać.\nWykonaj poniższe kroki:\n1. Sprawdź, czy płyta myjąca nie jest oplątana. Wyczyść ją przed użyciem.\n2. Sprawdź, czy płyta myjąca jest prawidłowo zainstalowana.\n3. Jeśli problem nie ustąpi, skontaktuj się z obsługą klienta.",
@@ -1752,9 +1727,6 @@
       }
     },
     "switch": {
-      "active_light_enhanced_detection": {
-        "name": "Zaawansowane wykrywanie za pomocą aktywnego podświetlenia"
-      },
       "active_suspension_crossing": {
         "name": "Pokonywanie przeszkód z aktywnym zawieszeniem"
       },
@@ -1830,9 +1802,6 @@
       "cleaning_sequence": {
         "name": "Kolejność sprzątania"
       },
-      "clearance_leg_obstacle_crossing": {
-        "name": "Noga chowana do pokonywania przeszkód"
-      },
       "close_roller_cover_on_carpet": {
         "name": "Zamykanie osłony wałka na dywanie"
       },
@@ -1850,9 +1819,6 @@
       },
       "deep_mop_washing": {
         "name": "Dokładne mycie mopa"
-      },
-      "disable_voice_wake_up": {
-        "name": "Nie trzeba słowa powodującego wybudzanie"
       },
       "dnd": {
         "name": "Nie przeszkadzać"
@@ -1908,17 +1874,11 @@
       "lift_chassis_on_carpet": {
         "name": "Podnoszenie podwozia na dywanie"
       },
-      "lower_hatch_control": {
-        "name": "Sterowanie dolną klapą (Pełne otwarcie)"
-      },
       "map_saving": {
         "name": "Zapisywanie mapy"
       },
       "max_suction_power": {
         "name": "Maksymalna moc ssania"
-      },
-      "minimal_voice_prompts": {
-        "name": "Minimum komunikatów głosowych"
       },
       "mop_extend": {
         "name": "Wysuwanie mopa"
@@ -1952,9 +1912,6 @@
       },
       "pet_picture": {
         "name": "Zdjęcia zwierząt"
-      },
-      "power_saving": {
-        "name": "Sprzątanie z oszczędzaniem energii"
       },
       "pressurized_cleaning": {
         "name": "Czyszczenie ciśnieniowe"
@@ -2139,9 +2096,6 @@
       },
       "roller_cover_status": {
         "name": "Stan osłony wałka"
-      },
-      "mechanical_foot_status": {
-        "name": "Noga chowana do pokonywania przeszkód"
       },
       "problem": {
         "name": "Problem",
@@ -2569,7 +2523,7 @@
         "reset_usage": "Zresetować licznik zużycia?",
         "reset_walls": "Zresetować ściany?",
         "restore_map": "Przywrócić %name%?",
-        "resume_cleaning": "Robot automatycznie wznowi niedokończone zadania sprzątania po naładowaniu akumulatora do 80%.",
+        "resume_cleaning": "Robot automatycznie wznowi niedokończone zadania sprzątania po naładowaniu baterii do 80%.",
         "resume_cleaning_not_performed": "Robot wznowi sprzątanie po zakończeniu trybu nie przeszkadzać.",
         "resume_cleaning_time": "Sprzątanie rozpocznie się %time%",
         "save_changes": "Zapisać zmiany?",
@@ -2598,7 +2552,7 @@
         "accessory_usage": "Zużycie akcesoriów",
         "add_furniture": "Dodaj mebel",
         "audio_settings": "Ustawienia audio",
-        "battery_management": "Zarządzanie akumulatorem",
+        "battery_management": "Zarządzanie baterią",
         "carpet_settings": "Ustawienia dywanów",
         "clean_water_tank": "Zbiornik czystej wody",
         "cleaning_details": "Szczegóły sprzątania",
@@ -2659,7 +2613,7 @@
       "state": {
         "cleanup_completed": "Sprzątanie zakończone",
         "dust_collection_not_performed": "Nie wykonano automatycznego opróżniania\nRobot nie wykonuje automatycznego opróżniania w czasie trybu nie przeszkadzać.",
-        "resume_cleaning": "Tryb wznawiania sprzątania\nRobot automatycznie wznowi niedokończone zadania sprzątania po naładowaniu akumulatora do 80%.",
+        "resume_cleaning": "Tryb wznawiania sprzątania\nRobot automatycznie wznowi niedokończone zadania sprzątania po naładowaniu baterii do 80%.",
         "resume_cleaning_not_performed": "Robot jest w trybie nie przeszkadzać\nRobot wznowi sprzątanie po zakończeniu trybu nie przeszkadzać.",
         "resume_cleaning_not_performed_with_time": "Robot jest w trybie nie przeszkadzać\nRobot wznowi sprzątanie po zakończeniu trybu nie przeszkadzać.\n## Sprzątanie rozpocznie się za %hour% godz. i %minute% min",
         "replace_map": "Wygenerowano nową mapę\nPrzed użyciem musisz zapisać lub odrzucić mapę.",
@@ -2722,10 +2676,6 @@
         "water_volume": {
           "name": "Zużycie wody",
           "description": "Zużycie wody dla każdego wybranego pomieszczenia (chyba że zostanie nadpisane przez parametry sprzątania personalizowanego)."
-        },
-        "water_stain_cleaning": {
-          "name": "Czyszczenie plam po wodzie",
-          "description": "Zbiornik wody w robocie nie będzie uwalniać wody podczas czyszczenia. Wykonywane będzie tylko mopowanie na sucho."
         }
       }
     },
@@ -2748,10 +2698,6 @@
         "water_volume": {
           "name": "Zużycie wody",
           "description": "Zużycie wody dla każdej wybranej strefy."
-        },
-        "water_stain_cleaning": {
-          "name": "Czyszczenie plam po wodzie",
-          "description": "Zbiornik wody w robocie nie będzie uwalniać wody podczas czyszczenia. Wykonywane będzie tylko mopowanie na sucho."
         }
       }
     },
@@ -2774,10 +2720,6 @@
         "water_volume": {
           "name": "Zużycie wody",
           "description": "Zużycie wody dla każdego wybranego punktu."
-        },
-        "water_stain_cleaning": {
-          "name": "Czyszczenie plam po wodzie",
-          "description": "Zbiornik wody w robocie nie będzie uwalniać wody podczas czyszczenia. Wykonywane będzie tylko mopowanie na sucho."
         }
       }
     },
@@ -3119,7 +3061,7 @@
       "message": "Nieprawidłowa wartość dla {parameter}: {value}"
     },
     "low_battery": {
-      "message": "Poziom naładowania akumulatora jest zbyt niski, najpierw naładuj odkurzacz"
+      "message": "Poziom naładowania baterii jest zbyt niski, najpierw naładuj odkurzacz"
     },
     "map_backup_in_progress": {
       "message": "Kopia zapasowa mapy jest już w toku"
