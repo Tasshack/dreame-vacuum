@@ -1118,11 +1118,13 @@ class DreameVacuumCameraEntity(DreameVacuumEntity, Camera):
         return self._renderer.default_map_image
 
     def _localize_obstacle_type(self, obstacle_type) -> str:
-        return self._localize_entity_state(
-            "sensor",
-            "obstacle_type",
-            obstacle_type.name.lower(),
-            default=obstacle_type.name.replace("_", " ").title(),
+        return self._capitalize(
+            self._localize_entity_state(
+                "sensor",
+                "obstacle_type",
+                obstacle_type.name.lower(),
+                default=obstacle_type.name.replace("_", " ").title(),
+            )
         )
 
     @property
@@ -1131,7 +1133,9 @@ class DreameVacuumCameraEntity(DreameVacuumEntity, Camera):
             type_code: (
                 self._localize_entity_component("segment_name_placeholder", "Room %index%")
                 if type_code == 0
-                else self._localize_entity_state("select", "segment_name", name.lower().replace(" ", "_"), name)
+                else self._capitalize(
+                    self._localize_entity_state("select", "segment_name", name.lower().replace(" ", "_"), name)
+                )
             )
             for type_code, name in SEGMENT_TYPE_CODE_TO_NAME.items()
         }
@@ -1139,30 +1143,48 @@ class DreameVacuumCameraEntity(DreameVacuumEntity, Camera):
     @property
     def _locale(self) -> dict[str, str]:
         return {
-            "startup_method_by_button": self._localize_entity_state("sensor", "startup_method", "button"),
-            "startup_method_through_app": self._localize_entity_state("sensor", "startup_method", "app"),
-            "startup_method_scheduled_activation": self._localize_entity_state("sensor", "startup_method", "scheduled"),
-            "startup_method_through_voice": self._localize_entity_state("sensor", "startup_method", "voice"),
-            "startup_method_other": self._localize_entity_state("sensor", "startup_method", "unknown"),
-            "second_cleaning": self._localize_entity_state("sensor", "startup_method", "second_cleaning"),
-            "cleanup_method_default_mode": self._localize_entity_state("sensor", "cleanup_method", "default"),
-            "cleanup_method_customized_cleaning": self._localize_entity_state("sensor", "cleanup_method", "customized"),
-            "cleanup_method_cleangenius": self._localize_entity_state("sensor", "cleanup_method", "cleangenius"),
-            "cleanup_method_water_stain_cleaning": self._localize_entity_state(
-                "sensor", "cleanup_method", "water_stain"
+            "startup_method_by_button": self._capitalize(self._localize_entity_state("sensor", "startup_method", "button")),
+            "startup_method_through_app": self._capitalize(self._localize_entity_state("sensor", "startup_method", "app")),
+            "startup_method_scheduled_activation": self._capitalize(
+                self._localize_entity_state("sensor", "startup_method", "scheduled")
             ),
-            "cleanup_method_other": self._localize_entity_state("sensor", "cleanup_method", "other"),
-            "recovery_map_type_original": self._localize_entity_state("sensor", "recovery_map_type", "original"),
-            "recovery_map_type_edited": self._localize_entity_state("sensor", "recovery_map_type", "edited"),
-            "recovery_map_type_backup": self._localize_entity_state("sensor", "recovery_map_type", "backup"),
+            "startup_method_through_voice": self._capitalize(
+                self._localize_entity_state("sensor", "startup_method", "voice")
+            ),
+            "startup_method_other": self._capitalize(self._localize_entity_state("sensor", "startup_method", "unknown")),
+            "second_cleaning": self._capitalize(
+                self._localize_entity_state("sensor", "startup_method", "second_cleaning")
+            ),
+            "cleanup_method_default_mode": self._capitalize(
+                self._localize_entity_state("sensor", "cleanup_method", "default")
+            ),
+            "cleanup_method_customized_cleaning": self._capitalize(
+                self._localize_entity_state("sensor", "cleanup_method", "customized")
+            ),
+            "cleanup_method_cleangenius": self._capitalize(
+                self._localize_entity_state("sensor", "cleanup_method", "cleangenius")
+            ),
+            "cleanup_method_water_stain_cleaning": self._capitalize(
+                self._localize_entity_state("sensor", "cleanup_method", "water_stain")
+            ),
+            "cleanup_method_other": self._capitalize(self._localize_entity_state("sensor", "cleanup_method", "other")),
+            "recovery_map_type_original": self._capitalize(
+                self._localize_entity_state("sensor", "recovery_map_type", "original")
+            ),
+            "recovery_map_type_edited": self._capitalize(
+                self._localize_entity_state("sensor", "recovery_map_type", "edited")
+            ),
+            "recovery_map_type_backup": self._capitalize(
+                self._localize_entity_state("sensor", "recovery_map_type", "backup")
+            ),
             "self_clean": self._localize_entity("switch", "self_clean"),
             "auto_empty": self._localize_entity("switch", "auto_dust_collecting"),
             "cleaning_time": self._localize_entity("sensor", "cleaning_time"),
             "cleaning_status": self._localize_entity("sensor", "cleaning_status"),
             "cleaned_area": self._localize_entity("sensor", "cleaned_area"),
             "cruising": self._localize_entity_component("cruising"),
-            "interrupted": self._localize_entity_state("sensor", "cleaning_status", "interrupted"),
-            "completed": self._localize_entity_state("sensor", "cleaning_status", "completed"),
+            "interrupted": self._capitalize(self._localize_entity_state("sensor", "cleaning_status", "interrupted")),
+            "completed": self._capitalize(self._localize_entity_state("sensor", "cleaning_status", "completed")),
         }
 
     @property
@@ -1218,11 +1240,13 @@ class DreameVacuumCameraEntity(DreameVacuumEntity, Camera):
                     attributes[ATTR_FURNITURES] = [
                         {
                             **v.as_dict(),
-                            ATTR_TYPE: self._localize_entity_state(
-                                "select",
-                                "furniture_type",
-                                v.type.name.lower(),
-                                default=v.type.name.replace("_", " ").title(),
+                            ATTR_TYPE: self._capitalize(
+                                self._localize_entity_state(
+                                    "select",
+                                    "furniture_type",
+                                    v.type.name.lower(),
+                                    default=v.type.name.replace("_", " ").title(),
+                                )
                             ),
                         }
                         for v in attributes[ATTR_FURNITURES]

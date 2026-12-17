@@ -174,6 +174,14 @@ class DreameVacuumEntity(CoordinatorEntity[DreameVacuumDataUpdateCoordinator]):
             name = name.replace("{" + item + "}", str(value))
         return name
 
+    def _capitalize(self, value: str | None) -> str | None:
+        if not value:
+            return value
+        language = (self.coordinator.hass.config.language or "").split("-")[0].lower()
+        if value[0] == "i" and language in ("tr", "az"):
+            return "İ" + value[1:]
+        return value[0].upper() + value[1:]
+
     def _localize_entity_state(self, domain: str, name: str, key: str, default: str = None) -> str:
         return self._localize(f"entity.{domain}.{name}.state.{key}", default)
 
@@ -190,7 +198,7 @@ class DreameVacuumEntity(CoordinatorEntity[DreameVacuumDataUpdateCoordinator]):
             type_name = SEGMENT_TYPE_CODE_TO_NAME.get(segment.type) if segment.type else None
             if type_name:
                 key = type_name.lower().replace(" ", "_")
-                name = self._localize_entity_state("select", "segment_name", key, type_name).title()
+                name = self._capitalize(self._localize_entity_state("select", "segment_name", key, type_name))
                 if segment.index:
                     name = f"{name} {segment.index + 1}"
                 return name

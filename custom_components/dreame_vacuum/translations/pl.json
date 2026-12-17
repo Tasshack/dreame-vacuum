@@ -230,7 +230,7 @@
             "state": {
               "standard": "standardowa",
               "strong": "duża",
-              "turbo": "maksymalna",
+              "turbo": "turbo",
               "silent": "mała",
               "unknown": "nieznana"
             }
@@ -704,7 +704,7 @@
           "quiet": "mała",
           "standard": "standardowa",
           "strong": "duża",
-          "turbo": "maksymalna",
+          "turbo": "turbo",
           "full_power": "pełna"
         }
       },
@@ -886,7 +886,7 @@
         "name": "Neutralizator zapachów"
       },
       "deodorizer_time_left": {
-        "name": "Pozostały czas dezodorantu"
+        "name": "Pozostały czas neutralizatora zapachów"
       },
       "detergent_left": {
         "name": "Detergent"
@@ -953,8 +953,8 @@
       "dust_collection": {
         "name": "Zbieranie kurzu",
         "state": {
-          "unknown": "nieznany",
-          "not_available": "niedostępny",
+          "unknown": "nieznane",
+          "not_available": "niedostępne",
           "available": "dostępne",
           "over_use": "nadmierne zużycie"
         }
@@ -1273,7 +1273,7 @@
           "unknown": "nieznany",
           "installed": "zainstalowany",
           "not_installed": "niezainstalowany",
-          "mop_installed": "zainstalowany",
+          "mop_installed": "zainstalowany mop",
           "in_station": "w stacji bazowej"
         }
       },
@@ -1374,7 +1374,7 @@
         }
       },
       "remaining_battery": {
-        "name": "Bateria"
+        "name": "Pozostała bateria"
       },
       "roller_mop_filter_dirty_left": {
         "name": "Czyszczenie filtra mopa rolkowego"
@@ -2037,7 +2037,7 @@
         "name": "Odśwież skróty"
       },
       "reset_deodorizer": {
-        "name": "Zresetuj dezodorant"
+        "name": "Zresetuj neutralizator zapachów"
       },
       "reset_detergent": {
         "name": "Zresetuj detergent"

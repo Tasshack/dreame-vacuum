@@ -653,12 +653,12 @@
           "bathroom": "Bathroom",
           "balcony": "Balcony",
           "corridor": "Hallway",
-          "utility_room": "Utility room",
+          "utility_room": "Utility Room",
           "closet": "Closet",
-          "meeting_room": "Meeting room",
+          "meeting_room": "Meeting Room",
           "office": "Office",
           "fitness_area": "Fitness Area",
-          "recreation_area": "Recreation area",
+          "recreation_area": "Recreation Area",
           "secondary_bedroom": "Secondary Bedroom"
         }
       },

@@ -1305,7 +1305,7 @@ class DreameVacuumSegmentSelectEntity(DreameVacuumEntity, SelectEntity):
         for type_code, name in SEGMENT_TYPE_CODE_TO_NAME.items():
             if type_code != 0:
                 key = name.lower().replace(" ", "_")
-                name = self._localize_entity_state("select", "segment_name", key, name).title()
+                name = self._capitalize(self._localize_entity_state("select", "segment_name", key, name))
                 index = self.segment.next_type_index(type_code, segments)
                 if index > 0:
                     name = f"{name} {index + 1}"

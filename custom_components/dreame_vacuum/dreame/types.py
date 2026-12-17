@@ -2576,28 +2576,8 @@ CONSUMABLE_PROPERTIES: Final = [
     DreameVacuumProperty.TANK_FILTER_TIME_LEFT,
     DreameVacuumProperty.SILVER_ION_TIME_LEFT,
     DreameVacuumProperty.SILVER_ION_LEFT,
-    DreameVacuumProperty.DETERGENT_TIME_LEFT,
-    DreameVacuumProperty.DETERGENT_LEFT,
-    DreameVacuumProperty.SQUEEGEE_TIME_LEFT,
-    DreameVacuumProperty.SQUEEGEE_LEFT,
-    DreameVacuumProperty.ONBOARD_DIRTY_WATER_TANK_TIME_LEFT,
-    DreameVacuumProperty.ONBOARD_DIRTY_WATER_TANK_LEFT,
     DreameVacuumProperty.DIRTY_WATER_CHANNEL_DIRTY_TIME_LEFT,
     DreameVacuumProperty.DIRTY_WATER_CHANNEL_DIRTY_LEFT,
-    DreameVacuumProperty.DEODORIZER_TIME_LEFT,
-    DreameVacuumProperty.DEODORIZER_LEFT,
-    DreameVacuumProperty.WHEEL_DIRTY_TIME_LEFT,
-    DreameVacuumProperty.WHEEL_DIRTY_LEFT,
-    DreameVacuumProperty.SCALE_INHIBITOR_TIME_LEFT,
-    DreameVacuumProperty.SCALE_INHIBITOR_LEFT,
-    DreameVacuumProperty.FLUFFING_ROLLER_DIRTY_TIME_LEFT,
-    DreameVacuumProperty.FLUFFING_ROLLER_DIRTY_LEFT,
-    DreameVacuumProperty.ROLLER_MOP_FILTER_DIRTY_TIME_LEFT,
-    DreameVacuumProperty.ROLLER_MOP_FILTER_DIRTY_LEFT,
-    DreameVacuumProperty.WATER_OUTLET_FILTER_DIRTY_TIME_LEFT,
-    DreameVacuumProperty.WATER_OUTLET_FILTER_DIRTY_LEFT,
-    DreameVacuumProperty.WASHBOARD_CLEANING_TIME_LEFT,
-    DreameVacuumProperty.WASHBOARD_CLEANING_LEFT,
 ]
 
 
@@ -3247,6 +3227,7 @@ class DeviceCapability(IntEnum):
     CLEARANCE_LEG_OBSTACLE_CROSSING = 176
     INTELLIGENT_OBSTACLE_CROSSING = 177
     QUIET_STREAMING_VOICE_PROMPT = 178
+    WATER_STAIN_CLEANING = 179
     MINIMAL_VOICE_PROMPTS = 180
     ACTIVE_LIGHT_ENHANCED_DETECTION = 181
     STAIN_RECOGNITION = 182
@@ -3467,6 +3448,7 @@ class DreameVacuumDeviceCapability:
         self.clearance_leg_obstacle_crossing = False
         self.intelligent_obstacle_crossing = False
         self.quiet_streaming_voice_prompt = False
+        self.water_stain_cleaning = False
         self.minimal_voice_prompts = False
         self.active_light_enhanced_detection = False
         self.stain_recognition = False
